@@ -42,10 +42,7 @@ struct CuratedCommandTests {
     }
 
     /// GamGUI's curated commands this app doesn't have yet, and why.
-    static let notPorted: [String: String] = [
-        "build.move_folder_to_shared_drive": "Move a folder into a shared drive (GamGUI #188, roadmap 4.8): not built here yet",
-        "build.copy_rest_of_folder_to_shared_drive": "Move a folder into a shared drive (GamGUI #188, roadmap 4.8): not built here yet",
-    ]
+    static let notPorted: [String: String] = [:]
 
     /// GamGUI's commands in its order, each here or not ported yet, said why; and no other.
     @Test func theCommandsAreGamGUIs() {
