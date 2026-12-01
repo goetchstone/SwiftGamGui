@@ -184,10 +184,7 @@ struct GoldenArgvTests {
     }
 
     /// GamGUI builders deliberately not ported.
-    static let notPorted: [String: String] = [
-        "create_shared_drive": "Create a shared drive (GamGUI #189, roadmap 5.1): not built here yet",
-        "rename_shared_drive": "Rename a shared drive (GamGUI #189, roadmap 5.1): not built here yet",
-    ]
+    static let notPorted: [String: String] = [:]
 
     /// GamGUI's `todrive_args` makes no command, only the words a read ends with to go to a Sheet (`exportToSheet` appends them):
     /// held here as a list of words.
@@ -220,7 +217,7 @@ struct GoldenArgvTests {
         "delete_calendar_acl": { try GamCommands.deleteCalendarACL(email: $0.string("email"), scope: $0.string("scope"), calendar: $0.string("calendar")) },
         "print_resources": { try GamCommands.printResources(query: $0.string("query")) },
         "print_user_calendars": { try GamCommands.printUserCalendars(email: $0.string("email")) },
-        "print_all_calendars": { _ in GamCommands.printAllCalendars() },
+        "parallel_print_calendars": { _ in GamCommands.parallelPrintCalendars(people: []) },
         "print_calendar_acls_cal": { try GamCommands.printCalendarACLs(calendarID: $0.string("calendar_id")) },
         "print_calendar_data_owner": { try GamCommands.printCalendarSettings(calendarID: $0.string("calendar_id")) },
         "add_calendar_acl_cal": {
@@ -318,7 +315,7 @@ struct GoldenArgvTests {
         "print_send_as": { try GamCommands.printSendAs(email: $0.string("email")) },
         "delete_send_as": { try GamCommands.deleteSendAs(email: $0.string("email"), address: $0.string("address")) },
         "print_admins": { try GamCommands.printAdmins(user: $0.string("email")) },
-        "print_tokens": { _ in try GamCommands.printTokens() },
+        "parallel_print_tokens": { _ in GamCommands.parallelPrintTokens(people: []) },
         "info_group_settings": { try GamCommands.infoGroupSettings(group: $0.string("group")) },
         "update_group_settings": { try GamCommands.updateGroupSettings(group: $0.string("group"), changes: $0.settings("changes")) },
         "add_license": { try GamCommands.addLicense(email: $0.text("email"), productID: $0.text("product_id"), skuID: $0.text("sku_id")) },
@@ -340,6 +337,8 @@ struct GoldenArgvTests {
         "copy_rest_of_folder_to_shared_drive": { try GamCommands.copyRestOfFolderToSharedDrive(email: $0.string("email"),
                                                                                                folderID: $0.string("folder_id"),
                                                                                                driveID: $0.string("drive_id")) },
+        "create_shared_drive": { try GamCommands.createSharedDrive(email: $0.string("email"), name: $0.string("name")) },
+        "rename_shared_drive": { try GamCommands.renameSharedDrive(driveID: $0.string("drive_id"), name: $0.string("name")) },
         "delete_group": { try GamCommands.deleteGroup(group: $0.string("group")) },
         "create_admin": { try GamCommands.createAdmin(email: $0.string("email"), role: $0.string("role"), orgUnit: $0.text("org_unit")) },
         "parallel_print_forward": { _ in GamCommands.parallelPrintForward(people: []) },

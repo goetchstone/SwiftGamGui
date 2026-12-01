@@ -862,6 +862,25 @@ public enum GamCommands {
 
     // MARK: the closed list of Builder writes (roadmap 5.1, GamGUI #189)
 
+    /// `<user> create shareddrive <Name>` (createSharedDrive at the 7.52.05 tag): created as that person, its only Manager. One
+    /// address (a bare name would get GAM's domain). The name is read by position before any option, so a blank one would make
+    /// the next word the name: refused. No restrictions, theme or org unit: each is a second call that can fail once it exists.
+    public static func createSharedDrive(email: String, name: String) throws -> GamWrite {
+        guard isOneAddress(email) else { throw Invalid.argument("'\(email)' isn't one email address") }
+        guard !PythonText.strip(name).isEmpty else { throw Invalid.argument("a shared drive needs a name") }
+        return GamWrite(["user", email, "create", "shareddrive", name], action: .createSharedDrive)
+    }
+
+    /// `update shareddrive shareddriveid <ID> name <Name>` as the admin (updateSharedDrive, useDomainAdminAccess): the drive by
+    /// `shareddriveid`, since a bare word could be a keyword that makes the next word a drive *name*, matched without case.
+    public static func renameSharedDrive(driveID: String, name: String) throws -> GamWrite {
+        guard SharedDrives.isItemID(driveID) else {
+            throw Invalid.argument("a shared drive ID is letters, digits, - and _ (Shared Drives lists each drive's)")
+        }
+        guard !PythonText.strip(name).isEmpty else { throw Invalid.argument("a shared drive needs a name") }
+        return GamWrite(["update", "shareddrive", "shareddriveid", driveID, "name", name], action: .renameSharedDrive)
+    }
+
     /// `update user <u> primaryemail <new> noactionifalias`: an alias is refused by GAM (51) rather than rename its owner; a new
     /// name `vfe` is GAM's "make one up", refused here.
     public static func renameUser(email: String, newEmail: String) throws -> GamWrite {
@@ -923,9 +942,15 @@ public enum GamCommands {
         return GamWrite(["update", "alias", alias, "user", to], action: .moveAlias)
     }
 
-    public static func printTokens(user: String? = nil) throws -> GamRead {
-        guard user.map(isOneAddress) ?? true else { throw Invalid.argument("“\(user ?? "")” isn't one email address") }
-        return GamRead((user.map { ["user", $0] } ?? []) + ["print", "tokens"])
+    public static func printTokens(user: String) throws -> GamRead {
+        guard isOneAddress(user) else { throw Invalid.argument("“\(user)” isn't one email address") }
+        return GamRead(["user", user, "print", "tokens"])
+    }
+
+    /// Connected apps (GamGUI's `parallel_print_tokens`, #200): each active person's own `user <u> print tokens`, `gamParallel` at
+    /// once (`inParallel`). CSV `user,clientId,displayText,anonymous,nativeApp,userKey,scopes`, merged.
+    public static func parallelPrintTokens(people: [String]) -> GamRead {
+        GamRead(inParallel(["print", "tokens"]), input: Data(MailReview.peopleCSV(people).utf8))
     }
 
     /// Every license seat (4498 `gam print licenses`; doPrintLicenses at the 7.52.04 tag), no product named: the audit runs'
@@ -1075,9 +1100,10 @@ public enum GamCommands {
         GamRead(["user", email, "print", "calendars", "fields", calendarFields, "formatjson"])
     }
 
-    /// Every user's calendar list, secondary calendars included.
-    public static func printAllCalendars() -> GamRead {
-        GamRead(["all", "users", "print", "calendars", "fields", calendarFields, "formatjson"])
+    /// The calendar index's read (GamGUI's `parallel_print_calendars`, #200): each active person's calendar list, as
+    /// `printUserCalendars` reads one, `gamParallel` at once. No screen here runs it yet: finding a calendar by name is GamGUI's.
+    public static func parallelPrintCalendars(people: [String]) -> GamRead {
+        GamRead(inParallel(["print", "calendars", "fields", calendarFields, "formatjson"]), input: Data(MailReview.peopleCSV(people).utf8))
     }
 
     /// The admin form: the ACLs of any calendar id (room or secondary), no impersonation.
