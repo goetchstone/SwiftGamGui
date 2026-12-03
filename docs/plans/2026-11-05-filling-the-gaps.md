@@ -112,8 +112,8 @@ already do, with the typed count, the jobs tray and a retry of what failed.
 
 ### R. A signed download
 
-Waits for the Apple Developer account. Developer ID signing and notarization, the bundled GAM included (the design doc's
-risk 5), and a build on GitHub Releases. It also ends the free signing's 7-day expiry. A first run on a clean Mac comes
+`scripts/release.sh X.Y.Z` builds it (2026-12-03): Developer ID signing and notarization, the bundled GAM included (the
+design doc's risk 5), for a build on GitHub Releases. Its first run waits for the Developer ID certificate. It also ends the free signing's 7-day expiry. A first run on a clean Mac comes
 before anyone else is pointed at it.
 
 ## Small, any time

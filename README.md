@@ -87,6 +87,19 @@ In daily use on a real domain; what has run live is in [docs/live-verification.m
 free, and built for its author's own use. Still only in GamGUI: finding a calendar by name. What's next is in
 [docs/plans/2026-11-05-filling-the-gaps.md](docs/plans/2026-11-05-filling-the-gaps.md).
 
+## Download
+
+Each [release](https://github.com/goetchstone/SwiftGamGui/releases) has `SwiftGamGui-X.Y.Z.zip`: the app, signed with a
+Developer ID, notarized by Apple, with the pinned GAM inside. It needs a Mac with Apple silicon and macOS 27 or later.
+Download the zip and its `.sha256` file into one folder, then check it before you open it:
+
+```bash
+shasum -a 256 -c SwiftGamGui-0.2.0.zip.sha256
+```
+
+It should print `OK`. Unzip it and move **GAM GUI** to Applications. The release is built with
+`scripts/release.sh` from the release's tag.
+
 ## Build from source
 
 You need macOS 27 and Xcode 27.
@@ -107,8 +120,7 @@ You need macOS 27 and Xcode 27.
    `scripts/check_app.sh <the built app> --team` checks it. The **GamGUI** scheme (Debug) is for breakpoints.
 
 A free Personal Team's signing expires after 7 days, so rebuild at least once a week; your stored credentials survive
-it. There are no downloadable builds yet: macOS blocks a downloaded app unless it's signed with a paid Developer ID and
-notarized.
+it. A release download doesn't expire.
 
 ## Tests
 
