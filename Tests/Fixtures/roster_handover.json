@@ -1,6 +1,6 @@
 {
  "source": {
-  "gamgui_commit": "83e5533",
+  "gamgui_commit": "c4f4c3b",
   "generator": "scripts/gen_fixtures.py"
  },
  "lines": {
@@ -155,8 +155,8 @@
    "<AlertID> ::= <String>",
    "<Boolean> ::= <TrueValues>|<FalseValues>",
    "<BrowserEntity> ::=",
-   "        <BrowserPermanentIDList> |",
-   "        (query:<QueryBrowser>)|(query:orgunitpath:<OrgUnitPath>)|(query <QueryBrowser>) |",
+   "        ([ids|browsers] <BrowserPermanentIDList>) |",
+   "        (browserquery <QueryBrowser>) | (browserqueries <QueryBrowserList>) |",
    "        (browserou <OrgUnitItem>) | (browserous <OrgUnitList>) |",
    "        <FileSelector> | <CSVFileSelector>",
    "<BuildingAttribute> ::=",

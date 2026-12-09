@@ -146,6 +146,18 @@ an allowlisted environment, a timeout, and capped output capture.
   4.4) and `print_all_calendars`. The TLS change reaches the bundle as one new binary; `check_app.sh` (CI) holds its
   signature, hardened runtime and GAM's three entitlements, and runs it as 7.53.01: this Mac's credential hook won't start
   anything inside a built app, so that check is CI's.
+- **Bump to 7.56.00 (2026-12-09):** attested and pinned by `bump_gam.py`, every fixture from the GamGUI clone at
+  `c4f4c3b` (GamGUI's own bump is its #210). GAM's notes: fixes to `sync` matching, `modify messages`' label IDs per
+  mailbox, `transfer drive`'s orphan folder, and **an error for arguments wrapped in curly quotes**: `main()` refuses
+  any argv element that opens with “ ” ‘ ’ and closes with one or never closes (`findCurlyQuotedArgument`), exit 2,
+  before anything runs. The mock does the same and `aSmartQuotedArgumentIsRefusedFirst` holds it. A refused Alert
+  Center read is now callGAPI's `403: permissionDenied`, exit 9 (was the "Alerts Service/App not enabled" warning, 73);
+  the mock and `MockAuditRunTests` follow. The grammar grew a few lines (alerts `maxitems`, a `tagmanageraccounts`
+  typo fixed): every catalog id from 1607 on moved by 1 to 37, renumbered by position (twelve first lines are shared,
+  so text alone can't tell them apart) in the finder samples, `CommandFinderTests` and `DemoAudit`, and the grammar
+  line citations by the text each names. The reviewed dry run holds: `_processMessagesThreads` now rebuilds the given
+  label IDs per mailbox and `_getMessageSelectParameters` takes match patterns only for print/show; the doit check is
+  unchanged.
 - **Bump to 7.52.05 (2026-11-25):** attested and pinned by `bump_gam.py`, every fixture from the GamGUI clone at `63ef104`
   (GamGUI's own 7.52.05 bump is its #181). GAM's notes: `fields <DrivePermissionsFieldNameList>` on `create`, `update` and
   `info drivefileacl`; nothing here builds those. The reviewed dry run holds: the last source hunk is `_showAsset`'s, ~3,700

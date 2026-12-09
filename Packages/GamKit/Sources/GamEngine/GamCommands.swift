@@ -1169,7 +1169,7 @@ public enum GamCommands {
         GamWrite(["user", email, "signout"], action: .signOutUser)
     }
 
-    /// `deprovision|deprov [popimap] [signout] [turnoff2sv]` (GamCommands.txt 7930): deletes app
+    /// `deprovision|deprov [popimap] [signout] [turnoff2sv]` (GamCommands.txt 7944): deletes app
     /// passwords, backup codes and OAuth tokens, then with `signout` ends every session. Not
     /// `turnoff2sv` (it weakens a locked account nobody needs to sign in to); not `popimap` (POP and
     /// IMAP need a credential, and all are revoked here).
@@ -1199,7 +1199,7 @@ public enum GamCommands {
     }
 
     /// GAM's `add event` defaults `sendupdates` to none, so an attendee would get no invitation;
-    /// `[<EventNotificationAttribute>]` follows the attributes (GamCommands.txt 6486).
+    /// `[<EventNotificationAttribute>]` follows the attributes (GamCommands.txt 6495).
     public static func addCalendarEvent(calendar: String, summary: String, start: String, end: String, description: String = "", attendee: String = "") -> GamWrite {
         GamWrite(["user", calendar, "add", "event", "primary", "summary", summary, "start", "allday", start, "end", "allday", end]
             + optional("description", description)
@@ -1262,7 +1262,7 @@ public enum GamCommands {
 
     /// GAM's `vacation` doesn't replace the settings: it overwrites only the fields named and writes the
     /// rest back. So every setting is named (each flag explicitly, a missing date as `Started` or
-    /// `NotSpecified`, GamCommands.txt 8348), or a leftover "domain only" or past end date survives.
+    /// `NotSpecified`, GamCommands.txt 8357), or a leftover "domain only" or past end date survives.
     public static func setVacation(
         email: String, subject: String, message: String, html: Bool = true,
         start: String = "", end: String = "", contactsOnly: Bool = false, domainOnly: Bool = false
