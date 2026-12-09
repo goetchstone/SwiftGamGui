@@ -203,6 +203,17 @@ struct MockAuditRunTests {
         #expect(!groups.contains("it@example.com") && groups.contains("sales@example.com"))
     }
 
+    /// GAM 7.56.00 refuses an argument wrapped in curly (smart) quotes before it does anything (`findCurlyQuotedArgument`
+    /// in `main`): a text field's smart quotes are a usage error, never a quiet success. A quotation inside a value passes.
+    @Test func aSmartQuotedArgumentIsRefusedFirst() async throws {
+        for value in ["\u{201C}Away\u{201D}", "\u{2018}Away", "\u{201D}Away"] {
+            let refused = try await run(["print", "users", "query", value])
+            #expect(refused.exitCode == 2 && refused.stdout.isEmpty && refused.stderr.contains("curly (smart) quotes"))
+        }
+        let inside = try await run(["print", "users", "query", "Away \u{201C}until Monday\u{201D}"])
+        #expect(!inside.stderr.contains("curly (smart) quotes"))
+    }
+
     /// Each read's own "none", and each way it fails or skips without a word.
     @Test func eachNoneAndEachFailureIsGAMs() async throws {
         let orgs = try await run(["print", "orgs"], state: ["no_org_units"])
@@ -220,7 +231,7 @@ struct MockAuditRunTests {
         let alertsSilent = try await run(["print", "alerts"], state: ["alerts_token_silent"])
         #expect(alertsSilent.exitCode == 0 && PythonText.strip(alertsSilent.stdout).isEmpty && alertsSilent.stderr.isEmpty)
         let alertsRefused = try await run(["print", "alerts"], state: ["denied/alerts"])
-        #expect(alertsRefused.exitCode == 73 && PythonText.strip(alertsRefused.stdout).isEmpty)
+        #expect(alertsRefused.exitCode == 9 && PythonText.strip(alertsRefused.stdout).isEmpty)
         let transfers = try await run(["print", "datatransfers"], state: ["no_transfers"])
         #expect(transfers.exitCode == 0 && PythonText.strip(transfers.stdout) == "id")
         let apps = try await run(["print", "datatransfers"], state: ["denied/transferapps"])

@@ -1,7 +1,7 @@
 {
  "source": {
-  "gamgui_commit": "83e5533",
-  "gam_version": "7.53.01",
+  "gamgui_commit": "c4f4c3b",
+  "gam_version": "7.56.00",
   "generator": "scripts/gen_catalog_glosses.py"
  },
  "nouns": {
@@ -605,744 +605,740 @@
    "gloss": "Show Alert Center alerts."
   },
   {
-   "id": "raw.1607",
+   "id": "raw.1608",
    "gloss": "List Alert Center alerts."
   },
   {
-   "id": "raw.1610",
+   "id": "raw.1612",
    "gloss": "Create Alert Center alert feedback."
   },
   {
-   "id": "raw.1611",
+   "id": "raw.1613",
    "gloss": "Show Alert Center alert feedback."
   },
   {
-   "id": "raw.1613",
+   "id": "raw.1615",
    "gloss": "List Alert Center alert feedback."
   },
   {
-   "id": "raw.1618",
+   "id": "raw.1620",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.1620",
+   "id": "raw.1622",
    "gloss": "Update an email alias."
   },
   {
-   "id": "raw.1622",
+   "id": "raw.1624",
    "gloss": "Delete an email alias."
   },
   {
-   "id": "raw.1623",
+   "id": "raw.1625",
    "gloss": "Remove email aliases."
   },
   {
-   "id": "raw.1624",
+   "id": "raw.1626",
    "gloss": "Delete an email alias for a user."
   },
   {
-   "id": "raw.1626",
+   "id": "raw.1628",
    "gloss": "Show details for an email alias."
   },
   {
-   "id": "raw.1628",
+   "id": "raw.1630",
    "gloss": "List an email alias."
   },
   {
-   "id": "raw.1640",
+   "id": "raw.1642",
    "gloss": "Identify."
   },
   {
-   "id": "raw.1644",
+   "id": "raw.1646",
    "gloss": "List Google Analytics accounts for a user."
   },
   {
-   "id": "raw.1647",
+   "id": "raw.1649",
    "gloss": "Show Google Analytics accounts for a user."
   },
   {
-   "id": "raw.1651",
+   "id": "raw.1653",
    "gloss": "List Google Analytics account summaries for a user."
   },
   {
-   "id": "raw.1654",
+   "id": "raw.1656",
    "gloss": "Show Google Analytics account summaries for a user."
   },
   {
-   "id": "raw.1658",
+   "id": "raw.1660",
    "gloss": "List Google Analytics properties for a user."
   },
   {
-   "id": "raw.1662",
+   "id": "raw.1664",
    "gloss": "Show Google Analytics properties for a user."
   },
   {
-   "id": "raw.1667",
+   "id": "raw.1669",
    "gloss": "List Google Analytics data streams for a user."
   },
   {
-   "id": "raw.1671",
+   "id": "raw.1673",
    "gloss": "Show Google Analytics data streams for a user."
   },
   {
-   "id": "raw.1693",
+   "id": "raw.1695",
    "gloss": "Transfer."
   },
   {
-   "id": "raw.1695",
+   "id": "raw.1697",
    "gloss": "Create calendars."
   },
   {
-   "id": "raw.1696",
+   "id": "raw.1698",
    "gloss": "Update calendar sharing permissions."
   },
   {
-   "id": "raw.1697",
+   "id": "raw.1699",
    "gloss": "Delete calendar sharing permissions."
   },
   {
-   "id": "raw.1698",
+   "id": "raw.1700",
    "gloss": "Show details for calendar sharing permissions."
   },
   {
-   "id": "raw.1701",
+   "id": "raw.1703",
    "gloss": "Show calendar sharing permissions."
   },
   {
-   "id": "raw.1704",
+   "id": "raw.1706",
    "gloss": "List calendar sharing permissions."
   },
   {
-   "id": "raw.1708",
-   "gloss": "Create a calendar's sharing ACLs."
-  },
-  {
-   "id": "raw.1709",
-   "gloss": "Update."
-  },
-  {
    "id": "raw.1710",
-   "gloss": "Delete."
+   "gloss": "Create a calendar's sharing ACLs."
   },
   {
    "id": "raw.1711",
+   "gloss": "Update."
+  },
+  {
+   "id": "raw.1712",
+   "gloss": "Delete."
+  },
+  {
+   "id": "raw.1713",
    "gloss": "Calendar."
   },
   {
-   "id": "raw.1714",
+   "id": "raw.1716",
    "gloss": "Calendar."
   },
   {
-   "id": "raw.1854",
+   "id": "raw.1856",
    "gloss": "Create a calendar's sharing ACLs."
   },
   {
-   "id": "raw.1857",
+   "id": "raw.1859",
    "gloss": "Import a calendar event."
   },
   {
-   "id": "raw.1860",
+   "id": "raw.1862",
    "gloss": "Update calendar events."
   },
   {
-   "id": "raw.1864",
+   "id": "raw.1866",
    "gloss": "Delete calendar events."
   },
   {
-   "id": "raw.1866",
+   "id": "raw.1868",
    "gloss": "Purge calendar events."
   },
   {
-   "id": "raw.1868",
+   "id": "raw.1870",
    "gloss": "Wipe calendar events."
   },
   {
-   "id": "raw.1869",
+   "id": "raw.1871",
    "gloss": "Move calendar events."
   },
   {
-   "id": "raw.1870",
+   "id": "raw.1872",
    "gloss": "Empty a calendar's trash."
   },
   {
-   "id": "raw.1983",
+   "id": "raw.1985",
    "gloss": "Show details for calendar events."
   },
   {
-   "id": "raw.1986",
+   "id": "raw.1988",
    "gloss": "Show calendar events."
   },
   {
-   "id": "raw.1989",
+   "id": "raw.1991",
    "gloss": "List calendar events."
   },
   {
-   "id": "raw.1995",
+   "id": "raw.1997",
    "gloss": "Calendar."
   },
   {
-   "id": "raw.1998",
+   "id": "raw.2000",
    "gloss": "Calendar."
   },
   {
-   "id": "raw.1999",
+   "id": "raw.2001",
    "gloss": "Calendar."
-  },
-  {
-   "id": "raw.2002",
-   "gloss": "Calendar."
-  },
-  {
-   "id": "raw.2003",
-   "gloss": "Wipe."
   },
   {
    "id": "raw.2004",
    "gloss": "Calendar."
   },
   {
-   "id": "raw.2026",
+   "id": "raw.2005",
+   "gloss": "Wipe."
+  },
+  {
+   "id": "raw.2006",
+   "gloss": "Calendar."
+  },
+  {
+   "id": "raw.2028",
    "gloss": "Show a calendar's settings."
   },
   {
-   "id": "raw.2029",
+   "id": "raw.2031",
    "gloss": "List a calendar's settings."
   },
   {
-   "id": "raw.2032",
+   "id": "raw.2034",
    "gloss": "Modify."
   },
   {
-   "id": "raw.2047",
+   "id": "raw.2049",
    "gloss": "Setup Google Chat bot setup."
   },
   {
-   "id": "raw.2068",
+   "id": "raw.2070",
    "gloss": "Show details for a Chat space."
   },
   {
-   "id": "raw.2071",
+   "id": "raw.2073",
    "gloss": "Show Google Chat spaces."
   },
   {
-   "id": "raw.2074",
+   "id": "raw.2076",
    "gloss": "List Google Chat spaces."
   },
   {
-   "id": "raw.2088",
+   "id": "raw.2090",
    "gloss": "Show details for a Chat space member."
   },
   {
-   "id": "raw.2091",
+   "id": "raw.2093",
    "gloss": "Show Chat space members."
   },
   {
-   "id": "raw.2095",
+   "id": "raw.2097",
    "gloss": "List Chat space members."
   },
   {
-   "id": "raw.2101",
+   "id": "raw.2103",
    "gloss": "Create a Chat message."
   },
   {
-   "id": "raw.2106",
+   "id": "raw.2108",
    "gloss": "Update a Chat message."
   },
   {
-   "id": "raw.2108",
+   "id": "raw.2110",
    "gloss": "Delete a Chat message."
   },
   {
-   "id": "raw.2139",
+   "id": "raw.2141",
    "gloss": "Show details for a Chat message."
   },
   {
-   "id": "raw.2143",
+   "id": "raw.2145",
    "gloss": "Show details for a Google Chat event."
   },
   {
-   "id": "raw.2215",
+   "id": "raw.2217",
    "gloss": "Delete a managed Chrome browser."
   },
   {
-   "id": "raw.2216",
+   "id": "raw.2218",
    "gloss": "Update a managed Chrome browser."
   },
   {
-   "id": "raw.2217",
+   "id": "raw.2219",
    "gloss": "Move managed Chrome browsers."
   },
   {
-   "id": "raw.2224",
+   "id": "raw.2226",
    "gloss": "Show details for a managed Chrome browser."
   },
   {
-   "id": "raw.2229",
+   "id": "raw.2231",
    "gloss": "Show managed Chrome browsers."
   },
   {
-   "id": "raw.2237",
+   "id": "raw.2239",
    "gloss": "List managed Chrome browsers."
   },
   {
-   "id": "raw.2247",
+   "id": "raw.2249",
    "gloss": "Create a Chrome browser enrollment token."
   },
   {
-   "id": "raw.2251",
+   "id": "raw.2253",
    "gloss": "Revoke a Chrome browser enrollment token."
   },
   {
-   "id": "raw.2269",
+   "id": "raw.2270",
    "gloss": "Show details for a Chrome browser enrollment token."
   },
   {
-   "id": "raw.2272",
+   "id": "raw.2273",
    "gloss": "Show Chrome browser enrollment tokens."
   },
   {
-   "id": "raw.2278",
+   "id": "raw.2279",
    "gloss": "List Chrome browser enrollment tokens."
   },
   {
-   "id": "raw.2287",
+   "id": "raw.2288",
    "gloss": "List ChromeOS auto-update expiration counts."
   },
   {
-   "id": "raw.2292",
+   "id": "raw.2293",
    "gloss": "Show ChromeOS auto-update expiration counts."
   },
   {
-   "id": "raw.2300",
+   "id": "raw.2301",
    "gloss": "List ChromeOS devices needing attention."
   },
   {
-   "id": "raw.2304",
+   "id": "raw.2305",
    "gloss": "Show ChromeOS devices needing attention."
   },
   {
-   "id": "raw.2367",
+   "id": "raw.2368",
    "gloss": "Delete a Chrome browser profile."
   },
   {
-   "id": "raw.2369",
+   "id": "raw.2370",
    "gloss": "Show details for a Chrome browser profile."
   },
   {
-   "id": "raw.2371",
+   "id": "raw.2372",
    "gloss": "Show Chrome browser profiles."
   },
   {
-   "id": "raw.2376",
+   "id": "raw.2377",
    "gloss": "List Chrome browser profiles."
   },
   {
-   "id": "raw.2382",
+   "id": "raw.2383",
    "gloss": "Create a Chrome profile remote command."
   },
   {
-   "id": "raw.2386",
+   "id": "raw.2387",
    "gloss": "Show details for a Chrome profile remote command."
   },
   {
-   "id": "raw.2389",
+   "id": "raw.2390",
    "gloss": "Show Chrome profile remote commands."
   },
   {
-   "id": "raw.2391",
+   "id": "raw.2392",
    "gloss": "List Chrome profile remote commands."
   },
   {
-   "id": "raw.2396",
+   "id": "raw.2397",
    "gloss": "Show ChromeOS device counts."
   },
   {
-   "id": "raw.2399",
+   "id": "raw.2400",
    "gloss": "List ChromeOS device counts."
   },
   {
-   "id": "raw.2405",
+   "id": "raw.2406",
    "gloss": "Show ChromeOS version counts."
   },
   {
-   "id": "raw.2410",
+   "id": "raw.2411",
    "gloss": "List ChromeOS version counts."
   },
   {
-   "id": "raw.2450",
+   "id": "raw.2451",
    "gloss": "Show Chrome version history."
   },
   {
-   "id": "raw.2452",
+   "id": "raw.2453",
    "gloss": "List Chrome version history."
   },
   {
-   "id": "raw.2455",
+   "id": "raw.2456",
    "gloss": "Show Chrome version history."
   },
   {
-   "id": "raw.2458",
+   "id": "raw.2459",
    "gloss": "List Chrome version history."
   },
   {
-   "id": "raw.2462",
+   "id": "raw.2463",
    "gloss": "Show Chrome version history."
   },
   {
-   "id": "raw.2467",
+   "id": "raw.2468",
    "gloss": "List Chrome version history."
   },
   {
-   "id": "raw.2472",
+   "id": "raw.2473",
    "gloss": "Show Chrome version history."
   },
   {
-   "id": "raw.2477",
+   "id": "raw.2478",
    "gloss": "List Chrome version history."
   },
   {
-   "id": "raw.2497",
+   "id": "raw.2498",
    "gloss": "Update ChromeOS devices."
   },
   {
-   "id": "raw.2499",
+   "id": "raw.2500",
    "gloss": "Update a ChromeOS device action."
   },
   {
-   "id": "raw.2509",
+   "id": "raw.2510",
    "gloss": "Issuecommand ChromeOS devices."
   },
   {
-   "id": "raw.2512",
+   "id": "raw.2513",
    "gloss": "<crostypeentity> for a ChromeOS device."
   },
   {
-   "id": "raw.2515",
+   "id": "raw.2516",
    "gloss": "Getcommand ChromeOS devices."
   },
   {
-   "id": "raw.2518",
+   "id": "raw.2519",
    "gloss": "<crostypeentity> for a ChromeOS device."
   },
   {
-   "id": "raw.2529",
+   "id": "raw.2530",
    "gloss": "Update ChromeOS devices."
   },
   {
-   "id": "raw.2530",
+   "id": "raw.2531",
    "gloss": "Update for a ChromeOS device."
   },
   {
-   "id": "raw.2601",
+   "id": "raw.2602",
    "gloss": "Show details for ChromeOS devices."
   },
   {
-   "id": "raw.2610",
+   "id": "raw.2611",
    "gloss": "Show details for for a ChromeOS device."
   },
   {
-   "id": "raw.2625",
+   "id": "raw.2626",
    "gloss": "List ChromeOS devices."
   },
   {
-   "id": "raw.2642",
+   "id": "raw.2643",
    "gloss": "List ChromeOS devices."
   },
   {
-   "id": "raw.2654",
+   "id": "raw.2655",
    "gloss": "List ChromeOS devices."
-  },
-  {
-   "id": "raw.2680",
-   "gloss": "List for a ChromeOS device."
   },
   {
    "id": "raw.2681",
+   "gloss": "List for a ChromeOS device."
+  },
+  {
+   "id": "raw.2682",
    "gloss": "List ChromeOS devices."
   },
   {
-   "id": "raw.2685",
+   "id": "raw.2686",
    "gloss": "Show a count of ChromeOS devices."
   },
   {
-   "id": "raw.2693",
+   "id": "raw.2694",
    "gloss": "List ChromeOS device activity."
   },
   {
-   "id": "raw.2712",
+   "id": "raw.2713",
    "gloss": "List ChromeOS device activity."
   },
   {
-   "id": "raw.2721",
+   "id": "raw.2722",
    "gloss": "List ChromeOS device activity."
-  },
-  {
-   "id": "raw.2750",
-   "gloss": "Download a ChromeOS device file."
   },
   {
    "id": "raw.2751",
    "gloss": "Download a ChromeOS device file."
   },
   {
-   "id": "raw.2805",
+   "id": "raw.2752",
+   "gloss": "Download a ChromeOS device file."
+  },
+  {
+   "id": "raw.2806",
    "gloss": "Show details for ChromeOS device telemetry."
   },
   {
-   "id": "raw.2810",
+   "id": "raw.2811",
    "gloss": "Show ChromeOS device telemetry."
   },
   {
-   "id": "raw.2816",
+   "id": "raw.2817",
    "gloss": "List ChromeOS device telemetry."
   },
   {
-   "id": "raw.2832",
+   "id": "raw.2833",
    "gloss": "Create a Chrome policy image."
   },
   {
-   "id": "raw.2834",
+   "id": "raw.2835",
    "gloss": "Update a Chrome browser policy."
   },
   {
-   "id": "raw.2838",
+   "id": "raw.2839",
    "gloss": "Delete a Chrome browser policy."
   },
   {
-   "id": "raw.2842",
+   "id": "raw.2843",
    "gloss": "Show Chrome browser policies."
   },
   {
-   "id": "raw.2848",
+   "id": "raw.2849",
    "gloss": "List Chrome browser policies."
   },
   {
-   "id": "raw.2870",
+   "id": "raw.2871",
    "gloss": "Show details for a Chrome policy schema."
   },
   {
-   "id": "raw.2873",
+   "id": "raw.2874",
    "gloss": "Show Chrome policy schemas."
   },
   {
-   "id": "raw.2877",
+   "id": "raw.2878",
    "gloss": "List Chrome policy schemas."
   },
   {
-   "id": "raw.2882",
+   "id": "raw.2883",
    "gloss": "Show details for a Chrome policy schema."
   },
   {
-   "id": "raw.2883",
+   "id": "raw.2884",
    "gloss": "Show Chrome policy schemas."
   },
   {
-   "id": "raw.2886",
+   "id": "raw.2887",
    "gloss": "Create a Chrome managed network."
   },
   {
-   "id": "raw.2888",
+   "id": "raw.2889",
    "gloss": "Delete a Chrome managed network."
   },
   {
-   "id": "raw.2893",
+   "id": "raw.2894",
    "gloss": "Show details for a Chrome, Android, or web app."
   },
   {
-   "id": "raw.2896",
+   "id": "raw.2897",
    "gloss": "Show Chrome apps and extensions."
   },
   {
-   "id": "raw.2902",
+   "id": "raw.2903",
    "gloss": "List Chrome apps and extensions."
   },
   {
-   "id": "raw.2909",
+   "id": "raw.2910",
    "gloss": "Show devices running a Chrome app."
   },
   {
-   "id": "raw.2916",
+   "id": "raw.2917",
    "gloss": "List devices running a Chrome app."
   },
   {
-   "id": "raw.2924",
+   "id": "raw.2925",
    "gloss": "Show ChromeOS version counts."
   },
   {
-   "id": "raw.2929",
+   "id": "raw.2930",
    "gloss": "List ChromeOS version counts."
   },
   {
-   "id": "raw.2935",
+   "id": "raw.2936",
    "gloss": "List ChromeOS serial number validity."
   },
   {
-   "id": "raw.2941",
+   "id": "raw.2942",
    "gloss": "Show details for classification labels for a user."
   },
   {
-   "id": "raw.2944",
+   "id": "raw.2945",
    "gloss": "List classification labels for a user."
   },
   {
-   "id": "raw.2948",
+   "id": "raw.2949",
    "gloss": "Show classification labels for a user."
   },
   {
-   "id": "raw.2953",
+   "id": "raw.2954",
    "gloss": "Create a classification label's permissions for a user."
   },
   {
-   "id": "raw.2957",
+   "id": "raw.2958",
    "gloss": "Delete a classification label's permissions for a user."
   },
   {
-   "id": "raw.2960",
+   "id": "raw.2961",
    "gloss": "Remove a classification label's permissions for a user."
   },
   {
-   "id": "raw.2963",
+   "id": "raw.2964",
    "gloss": "List classification label permissions for a user."
   },
   {
-   "id": "raw.2965",
+   "id": "raw.2966",
    "gloss": "Show classification label permissions for a user."
   },
   {
-   "id": "raw.3037",
+   "id": "raw.3038",
    "gloss": "Show details for the Google Cloud organization ID."
   },
   {
-   "id": "raw.3039",
+   "id": "raw.3040",
    "gloss": "Create a context-aware access level."
   },
   {
-   "id": "raw.3040",
+   "id": "raw.3041",
    "gloss": "Update a context-aware access level."
   },
   {
-   "id": "raw.3041",
+   "id": "raw.3042",
    "gloss": "Delete a context-aware access level."
   },
   {
-   "id": "raw.3042",
+   "id": "raw.3043",
    "gloss": "Show context-aware access levels."
   },
   {
-   "id": "raw.3044",
+   "id": "raw.3045",
    "gloss": "List context-aware access levels."
   },
   {
-   "id": "raw.3064",
+   "id": "raw.3065",
    "gloss": "List Cloud Channel reseller customers."
   },
   {
-   "id": "raw.3069",
+   "id": "raw.3070",
    "gloss": "Show Cloud Channel reseller customers."
   },
   {
-   "id": "raw.3090",
+   "id": "raw.3091",
    "gloss": "List Cloud Channel customer entitlements."
   },
   {
-   "id": "raw.3096",
+   "id": "raw.3097",
    "gloss": "Show Cloud Channel customer entitlements."
   },
   {
-   "id": "raw.3115",
+   "id": "raw.3116",
    "gloss": "List Cloud Channel offers."
   },
   {
-   "id": "raw.3120",
+   "id": "raw.3121",
    "gloss": "Show Cloud Channel offers."
   },
   {
-   "id": "raw.3131",
+   "id": "raw.3132",
    "gloss": "List Cloud Channel products."
   },
   {
-   "id": "raw.3136",
+   "id": "raw.3137",
    "gloss": "Show Cloud Channel products."
   },
   {
-   "id": "raw.3148",
+   "id": "raw.3149",
    "gloss": "List Cloud Channel SKUs."
   },
   {
-   "id": "raw.3153",
+   "id": "raw.3154",
    "gloss": "Show Cloud Channel SKUs."
   },
   {
-   "id": "raw.3161",
+   "id": "raw.3162",
    "gloss": "Create a contacts delegate for a user."
   },
   {
-   "id": "raw.3162",
+   "id": "raw.3163",
    "gloss": "Delete a contacts delegate for a user."
   },
   {
-   "id": "raw.3163",
+   "id": "raw.3164",
    "gloss": "List contacts delegates for a user."
   },
   {
-   "id": "raw.3164",
+   "id": "raw.3165",
    "gloss": "Show contacts delegates for a user."
   },
   {
-   "id": "raw.3220",
+   "id": "raw.3221",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.3238",
+   "id": "raw.3239",
    "gloss": "Update a Classroom course."
   },
   {
-   "id": "raw.3256",
+   "id": "raw.3257",
    "gloss": "Update Classroom courses."
   },
   {
-   "id": "raw.3274",
+   "id": "raw.3275",
    "gloss": "Delete a Classroom course."
   },
   {
-   "id": "raw.3275",
+   "id": "raw.3276",
    "gloss": "Delete Classroom courses."
   },
   {
-   "id": "raw.3277",
+   "id": "raw.3278",
    "gloss": "Create a Classroom course."
   },
   {
-   "id": "raw.3278",
+   "id": "raw.3279",
    "gloss": "Delete an email alias."
   },
   {
-   "id": "raw.3286",
+   "id": "raw.3287",
    "gloss": "Create a Classroom announcement."
   },
   {
-   "id": "raw.3288",
+   "id": "raw.3289",
    "gloss": "Remove a Classroom announcement."
   },
   {
-   "id": "raw.3289",
+   "id": "raw.3290",
    "gloss": "Update a Classroom announcement."
   },
   {
-   "id": "raw.3292",
-   "gloss": "Create a Classroom course."
-  },
-  {
    "id": "raw.3293",
-   "gloss": "Delete a Classroom course topic."
+   "gloss": "Create a Classroom course."
   },
   {
    "id": "raw.3294",
-   "gloss": "Update a Classroom course topic."
+   "gloss": "Delete a Classroom course topic."
   },
   {
-   "id": "raw.3296",
-   "gloss": "Create a Classroom course."
+   "id": "raw.3295",
+   "gloss": "Update a Classroom course topic."
   },
   {
    "id": "raw.3297",
@@ -1350,55 +1346,55 @@
   },
   {
    "id": "raw.3298",
-   "gloss": "Delete a Classroom course."
+   "gloss": "Create a Classroom course."
   },
   {
    "id": "raw.3299",
-   "gloss": "Clear a course's teachers."
+   "gloss": "Delete a Classroom course."
   },
   {
    "id": "raw.3300",
-   "gloss": "Sync a course's teachers."
+   "gloss": "Clear a course's teachers."
   },
   {
    "id": "raw.3301",
+   "gloss": "Sync a course's teachers."
+  },
+  {
+   "id": "raw.3302",
    "gloss": "Sync students in a Classroom course."
   },
   {
-   "id": "raw.3303",
+   "id": "raw.3304",
    "gloss": "Create Classroom courses."
   },
   {
-   "id": "raw.3304",
+   "id": "raw.3305",
    "gloss": "Delete an email alias."
   },
   {
-   "id": "raw.3306",
+   "id": "raw.3307",
    "gloss": "Create a Classroom announcement."
   },
   {
-   "id": "raw.3308",
+   "id": "raw.3309",
    "gloss": "Remove a Classroom announcement."
   },
   {
-   "id": "raw.3309",
+   "id": "raw.3310",
    "gloss": "Update a Classroom announcement."
   },
   {
-   "id": "raw.3312",
-   "gloss": "Create Classroom courses."
-  },
-  {
    "id": "raw.3313",
-   "gloss": "Delete a Classroom course topic."
+   "gloss": "Create Classroom courses."
   },
   {
    "id": "raw.3314",
-   "gloss": "Update a Classroom course topic."
+   "gloss": "Delete a Classroom course topic."
   },
   {
-   "id": "raw.3316",
-   "gloss": "Create Classroom courses."
+   "id": "raw.3315",
+   "gloss": "Update a Classroom course topic."
   },
   {
    "id": "raw.3317",
@@ -1406,695 +1402,695 @@
   },
   {
    "id": "raw.3318",
-   "gloss": "Delete Classroom courses."
+   "gloss": "Create Classroom courses."
   },
   {
    "id": "raw.3319",
-   "gloss": "Clear a course's teachers."
+   "gloss": "Delete Classroom courses."
   },
   {
    "id": "raw.3320",
-   "gloss": "Sync a course's teachers."
+   "gloss": "Clear a course's teachers."
   },
   {
    "id": "raw.3321",
+   "gloss": "Sync a course's teachers."
+  },
+  {
+   "id": "raw.3322",
    "gloss": "Sync students in a Classroom course."
   },
   {
-   "id": "raw.3323",
+   "id": "raw.3324",
    "gloss": "Show details for a Classroom course."
   },
   {
-   "id": "raw.3327",
+   "id": "raw.3328",
    "gloss": "Show details for Classroom courses."
   },
   {
-   "id": "raw.3331",
+   "id": "raw.3332",
    "gloss": "List Classroom courses."
   },
   {
-   "id": "raw.3342",
+   "id": "raw.3343",
    "gloss": "List classroom course participants."
   },
   {
-   "id": "raw.3348",
+   "id": "raw.3349",
    "gloss": "List classroom course student/teacher counts."
   },
   {
-   "id": "raw.3443",
+   "id": "raw.3444",
    "gloss": "List classroom course announcements."
   },
   {
-   "id": "raw.3451",
+   "id": "raw.3452",
    "gloss": "List classroom course materials."
   },
   {
-   "id": "raw.3460",
+   "id": "raw.3461",
    "gloss": "List classroom coursework submissions."
   },
   {
-   "id": "raw.3468",
+   "id": "raw.3469",
    "gloss": "List classroom course topics."
   },
   {
-   "id": "raw.3473",
+   "id": "raw.3474",
    "gloss": "List classroom coursework items."
   },
   {
-   "id": "raw.3486",
+   "id": "raw.3487",
    "gloss": "Create Classroom course student groups."
   },
   {
-   "id": "raw.3490",
+   "id": "raw.3491",
    "gloss": "Update Classroom course student groups."
   },
   {
-   "id": "raw.3491",
+   "id": "raw.3492",
    "gloss": "Delete Classroom course student groups."
   },
   {
-   "id": "raw.3492",
+   "id": "raw.3493",
    "gloss": "Clear Classroom course student groups."
   },
   {
-   "id": "raw.3494",
+   "id": "raw.3495",
    "gloss": "List Classroom course student groups."
   },
   {
-   "id": "raw.3498",
+   "id": "raw.3499",
    "gloss": "Create course student-group members."
   },
   {
-   "id": "raw.3499",
+   "id": "raw.3500",
    "gloss": "Delete course student-group members."
   },
   {
-   "id": "raw.3500",
+   "id": "raw.3501",
    "gloss": "Sync course student-group members."
   },
   {
-   "id": "raw.3501",
+   "id": "raw.3502",
    "gloss": "Clear a course student group's members."
   },
   {
-   "id": "raw.3502",
+   "id": "raw.3503",
    "gloss": "List course student-group members."
   },
   {
-   "id": "raw.3508",
+   "id": "raw.3509",
    "gloss": "Create a Classroom invitation for a user."
   },
   {
-   "id": "raw.3511",
+   "id": "raw.3512",
    "gloss": "Accept a Classroom invitation for a user."
   },
   {
-   "id": "raw.3512",
+   "id": "raw.3513",
    "gloss": "Delete a Classroom invitation for a user."
   },
   {
-   "id": "raw.3513",
+   "id": "raw.3514",
    "gloss": "Show Classroom invitations for a user."
   },
   {
-   "id": "raw.3515",
+   "id": "raw.3516",
    "gloss": "List Classroom invitations for a user."
   },
   {
-   "id": "raw.3518",
+   "id": "raw.3519",
    "gloss": "Delete a Classroom invitation."
   },
   {
-   "id": "raw.3519",
+   "id": "raw.3520",
    "gloss": "Show Classroom invitations."
   },
   {
-   "id": "raw.3522",
+   "id": "raw.3523",
    "gloss": "List Classroom invitations."
   },
   {
-   "id": "raw.3535",
+   "id": "raw.3536",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.3536",
-   "gloss": "Cancel a student guardian invitation."
-  },
-  {
    "id": "raw.3537",
-   "gloss": "Delete a student's guardians for a user."
+   "gloss": "Cancel a student guardian invitation."
   },
   {
    "id": "raw.3538",
-   "gloss": "Clear a student's guardians for a user."
+   "gloss": "Delete a student's guardians for a user."
   },
   {
    "id": "raw.3539",
-   "gloss": "Sync a student's guardians for a user."
+   "gloss": "Clear a student's guardians for a user."
   },
   {
    "id": "raw.3540",
+   "gloss": "Sync a student's guardians for a user."
+  },
+  {
+   "id": "raw.3541",
    "gloss": "Show a student's guardians for a user."
   },
   {
-   "id": "raw.3543",
+   "id": "raw.3544",
    "gloss": "List a student's guardians for a user."
   },
   {
-   "id": "raw.3549",
-   "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
    "id": "raw.3550",
-   "gloss": "Cancel a student guardian invitation."
+   "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
    "id": "raw.3551",
-   "gloss": "Delete a student's guardians."
+   "gloss": "Cancel a student guardian invitation."
   },
   {
    "id": "raw.3552",
+   "gloss": "Delete a student's guardians."
+  },
+  {
+   "id": "raw.3553",
    "gloss": "Show a student's guardians."
   },
   {
-   "id": "raw.3556",
+   "id": "raw.3557",
    "gloss": "List a student's guardians."
   },
   {
-   "id": "raw.3562",
+   "id": "raw.3563",
    "gloss": "List a student's guardians."
-  },
-  {
-   "id": "raw.3568",
-   "gloss": "List a user's Classroom profile."
   },
   {
    "id": "raw.3569",
+   "gloss": "List a user's Classroom profile."
+  },
+  {
+   "id": "raw.3570",
    "gloss": "Show a user's Classroom profile."
   },
   {
-   "id": "raw.3588",
+   "id": "raw.3589",
    "gloss": "Update the customer (Workspace account)."
   },
   {
-   "id": "raw.3590",
+   "id": "raw.3591",
    "gloss": "Show details for the customer (Workspace account)."
   },
   {
-   "id": "raw.3592",
+   "id": "raw.3593",
    "gloss": "Show details for the GAM customer instance."
   },
   {
-   "id": "raw.3594",
+   "id": "raw.3595",
    "gloss": "Show details for the customer ID."
   },
   {
-   "id": "raw.3596",
+   "id": "raw.3597",
    "gloss": "Show details for the Google Cloud organization ID."
   },
   {
-   "id": "raw.3600",
+   "id": "raw.3601",
    "gloss": "List data transfer apps."
   },
   {
-   "id": "raw.3611",
+   "id": "raw.3612",
    "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
-   "id": "raw.3615",
-   "gloss": "Show details for a data transfer."
   },
   {
    "id": "raw.3616",
+   "gloss": "Show details for a data transfer."
+  },
+  {
+   "id": "raw.3617",
    "gloss": "List data transfers between users."
   },
   {
-   "id": "raw.3620",
+   "id": "raw.3621",
    "gloss": "Show data transfers between users."
   },
   {
-   "id": "raw.3628",
-   "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
    "id": "raw.3629",
-   "gloss": "Update a domain."
+   "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
    "id": "raw.3630",
+   "gloss": "Update a domain."
+  },
+  {
+   "id": "raw.3631",
    "gloss": "Delete a domain."
   },
   {
-   "id": "raw.3632",
+   "id": "raw.3633",
    "gloss": "Show details for a domain."
   },
   {
-   "id": "raw.3634",
+   "id": "raw.3635",
    "gloss": "List domains."
   },
   {
-   "id": "raw.3637",
+   "id": "raw.3638",
    "gloss": "Show domains."
   },
   {
-   "id": "raw.3641",
+   "id": "raw.3642",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.3642",
+   "id": "raw.3643",
    "gloss": "Delete a domain alias."
   },
   {
-   "id": "raw.3644",
+   "id": "raw.3645",
    "gloss": "Show details for a domain alias."
   },
   {
-   "id": "raw.3646",
+   "id": "raw.3647",
    "gloss": "List domain aliases."
   },
   {
-   "id": "raw.3649",
+   "id": "raw.3650",
    "gloss": "Show domain aliases."
   },
   {
-   "id": "raw.3705",
+   "id": "raw.3706",
    "gloss": "Create a domain contact."
   },
   {
-   "id": "raw.3707",
+   "id": "raw.3708",
    "gloss": "Update domain contacts."
   },
   {
-   "id": "raw.3708",
+   "id": "raw.3709",
    "gloss": "Clear domain contacts."
   },
   {
-   "id": "raw.3711",
+   "id": "raw.3712",
    "gloss": "Dedup domain contacts."
   },
   {
-   "id": "raw.3712",
+   "id": "raw.3713",
    "gloss": "Delete domain contacts."
   },
   {
-   "id": "raw.3714",
+   "id": "raw.3715",
    "gloss": "Update domain contact photos."
   },
   {
-   "id": "raw.3716",
+   "id": "raw.3717",
    "gloss": "Download domain contact photos."
   },
   {
-   "id": "raw.3718",
+   "id": "raw.3719",
    "gloss": "Delete domain contact photos."
   },
   {
-   "id": "raw.3762",
+   "id": "raw.3763",
    "gloss": "Show details for domain contacts."
   },
   {
-   "id": "raw.3766",
+   "id": "raw.3767",
    "gloss": "Show domain contacts."
   },
   {
-   "id": "raw.3770",
+   "id": "raw.3771",
    "gloss": "List domain contacts."
   },
   {
-   "id": "raw.3817",
+   "id": "raw.3818",
    "gloss": "Show details for domain shared contacts."
   },
   {
-   "id": "raw.3820",
+   "id": "raw.3821",
    "gloss": "List domain shared contacts."
   },
   {
-   "id": "raw.3826",
+   "id": "raw.3827",
    "gloss": "Show domain shared contacts."
   },
   {
-   "id": "raw.3833",
+   "id": "raw.3834",
    "gloss": "Show details for people directory profiles."
   },
   {
-   "id": "raw.3836",
+   "id": "raw.3837",
    "gloss": "List people directory profiles."
   },
   {
-   "id": "raw.3841",
+   "id": "raw.3842",
    "gloss": "Show people directory profiles."
   },
   {
-   "id": "raw.3849",
+   "id": "raw.3850",
    "gloss": "Create."
   },
   {
-   "id": "raw.3851",
+   "id": "raw.3852",
    "gloss": "Delete."
   },
   {
-   "id": "raw.3852",
+   "id": "raw.3853",
    "gloss": "List."
   },
   {
-   "id": "raw.3933",
+   "id": "raw.3934",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.3938",
+   "id": "raw.3939",
    "gloss": "Update a group."
   },
   {
-   "id": "raw.3944",
+   "id": "raw.3945",
    "gloss": "Update a group."
   },
   {
-   "id": "raw.3950",
+   "id": "raw.3951",
    "gloss": "Update a group."
   },
   {
-   "id": "raw.3955",
+   "id": "raw.3956",
    "gloss": "Update a group."
   },
   {
-   "id": "raw.3963",
+   "id": "raw.3964",
    "gloss": "Update a group."
   },
   {
-   "id": "raw.3970",
+   "id": "raw.3971",
    "gloss": "Update a group."
   },
   {
-   "id": "raw.3976",
+   "id": "raw.3977",
    "gloss": "Delete a group."
   },
   {
-   "id": "raw.4056",
+   "id": "raw.4057",
    "gloss": "Show details for a group."
   },
   {
-   "id": "raw.4066",
+   "id": "raw.4067",
    "gloss": "List groups."
   },
   {
-   "id": "raw.4089",
+   "id": "raw.4090",
    "gloss": "List a group's membership tree."
   },
   {
-   "id": "raw.4092",
+   "id": "raw.4093",
    "gloss": "Show a group's membership tree."
   },
   {
-   "id": "raw.4106",
+   "id": "raw.4107",
    "gloss": "Show details for a group member for a user."
   },
   {
-   "id": "raw.4107",
+   "id": "raw.4108",
    "gloss": "Show details for a group member."
   },
   {
-   "id": "raw.4108",
+   "id": "raw.4109",
    "gloss": "List group members."
   },
   {
-   "id": "raw.4130",
+   "id": "raw.4131",
    "gloss": "Show group members."
   },
   {
-   "id": "raw.4163",
+   "id": "raw.4164",
    "gloss": "Create a Cloud Identity group."
   },
   {
-   "id": "raw.4169",
+   "id": "raw.4170",
    "gloss": "Update a Cloud Identity group."
   },
   {
-   "id": "raw.4178",
+   "id": "raw.4179",
    "gloss": "Update Cloud Identity groups."
   },
   {
-   "id": "raw.4183",
+   "id": "raw.4184",
    "gloss": "Update Cloud Identity groups."
   },
   {
-   "id": "raw.4188",
+   "id": "raw.4189",
    "gloss": "Update Cloud Identity groups."
   },
   {
-   "id": "raw.4193",
+   "id": "raw.4194",
    "gloss": "Update Cloud Identity groups."
   },
   {
-   "id": "raw.4198",
+   "id": "raw.4199",
    "gloss": "Update Cloud Identity groups."
   },
   {
-   "id": "raw.4202",
+   "id": "raw.4203",
    "gloss": "Delete Cloud Identity groups."
   },
   {
-   "id": "raw.4204",
+   "id": "raw.4205",
    "gloss": "Show details for Cloud Identity groups."
   },
   {
-   "id": "raw.4213",
+   "id": "raw.4214",
    "gloss": "List Cloud Identity groups."
   },
   {
-   "id": "raw.4241",
+   "id": "raw.4242",
    "gloss": "Show details for a Cloud Identity group member for a user."
   },
   {
-   "id": "raw.4242",
+   "id": "raw.4243",
    "gloss": "Show details for a Cloud Identity group member."
   },
   {
-   "id": "raw.4243",
+   "id": "raw.4244",
    "gloss": "List Cloud Identity group members."
   },
   {
-   "id": "raw.4258",
+   "id": "raw.4259",
    "gloss": "Show Cloud Identity group members."
   },
   {
-   "id": "raw.4277",
+   "id": "raw.4278",
    "gloss": "Create allowlisteddomains."
   },
   {
-   "id": "raw.4278",
+   "id": "raw.4279",
    "gloss": "Delete allowlisteddomains."
   },
   {
-   "id": "raw.4279",
+   "id": "raw.4280",
    "gloss": "Show details for allowlisteddomain."
   },
   {
-   "id": "raw.4281",
+   "id": "raw.4282",
    "gloss": "List allowlisteddomains."
   },
   {
-   "id": "raw.4284",
+   "id": "raw.4285",
    "gloss": "Show allowlisteddomains."
   },
   {
-   "id": "raw.4352",
+   "id": "raw.4353",
    "gloss": "Create a Cloud Identity device."
   },
   {
-   "id": "raw.4353",
+   "id": "raw.4354",
    "gloss": "Delete a Cloud Identity device."
   },
   {
-   "id": "raw.4354",
+   "id": "raw.4355",
    "gloss": "Update a Cloud Identity device."
   },
   {
-   "id": "raw.4355",
+   "id": "raw.4356",
    "gloss": "Cancelwipe a Cloud Identity device."
   },
   {
-   "id": "raw.4356",
+   "id": "raw.4357",
    "gloss": "Wipe a Cloud Identity device."
   },
   {
-   "id": "raw.4358",
+   "id": "raw.4359",
    "gloss": "Sync Cloud Identity devices."
   },
   {
-   "id": "raw.4368",
+   "id": "raw.4369",
    "gloss": "Show details for a Cloud Identity device."
   },
   {
-   "id": "raw.4372",
+   "id": "raw.4373",
    "gloss": "List Cloud Identity devices."
   },
   {
-   "id": "raw.4388",
+   "id": "raw.4389",
    "gloss": "Delete a user on a managed device."
   },
   {
-   "id": "raw.4389",
+   "id": "raw.4390",
    "gloss": "Update a user on a managed device."
   },
   {
-   "id": "raw.4390",
+   "id": "raw.4391",
    "gloss": "Approve a user on a managed device."
   },
   {
-   "id": "raw.4391",
+   "id": "raw.4392",
    "gloss": "Block a user on a managed device."
   },
   {
-   "id": "raw.4392",
+   "id": "raw.4393",
    "gloss": "Cancelwipe a user on a managed device."
   },
   {
-   "id": "raw.4393",
+   "id": "raw.4394",
    "gloss": "Wipe a user on a managed device."
   },
   {
-   "id": "raw.4395",
+   "id": "raw.4396",
    "gloss": "Show details for a user on a managed device."
   },
   {
-   "id": "raw.4398",
+   "id": "raw.4399",
    "gloss": "List managed device users."
   },
   {
-   "id": "raw.4406",
+   "id": "raw.4407",
    "gloss": "Show details for a device user's state."
   },
   {
-   "id": "raw.4407",
+   "id": "raw.4408",
    "gloss": "Update a device user's state."
   },
   {
-   "id": "raw.4415",
+   "id": "raw.4416",
    "gloss": "Show details for Cloud Identity policies."
   },
   {
-   "id": "raw.4418",
+   "id": "raw.4419",
    "gloss": "List Cloud Identity policies."
   },
   {
-   "id": "raw.4422",
+   "id": "raw.4423",
    "gloss": "Show Cloud Identity policies."
   },
   {
-   "id": "raw.4427",
+   "id": "raw.4428",
    "gloss": "Create a Cloud Identity policy."
   },
   {
-   "id": "raw.4430",
+   "id": "raw.4431",
    "gloss": "Update a Cloud Identity policy."
   },
   {
-   "id": "raw.4433",
+   "id": "raw.4434",
    "gloss": "Delete Cloud Identity policies."
   },
   {
-   "id": "raw.4442",
+   "id": "raw.4443",
    "gloss": "Create an inbound SSO profile."
   },
   {
-   "id": "raw.4445",
+   "id": "raw.4446",
    "gloss": "Update an inbound SSO profile."
   },
   {
-   "id": "raw.4448",
+   "id": "raw.4449",
    "gloss": "Delete an inbound SSO profile."
   },
   {
-   "id": "raw.4450",
+   "id": "raw.4451",
    "gloss": "Show details for an inbound SSO profile."
   },
   {
-   "id": "raw.4452",
+   "id": "raw.4453",
    "gloss": "Show inbound SSO profiles."
   },
   {
-   "id": "raw.4454",
+   "id": "raw.4455",
    "gloss": "List inbound SSO profiles."
   },
   {
-   "id": "raw.4459",
+   "id": "raw.4460",
    "gloss": "Create inbound SSO credentials."
   },
   {
-   "id": "raw.4461",
+   "id": "raw.4462",
    "gloss": "Delete inbound SSO credentials."
   },
   {
-   "id": "raw.4463",
+   "id": "raw.4464",
    "gloss": "Show details for inbound SSO credentials."
   },
   {
-   "id": "raw.4465",
+   "id": "raw.4466",
    "gloss": "Show inbound SSO credentials."
   },
   {
-   "id": "raw.4467",
+   "id": "raw.4468",
    "gloss": "List inbound SSO credentials."
   },
   {
-   "id": "raw.4478",
+   "id": "raw.4479",
    "gloss": "Create an inbound SSO assignment."
   },
   {
-   "id": "raw.4482",
+   "id": "raw.4483",
    "gloss": "Update an inbound SSO assignment."
   },
   {
-   "id": "raw.4486",
+   "id": "raw.4487",
    "gloss": "Delete an inbound SSO assignment."
   },
   {
-   "id": "raw.4488",
+   "id": "raw.4489",
    "gloss": "Show details for an inbound SSO assignment."
   },
   {
-   "id": "raw.4490",
+   "id": "raw.4491",
    "gloss": "Show inbound SSO assignments."
   },
   {
-   "id": "raw.4492",
+   "id": "raw.4493",
    "gloss": "List inbound SSO assignments."
   },
   {
-   "id": "raw.4497",
+   "id": "raw.4498",
    "gloss": "List license assignments."
   },
   {
-   "id": "raw.4500",
+   "id": "raw.4501",
    "gloss": "Show license assignments."
   },
   {
-   "id": "raw.4503",
+   "id": "raw.4504",
    "gloss": "Show configlicenseskus."
   },
   {
-   "id": "raw.4515",
+   "id": "raw.4516",
    "gloss": "Update a mobile device."
   },
   {
-   "id": "raw.4517",
+   "id": "raw.4518",
    "gloss": "Delete a mobile device."
   },
   {
-   "id": "raw.4565",
+   "id": "raw.4566",
    "gloss": "Show details for a mobile device."
   },
   {
-   "id": "raw.4568",
+   "id": "raw.4569",
    "gloss": "List a mobile device."
   },
   {
-   "id": "raw.4587",
-   "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
    "id": "raw.4588",
-   "gloss": "Update an organizational unit."
+   "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
    "id": "raw.4589",
@@ -2114,11 +2110,11 @@
   },
   {
    "id": "raw.4593",
-   "gloss": "Delete an organizational unit."
+   "gloss": "Update an organizational unit."
   },
   {
-   "id": "raw.4595",
-   "gloss": "Update organizational units."
+   "id": "raw.4594",
+   "gloss": "Delete an organizational unit."
   },
   {
    "id": "raw.4596",
@@ -2138,2390 +2134,2394 @@
   },
   {
    "id": "raw.4600",
+   "gloss": "Update organizational units."
+  },
+  {
+   "id": "raw.4601",
    "gloss": "Delete organizational units."
   },
   {
-   "id": "raw.4602",
+   "id": "raw.4603",
    "gloss": "Show details for an organizational unit."
   },
   {
-   "id": "raw.4604",
+   "id": "raw.4605",
    "gloss": "Show details for organizational units."
   },
   {
-   "id": "raw.4612",
+   "id": "raw.4613",
    "gloss": "List organizational units."
   },
   {
-   "id": "raw.4619",
+   "id": "raw.4620",
    "gloss": "Show the organizational unit tree."
   },
   {
-   "id": "raw.4629",
+   "id": "raw.4630",
    "gloss": "Check an organizational unit."
   },
   {
-   "id": "raw.4658",
+   "id": "raw.4659",
    "gloss": "Create a managed printer."
   },
   {
-   "id": "raw.4659",
+   "id": "raw.4660",
    "gloss": "Update a managed printer."
   },
   {
-   "id": "raw.4660",
+   "id": "raw.4661",
    "gloss": "Delete a managed printer."
   },
   {
-   "id": "raw.4664",
+   "id": "raw.4665",
    "gloss": "Show details for a managed printer."
   },
   {
-   "id": "raw.4667",
+   "id": "raw.4668",
    "gloss": "Show managed printers."
   },
   {
-   "id": "raw.4673",
+   "id": "raw.4674",
    "gloss": "List managed printers."
   },
   {
-   "id": "raw.4679",
+   "id": "raw.4680",
    "gloss": "Show supported printer models."
   },
   {
-   "id": "raw.4682",
+   "id": "raw.4683",
    "gloss": "List supported printer models."
   },
   {
-   "id": "raw.4688",
+   "id": "raw.4689",
    "gloss": "Report on report usage parameters."
   },
   {
-   "id": "raw.4689",
+   "id": "raw.4690",
    "gloss": "Report on usage reports."
   },
   {
-   "id": "raw.4696",
+   "id": "raw.4697",
    "gloss": "Report on usage reports."
   },
   {
-   "id": "raw.4743",
+   "id": "raw.4744",
    "gloss": "Report on."
   },
   {
-   "id": "raw.4776",
+   "id": "raw.4778",
    "gloss": "Report on customer usage reports."
   },
   {
-   "id": "raw.4794",
+   "id": "raw.4796",
    "gloss": "Report on users."
   },
   {
-   "id": "raw.4822",
+   "id": "raw.4824",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.4823",
+   "id": "raw.4825",
    "gloss": "Update a reseller customer."
   },
   {
-   "id": "raw.4824",
+   "id": "raw.4826",
    "gloss": "Show details for a reseller customer."
   },
   {
-   "id": "raw.4826",
+   "id": "raw.4828",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.4829",
+   "id": "raw.4831",
    "gloss": "Update a reseller customer subscription."
   },
   {
-   "id": "raw.4834",
+   "id": "raw.4836",
    "gloss": "Delete a reseller customer subscription."
   },
   {
-   "id": "raw.4835",
+   "id": "raw.4837",
    "gloss": "Show details for a reseller customer subscription."
   },
   {
-   "id": "raw.4837",
+   "id": "raw.4839",
    "gloss": "Show reseller subscriptions."
   },
   {
-   "id": "raw.4841",
+   "id": "raw.4843",
    "gloss": "List reseller subscriptions."
   },
   {
-   "id": "raw.4916",
-   "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
-   "id": "raw.4917",
-   "gloss": "Update a building."
-  },
-  {
    "id": "raw.4918",
-   "gloss": "Delete a building."
+   "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
    "id": "raw.4919",
-   "gloss": "Show details for a building."
+   "gloss": "Update a building."
+  },
+  {
+   "id": "raw.4920",
+   "gloss": "Delete a building."
   },
   {
    "id": "raw.4921",
+   "gloss": "Show details for a building."
+  },
+  {
+   "id": "raw.4923",
    "gloss": "Show resource buildings."
   },
   {
-   "id": "raw.4924",
+   "id": "raw.4926",
    "gloss": "List resource buildings."
   },
   {
-   "id": "raw.4928",
-   "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
-   "id": "raw.4929",
-   "gloss": "Update a resource feature."
-  },
-  {
    "id": "raw.4930",
-   "gloss": "Delete a resource feature."
+   "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
    "id": "raw.4931",
-   "gloss": "Show resource features."
+   "gloss": "Update a resource feature."
   },
   {
    "id": "raw.4932",
-   "gloss": "List resource features."
+   "gloss": "Delete a resource feature."
+  },
+  {
+   "id": "raw.4933",
+   "gloss": "Show resource features."
   },
   {
    "id": "raw.4934",
-   "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
-   "id": "raw.4935",
-   "gloss": "Update a resource calendar."
+   "gloss": "List resource features."
   },
   {
    "id": "raw.4936",
-   "gloss": "Delete a resource calendar."
+   "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
    "id": "raw.4937",
+   "gloss": "Update a resource calendar."
+  },
+  {
+   "id": "raw.4938",
+   "gloss": "Delete a resource calendar."
+  },
+  {
+   "id": "raw.4939",
    "gloss": "Show details for a resource calendar."
   },
   {
-   "id": "raw.4941",
+   "id": "raw.4943",
    "gloss": "Update calendar resources."
   },
   {
-   "id": "raw.4942",
+   "id": "raw.4944",
    "gloss": "Delete calendar resources."
   },
   {
-   "id": "raw.4943",
+   "id": "raw.4945",
    "gloss": "Show details for calendar resources."
   },
   {
-   "id": "raw.4947",
+   "id": "raw.4949",
    "gloss": "Show calendar resources."
   },
   {
-   "id": "raw.4951",
+   "id": "raw.4953",
    "gloss": "List calendar resources."
   },
   {
-   "id": "raw.4967",
+   "id": "raw.4969",
    "gloss": "Create a resource calendar."
   },
   {
-   "id": "raw.4968",
+   "id": "raw.4970",
    "gloss": "Update calendar sharing permissions."
   },
   {
-   "id": "raw.4969",
+   "id": "raw.4971",
    "gloss": "Delete calendar sharing permissions."
-  },
-  {
-   "id": "raw.4970",
-   "gloss": "Show details for calendar sharing permissions."
   },
   {
    "id": "raw.4972",
-   "gloss": "Show calendar sharing permissions."
-  },
-  {
-   "id": "raw.4975",
-   "gloss": "List calendar sharing permissions."
-  },
-  {
-   "id": "raw.4979",
-   "gloss": "Create calendar resources."
-  },
-  {
-   "id": "raw.4980",
-   "gloss": "Update calendar sharing permissions."
-  },
-  {
-   "id": "raw.4981",
-   "gloss": "Delete calendar sharing permissions."
-  },
-  {
-   "id": "raw.4982",
    "gloss": "Show details for calendar sharing permissions."
   },
   {
-   "id": "raw.4984",
+   "id": "raw.4974",
    "gloss": "Show calendar sharing permissions."
   },
   {
-   "id": "raw.4987",
+   "id": "raw.4977",
    "gloss": "List calendar sharing permissions."
   },
   {
-   "id": "raw.5000",
-   "gloss": "Create a Google Cloud project (for GAM)."
+   "id": "raw.4981",
+   "gloss": "Create calendar resources."
   },
   {
-   "id": "raw.5001",
-   "gloss": "Update a custom user schema."
+   "id": "raw.4982",
+   "gloss": "Update calendar sharing permissions."
+  },
+  {
+   "id": "raw.4983",
+   "gloss": "Delete calendar sharing permissions."
+  },
+  {
+   "id": "raw.4984",
+   "gloss": "Show details for calendar sharing permissions."
+  },
+  {
+   "id": "raw.4986",
+   "gloss": "Show calendar sharing permissions."
+  },
+  {
+   "id": "raw.4989",
+   "gloss": "List calendar sharing permissions."
   },
   {
    "id": "raw.5002",
-   "gloss": "Delete a custom user schema."
+   "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
    "id": "raw.5003",
-   "gloss": "Show details for a custom user schema."
+   "gloss": "Update a custom user schema."
+  },
+  {
+   "id": "raw.5004",
+   "gloss": "Delete a custom user schema."
   },
   {
    "id": "raw.5005",
+   "gloss": "Show details for a custom user schema."
+  },
+  {
+   "id": "raw.5007",
    "gloss": "Update custom user schemas."
   },
   {
-   "id": "raw.5006",
+   "id": "raw.5008",
    "gloss": "Delete custom user schemas."
   },
   {
-   "id": "raw.5008",
+   "id": "raw.5010",
    "gloss": "Show details for custom user schemas."
   },
   {
-   "id": "raw.5009",
+   "id": "raw.5011",
    "gloss": "Show a custom user schema."
   },
   {
-   "id": "raw.5010",
+   "id": "raw.5012",
    "gloss": "List a custom user schema."
   },
   {
-   "id": "raw.5020",
+   "id": "raw.5022",
    "gloss": "Sendemail email recipients."
   },
   {
-   "id": "raw.5031",
+   "id": "raw.5033",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.5042",
+   "id": "raw.5044",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.5053",
+   "id": "raw.5055",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.5095",
+   "id": "raw.5097",
    "gloss": "Show shared drive themes."
   },
   {
-   "id": "raw.5096",
+   "id": "raw.5098",
    "gloss": "Create a shared drive."
   },
   {
-   "id": "raw.5103",
+   "id": "raw.5105",
    "gloss": "Update a shared drive."
   },
   {
-   "id": "raw.5107",
+   "id": "raw.5109",
    "gloss": "Delete a shared drive."
   },
   {
-   "id": "raw.5109",
+   "id": "raw.5111",
    "gloss": "Hide a shared drive."
   },
   {
-   "id": "raw.5110",
+   "id": "raw.5112",
    "gloss": "Unhide a shared drive."
   },
   {
-   "id": "raw.5111",
+   "id": "raw.5113",
    "gloss": "Show details for a shared drive."
   },
   {
-   "id": "raw.5114",
+   "id": "raw.5116",
    "gloss": "Show a shared drive's details."
   },
   {
-   "id": "raw.5117",
+   "id": "raw.5119",
    "gloss": "List shared drives."
   },
   {
-   "id": "raw.5123",
+   "id": "raw.5125",
    "gloss": "Show shared drives."
   },
   {
-   "id": "raw.5130",
+   "id": "raw.5132",
    "gloss": "List Shared Drive organizers."
   },
   {
-   "id": "raw.5142",
+   "id": "raw.5144",
    "gloss": "List Shared Drives in an OU."
   },
   {
-   "id": "raw.5145",
+   "id": "raw.5147",
    "gloss": "Show Shared Drives in an OU."
   },
   {
-   "id": "raw.5151",
+   "id": "raw.5153",
    "gloss": "Create a shared drive for a user."
   },
   {
-   "id": "raw.5158",
+   "id": "raw.5160",
    "gloss": "Update a shared drive for a user."
-  },
-  {
-   "id": "raw.5162",
-   "gloss": "Delete a shared drive for a user."
   },
   {
    "id": "raw.5164",
-   "gloss": "Show details for a shared drive for a user."
-  },
-  {
-   "id": "raw.5167",
-   "gloss": "Show a shared drive's details for a user."
-  },
-  {
-   "id": "raw.5170",
-   "gloss": "List shared drives for a user."
-  },
-  {
-   "id": "raw.5176",
-   "gloss": "Show shared drives for a user."
-  },
-  {
-   "id": "raw.5185",
-   "gloss": "Create a shared drive for a user."
-  },
-  {
-   "id": "raw.5192",
-   "gloss": "Update a shared drive for a user."
-  },
-  {
-   "id": "raw.5196",
    "gloss": "Delete a shared drive for a user."
   },
   {
-   "id": "raw.5198",
+   "id": "raw.5166",
    "gloss": "Show details for a shared drive for a user."
   },
   {
-   "id": "raw.5201",
+   "id": "raw.5169",
    "gloss": "Show a shared drive's details for a user."
   },
   {
-   "id": "raw.5204",
+   "id": "raw.5172",
    "gloss": "List shared drives for a user."
   },
   {
-   "id": "raw.5211",
+   "id": "raw.5178",
    "gloss": "Show shared drives for a user."
   },
   {
-   "id": "raw.5261",
+   "id": "raw.5187",
+   "gloss": "Create a shared drive for a user."
+  },
+  {
+   "id": "raw.5194",
+   "gloss": "Update a shared drive for a user."
+  },
+  {
+   "id": "raw.5198",
+   "gloss": "Delete a shared drive for a user."
+  },
+  {
+   "id": "raw.5200",
+   "gloss": "Show details for a shared drive for a user."
+  },
+  {
+   "id": "raw.5203",
+   "gloss": "Show a shared drive's details for a user."
+  },
+  {
+   "id": "raw.5206",
+   "gloss": "List shared drives for a user."
+  },
+  {
+   "id": "raw.5213",
+   "gloss": "Show shared drives for a user."
+  },
+  {
+   "id": "raw.5263",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.5269",
+   "id": "raw.5271",
    "gloss": "Update a Drive file's sharing permissions."
   },
   {
-   "id": "raw.5273",
+   "id": "raw.5275",
    "gloss": "Delete a Drive file's sharing permissions."
   },
   {
-   "id": "raw.5275",
+   "id": "raw.5277",
    "gloss": "Show details for a Drive file's sharing permissions."
   },
   {
-   "id": "raw.5279",
+   "id": "raw.5281",
    "gloss": "Show a shared drive file's permissions."
   },
   {
-   "id": "raw.5287",
+   "id": "raw.5289",
    "gloss": "List a shared drive file's permissions."
   },
   {
-   "id": "raw.5296",
+   "id": "raw.5298",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.5299",
+   "id": "raw.5301",
    "gloss": "Delete shared drive file permissions."
   },
   {
-   "id": "raw.5304",
+   "id": "raw.5306",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.5314",
+   "id": "raw.5316",
    "gloss": "Update a Drive file's sharing permissions for a user."
   },
   {
-   "id": "raw.5318",
+   "id": "raw.5320",
    "gloss": "Delete a Drive file's sharing permissions for a user."
   },
   {
-   "id": "raw.5320",
+   "id": "raw.5322",
    "gloss": "Show details for a Drive file's sharing permissions for a user."
   },
   {
-   "id": "raw.5324",
+   "id": "raw.5326",
    "gloss": "Show a shared drive file's permissions for a user."
   },
   {
-   "id": "raw.5332",
+   "id": "raw.5334",
    "gloss": "List a shared drive file's permissions for a user."
   },
   {
-   "id": "raw.5341",
+   "id": "raw.5343",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.5344",
+   "id": "raw.5346",
    "gloss": "Delete shared drive file permissions for a user."
   },
   {
-   "id": "raw.5349",
+   "id": "raw.5351",
    "gloss": "Copy a shared drive's permissions."
   },
   {
-   "id": "raw.5355",
+   "id": "raw.5357",
    "gloss": "Sync a shared drive's permissions."
   },
   {
-   "id": "raw.5362",
+   "id": "raw.5364",
    "gloss": "List a shared drive's permissions."
   },
   {
-   "id": "raw.5370",
+   "id": "raw.5372",
    "gloss": "Show a shared drive's permissions."
   },
   {
-   "id": "raw.5380",
+   "id": "raw.5382",
    "gloss": "Copy a shared drive's permissions for a user."
   },
   {
-   "id": "raw.5386",
+   "id": "raw.5388",
    "gloss": "Sync a shared drive's permissions for a user."
   },
   {
-   "id": "raw.5393",
+   "id": "raw.5395",
    "gloss": "List a shared drive's permissions for a user."
   },
   {
-   "id": "raw.5402",
+   "id": "raw.5404",
    "gloss": "Show a shared drive's permissions for a user."
   },
   {
-   "id": "raw.5546",
+   "id": "raw.5548",
    "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
-   "id": "raw.5549",
-   "gloss": "Update a Vault (eDiscovery) matter."
   },
   {
    "id": "raw.5551",
    "gloss": "Update a Vault (eDiscovery) matter."
   },
   {
-   "id": "raw.5552",
-   "gloss": "Close a Vault (eDiscovery) matter."
-  },
-  {
    "id": "raw.5553",
-   "gloss": "Reopen a Vault (eDiscovery) matter."
+   "gloss": "Update a Vault (eDiscovery) matter."
   },
   {
    "id": "raw.5554",
-   "gloss": "Delete a Vault (eDiscovery) matter."
+   "gloss": "Close a Vault (eDiscovery) matter."
   },
   {
    "id": "raw.5555",
+   "gloss": "Reopen a Vault (eDiscovery) matter."
+  },
+  {
+   "id": "raw.5556",
+   "gloss": "Delete a Vault (eDiscovery) matter."
+  },
+  {
+   "id": "raw.5557",
    "gloss": "Undelete a Vault (eDiscovery) matter."
   },
   {
-   "id": "raw.5565",
+   "id": "raw.5567",
    "gloss": "Show details for a Vault (eDiscovery) matter."
   },
   {
-   "id": "raw.5568",
+   "id": "raw.5570",
    "gloss": "List Vault (eDiscovery) matters."
   },
   {
-   "id": "raw.5571",
+   "id": "raw.5573",
    "gloss": "Show Vault (eDiscovery) matters."
   },
   {
-   "id": "raw.5575",
+   "id": "raw.5577",
    "gloss": "List Vault retained item counts."
   },
   {
-   "id": "raw.5578",
+   "id": "raw.5580",
    "gloss": "List Vault retained item counts."
   },
   {
-   "id": "raw.5588",
+   "id": "raw.5590",
    "gloss": "List Vault retained item counts."
   },
   {
-   "id": "raw.5591",
+   "id": "raw.5593",
    "gloss": "Create Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5600",
+   "id": "raw.5602",
    "gloss": "Create Vault (eDiscovery) exports."
-  },
-  {
-   "id": "raw.5621",
-   "gloss": "Delete Vault (eDiscovery) exports."
-  },
-  {
-   "id": "raw.5622",
-   "gloss": "Delete Vault (eDiscovery) exports."
   },
   {
    "id": "raw.5623",
+   "gloss": "Delete Vault (eDiscovery) exports."
+  },
+  {
+   "id": "raw.5624",
+   "gloss": "Delete Vault (eDiscovery) exports."
+  },
+  {
+   "id": "raw.5625",
    "gloss": "Download Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5627",
+   "id": "raw.5629",
    "gloss": "Download Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5631",
+   "id": "raw.5633",
    "gloss": "Copy Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5635",
+   "id": "raw.5637",
    "gloss": "Copy Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5658",
+   "id": "raw.5660",
    "gloss": "Show details for Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5661",
+   "id": "raw.5663",
    "gloss": "Show details for Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5664",
+   "id": "raw.5666",
    "gloss": "List Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5669",
+   "id": "raw.5671",
    "gloss": "Show Vault (eDiscovery) exports."
   },
   {
-   "id": "raw.5674",
+   "id": "raw.5676",
    "gloss": "Create a Vault legal hold."
   },
   {
-   "id": "raw.5677",
+   "id": "raw.5679",
    "gloss": "Create a Vault legal hold."
   },
   {
-   "id": "raw.5685",
+   "id": "raw.5687",
    "gloss": "Update a Vault legal hold."
   },
   {
-   "id": "raw.5692",
+   "id": "raw.5694",
    "gloss": "Delete a Vault legal hold."
   },
   {
-   "id": "raw.5693",
+   "id": "raw.5695",
    "gloss": "Delete a Vault legal hold."
   },
   {
-   "id": "raw.5712",
+   "id": "raw.5714",
    "gloss": "Show details for a Vault legal hold."
   },
   {
-   "id": "raw.5715",
+   "id": "raw.5717",
    "gloss": "Show details for a Vault legal hold."
   },
   {
-   "id": "raw.5718",
+   "id": "raw.5720",
    "gloss": "List Vault legal holds."
   },
   {
-   "id": "raw.5722",
+   "id": "raw.5724",
    "gloss": "Show Vault legal holds."
   },
   {
-   "id": "raw.5726",
+   "id": "raw.5728",
    "gloss": "List Vault legal holds for a user."
   },
   {
-   "id": "raw.5727",
+   "id": "raw.5729",
    "gloss": "Show Vault legal holds for a user."
   },
   {
-   "id": "raw.5729",
+   "id": "raw.5731",
    "gloss": "Create a Vault search query."
   },
   {
-   "id": "raw.5748",
+   "id": "raw.5750",
    "gloss": "Copy a Vault search query."
   },
   {
-   "id": "raw.5752",
+   "id": "raw.5754",
    "gloss": "Delete a Vault search query."
   },
   {
-   "id": "raw.5753",
+   "id": "raw.5755",
    "gloss": "Delete a Vault search query."
   },
   {
-   "id": "raw.5765",
+   "id": "raw.5767",
    "gloss": "Show details for a Vault search query."
   },
   {
-   "id": "raw.5768",
+   "id": "raw.5770",
    "gloss": "Show details for a Vault search query."
   },
   {
-   "id": "raw.5771",
+   "id": "raw.5773",
    "gloss": "List Vault (eDiscovery) saved queries."
   },
   {
-   "id": "raw.5774",
+   "id": "raw.5776",
    "gloss": "Show Vault (eDiscovery) saved queries."
   },
   {
-   "id": "raw.5778",
+   "id": "raw.5780",
    "gloss": "Download a Takeout storage bucket."
   },
   {
-   "id": "raw.5780",
+   "id": "raw.5782",
    "gloss": "Copy a Takeout storage bucket."
   },
   {
-   "id": "raw.5783",
+   "id": "raw.5785",
    "gloss": "Download a Cloud Storage file."
   },
   {
-   "id": "raw.5945",
+   "id": "raw.5947",
    "gloss": "Create a Google Cloud project (for GAM)."
-  },
-  {
-   "id": "raw.5962",
-   "gloss": "<usertypeentity> for a user."
   },
   {
    "id": "raw.5964",
+   "gloss": "<usertypeentity> for a user."
+  },
+  {
+   "id": "raw.5966",
    "gloss": "Update a user."
   },
   {
-   "id": "raw.5986",
+   "id": "raw.5988",
    "gloss": "Delete a user."
   },
   {
-   "id": "raw.5987",
+   "id": "raw.5989",
    "gloss": "Undelete a user."
   },
   {
-   "id": "raw.5988",
+   "id": "raw.5990",
    "gloss": "Check a user's suspended status."
   },
   {
-   "id": "raw.5989",
+   "id": "raw.5991",
    "gloss": "Suspend a user."
   },
   {
-   "id": "raw.5990",
+   "id": "raw.5992",
    "gloss": "Unsuspend a user."
   },
   {
-   "id": "raw.5991",
+   "id": "raw.5993",
    "gloss": "Show details for a user."
   },
   {
-   "id": "raw.6004",
+   "id": "raw.6006",
    "gloss": "Update users."
-  },
-  {
-   "id": "raw.6025",
-   "gloss": "Delete users."
-  },
-  {
-   "id": "raw.6026",
-   "gloss": "Undelete users."
   },
   {
    "id": "raw.6027",
-   "gloss": "Suspend users."
-  },
-  {
-   "id": "raw.6028",
-   "gloss": "Unsuspend users."
-  },
-  {
-   "id": "raw.6029",
-   "gloss": "Show details for users."
-  },
-  {
-   "id": "raw.6042",
-   "gloss": "Update users."
-  },
-  {
-   "id": "raw.6063",
    "gloss": "Delete users."
   },
   {
-   "id": "raw.6064",
+   "id": "raw.6028",
    "gloss": "Undelete users."
   },
   {
-   "id": "raw.6065",
+   "id": "raw.6029",
    "gloss": "Suspend users."
   },
   {
-   "id": "raw.6066",
+   "id": "raw.6030",
    "gloss": "Unsuspend users."
   },
   {
-   "id": "raw.6067",
+   "id": "raw.6031",
    "gloss": "Show details for users."
   },
   {
-   "id": "raw.6085",
+   "id": "raw.6044",
+   "gloss": "Update users."
+  },
+  {
+   "id": "raw.6065",
+   "gloss": "Delete users."
+  },
+  {
+   "id": "raw.6066",
+   "gloss": "Undelete users."
+  },
+  {
+   "id": "raw.6067",
+   "gloss": "Suspend users."
+  },
+  {
+   "id": "raw.6068",
+   "gloss": "Unsuspend users."
+  },
+  {
+   "id": "raw.6069",
+   "gloss": "Show details for users."
+  },
+  {
+   "id": "raw.6087",
    "gloss": "List users."
   },
   {
-   "id": "raw.6108",
+   "id": "raw.6110",
    "gloss": "List users."
   },
   {
-   "id": "raw.6127",
+   "id": "raw.6129",
    "gloss": "List users."
   },
   {
-   "id": "raw.6151",
+   "id": "raw.6153",
    "gloss": "List for a user."
   },
   {
-   "id": "raw.6152",
+   "id": "raw.6154",
    "gloss": "List users."
   },
   {
-   "id": "raw.6159",
+   "id": "raw.6161",
    "gloss": "List users."
   },
   {
-   "id": "raw.6167",
+   "id": "raw.6169",
    "gloss": "List users."
   },
   {
-   "id": "raw.6170",
+   "id": "raw.6172",
    "gloss": "List users."
   },
   {
-   "id": "raw.6176",
+   "id": "raw.6178",
    "gloss": "List user counts by org unit."
   },
   {
-   "id": "raw.6181",
+   "id": "raw.6183",
    "gloss": "List a list of users."
   },
   {
-   "id": "raw.6187",
+   "id": "raw.6189",
    "gloss": "Show a count of ChromeOS devices for a user."
   },
   {
-   "id": "raw.6191",
+   "id": "raw.6193",
    "gloss": "Delete application-specific passwords for a user."
   },
   {
-   "id": "raw.6192",
+   "id": "raw.6194",
    "gloss": "Show application-specific passwords for a user."
   },
   {
-   "id": "raw.6193",
+   "id": "raw.6195",
    "gloss": "List application-specific passwords for a user."
   },
   {
-   "id": "raw.6196",
+   "id": "raw.6198",
    "gloss": "Update a user's backup verification codes."
   },
   {
-   "id": "raw.6197",
+   "id": "raw.6199",
    "gloss": "Delete a user's backup verification codes."
   },
   {
-   "id": "raw.6198",
+   "id": "raw.6200",
    "gloss": "Show a user's backup verification codes."
   },
   {
-   "id": "raw.6199",
+   "id": "raw.6201",
    "gloss": "List a user's backup verification codes."
   },
   {
-   "id": "raw.6204",
+   "id": "raw.6206",
    "gloss": "Show a user's Business Profile accounts."
   },
   {
-   "id": "raw.6206",
+   "id": "raw.6208",
    "gloss": "List a user's Business Profile accounts."
   },
   {
-   "id": "raw.6276",
+   "id": "raw.6278",
    "gloss": "Add calendars for a user."
   },
   {
-   "id": "raw.6277",
+   "id": "raw.6279",
    "gloss": "Update calendars for a user."
   },
   {
-   "id": "raw.6278",
+   "id": "raw.6280",
    "gloss": "Delete calendars for a user."
   },
   {
-   "id": "raw.6302",
+   "id": "raw.6304",
    "gloss": "Show details for calendars for a user."
   },
   {
-   "id": "raw.6305",
+   "id": "raw.6307",
    "gloss": "Show calendars for a user."
   },
   {
-   "id": "raw.6309",
+   "id": "raw.6311",
    "gloss": "List calendars for a user."
   },
   {
-   "id": "raw.6333",
+   "id": "raw.6335",
    "gloss": "Show a user's calendar settings."
   },
   {
-   "id": "raw.6336",
+   "id": "raw.6338",
    "gloss": "List a user's calendar settings."
   },
   {
-   "id": "raw.6342",
+   "id": "raw.6344",
    "gloss": "Create a calendar's sharing ACLs for a user."
   },
   {
-   "id": "raw.6343",
+   "id": "raw.6345",
    "gloss": "Modify calendars for a user."
   },
   {
-   "id": "raw.6344",
+   "id": "raw.6346",
    "gloss": "Remove calendars for a user."
   },
   {
-   "id": "raw.6348",
+   "id": "raw.6350",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.6349",
+   "id": "raw.6351",
    "gloss": "Update a calendar's sharing permissions for a user."
   },
   {
-   "id": "raw.6350",
+   "id": "raw.6352",
    "gloss": "Delete a calendar's sharing permissions for a user."
   },
   {
-   "id": "raw.6352",
+   "id": "raw.6354",
    "gloss": "Show details for a calendar's sharing permissions for a user."
   },
   {
-   "id": "raw.6354",
+   "id": "raw.6356",
    "gloss": "Show a calendar's sharing permissions for a user."
   },
   {
-   "id": "raw.6357",
+   "id": "raw.6359",
    "gloss": "List a calendar's sharing permissions for a user."
   },
   {
-   "id": "raw.6492",
+   "id": "raw.6494",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.6495",
+   "id": "raw.6497",
    "gloss": "Import a calendar event for a user."
   },
   {
-   "id": "raw.6498",
+   "id": "raw.6500",
    "gloss": "Update calendar events for a user."
   },
   {
-   "id": "raw.6502",
+   "id": "raw.6504",
    "gloss": "Delete calendar events for a user."
   },
   {
-   "id": "raw.6504",
+   "id": "raw.6506",
    "gloss": "Purge calendar events for a user."
   },
   {
-   "id": "raw.6506",
+   "id": "raw.6508",
    "gloss": "Wipe calendar events for a user."
   },
   {
-   "id": "raw.6507",
+   "id": "raw.6509",
    "gloss": "Move calendar events for a user."
   },
   {
-   "id": "raw.6508",
+   "id": "raw.6510",
    "gloss": "Empty a calendar's trash for a user."
   },
   {
-   "id": "raw.6517",
+   "id": "raw.6519",
    "gloss": "Show details for calendar events for a user."
   },
   {
-   "id": "raw.6520",
+   "id": "raw.6522",
    "gloss": "Show calendar events for a user."
   },
   {
-   "id": "raw.6523",
+   "id": "raw.6525",
    "gloss": "List calendar events for a user."
   },
   {
-   "id": "raw.6528",
+   "id": "raw.6530",
    "gloss": "Update calendar event attendees for a user."
   },
   {
-   "id": "raw.6544",
+   "id": "raw.6546",
    "gloss": "Create a user's focus time event."
   },
   {
-   "id": "raw.6557",
+   "id": "raw.6559",
    "gloss": "Create a user's out-of-office vacation reply."
   },
   {
-   "id": "raw.6569",
+   "id": "raw.6571",
    "gloss": "Create a user's working location."
   },
   {
-   "id": "raw.6582",
+   "id": "raw.6584",
    "gloss": "Delete a user's focus time event."
   },
   {
-   "id": "raw.6589",
+   "id": "raw.6591",
    "gloss": "Show a user's focus time event."
   },
   {
-   "id": "raw.6597",
+   "id": "raw.6599",
    "gloss": "List a user's focus time event."
   },
   {
-   "id": "raw.6627",
+   "id": "raw.6629",
    "gloss": "Update chatavailability for a user."
   },
   {
-   "id": "raw.6635",
+   "id": "raw.6637",
    "gloss": "Show chatavailability for a user."
   },
   {
-   "id": "raw.6638",
+   "id": "raw.6640",
    "gloss": "List chatavailability for a user."
   },
   {
-   "id": "raw.6641",
+   "id": "raw.6643",
    "gloss": "Create a Chat space for a user."
   },
   {
-   "id": "raw.6652",
+   "id": "raw.6654",
    "gloss": "Update a Chat space for a user."
-  },
-  {
-   "id": "raw.6666",
-   "gloss": "Delete a Chat space for a user."
   },
   {
    "id": "raw.6668",
-   "gloss": "Update a Chat space for a user."
-  },
-  {
-   "id": "raw.6675",
    "gloss": "Delete a Chat space for a user."
   },
   {
-   "id": "raw.6695",
+   "id": "raw.6670",
+   "gloss": "Update a Chat space for a user."
+  },
+  {
+   "id": "raw.6677",
+   "gloss": "Delete a Chat space for a user."
+  },
+  {
+   "id": "raw.6697",
    "gloss": "Show details for a Chat space for a user."
   },
   {
-   "id": "raw.6698",
+   "id": "raw.6700",
    "gloss": "Show details for a Chat direct message space for a user."
   },
   {
-   "id": "raw.6701",
+   "id": "raw.6703",
    "gloss": "Show Google Chat spaces for a user."
   },
   {
-   "id": "raw.6705",
+   "id": "raw.6707",
    "gloss": "List Google Chat spaces for a user."
   },
   {
-   "id": "raw.6710",
+   "id": "raw.6712",
    "gloss": "Show details for a Chat space for a user."
   },
   {
-   "id": "raw.6713",
+   "id": "raw.6715",
    "gloss": "Show Google Chat spaces for a user."
   },
   {
-   "id": "raw.6718",
+   "id": "raw.6720",
    "gloss": "List Google Chat spaces for a user."
   },
   {
-   "id": "raw.6724",
+   "id": "raw.6726",
    "gloss": "Create a user's Chat section."
   },
   {
-   "id": "raw.6727",
+   "id": "raw.6729",
    "gloss": "Update a user's Chat section."
   },
   {
-   "id": "raw.6731",
+   "id": "raw.6733",
    "gloss": "Delete a user's Chat section."
   },
   {
-   "id": "raw.6732",
+   "id": "raw.6734",
    "gloss": "Show a user's Chat sections."
   },
   {
-   "id": "raw.6734",
+   "id": "raw.6736",
    "gloss": "List a user's Chat sections."
   },
   {
-   "id": "raw.6736",
+   "id": "raw.6738",
    "gloss": "Move a Chat space section item for a user."
   },
   {
-   "id": "raw.6737",
+   "id": "raw.6739",
    "gloss": "Show items in a Chat section for a user."
   },
   {
-   "id": "raw.6740",
+   "id": "raw.6742",
    "gloss": "List items in a Chat section for a user."
   },
   {
-   "id": "raw.6744",
+   "id": "raw.6746",
    "gloss": "Create a Chat space member for a user."
   },
   {
-   "id": "raw.6749",
+   "id": "raw.6751",
    "gloss": "Delete a Chat space member for a user."
   },
   {
-   "id": "raw.6753",
+   "id": "raw.6755",
    "gloss": "Update a Chat space member for a user."
   },
   {
-   "id": "raw.6756",
+   "id": "raw.6758",
    "gloss": "Modify a Chat space member for a user."
   },
   {
-   "id": "raw.6759",
+   "id": "raw.6761",
    "gloss": "Sync Chat space members for a user."
   },
   {
-   "id": "raw.6765",
+   "id": "raw.6767",
    "gloss": "Create a Chat space member for a user."
   },
   {
-   "id": "raw.6770",
+   "id": "raw.6772",
    "gloss": "Remove a Chat space member for a user."
   },
   {
-   "id": "raw.6771",
+   "id": "raw.6773",
    "gloss": "Delete a Chat space member for a user."
   },
   {
-   "id": "raw.6774",
+   "id": "raw.6776",
    "gloss": "Update a Chat space member for a user."
   },
   {
-   "id": "raw.6777",
+   "id": "raw.6779",
    "gloss": "Modify a Chat space member for a user."
   },
   {
-   "id": "raw.6780",
+   "id": "raw.6782",
    "gloss": "Sync Chat space members for a user."
   },
   {
-   "id": "raw.6796",
+   "id": "raw.6798",
    "gloss": "Show details for a Chat space member for a user."
   },
   {
-   "id": "raw.6800",
+   "id": "raw.6802",
    "gloss": "Show Chat space members for a user."
   },
   {
-   "id": "raw.6805",
+   "id": "raw.6807",
    "gloss": "List Chat space members for a user."
   },
   {
-   "id": "raw.6812",
+   "id": "raw.6814",
    "gloss": "Show details for a Chat space member for a user."
   },
   {
-   "id": "raw.6816",
+   "id": "raw.6818",
    "gloss": "Show Chat space members for a user."
   },
   {
-   "id": "raw.6822",
+   "id": "raw.6824",
    "gloss": "List Chat space members for a user."
   },
   {
-   "id": "raw.6830",
+   "id": "raw.6832",
    "gloss": "Create a Chat message for a user."
   },
   {
-   "id": "raw.6835",
+   "id": "raw.6837",
    "gloss": "Update a Chat message for a user."
   },
   {
-   "id": "raw.6837",
+   "id": "raw.6839",
    "gloss": "Delete a Chat message for a user."
   },
   {
-   "id": "raw.6868",
+   "id": "raw.6870",
    "gloss": "Show details for a Chat message for a user."
   },
   {
-   "id": "raw.6871",
+   "id": "raw.6873",
    "gloss": "Show a user's Chat messages."
   },
   {
-   "id": "raw.6878",
+   "id": "raw.6880",
    "gloss": "List a user's Chat messages."
   },
   {
-   "id": "raw.6887",
+   "id": "raw.6889",
    "gloss": "Show searched Chat messages for a user."
   },
   {
-   "id": "raw.6898",
+   "id": "raw.6900",
    "gloss": "List searched Chat messages for a user."
   },
   {
-   "id": "raw.6910",
+   "id": "raw.6912",
    "gloss": "Show details for a Google Chat event for a user."
   },
   {
-   "id": "raw.6912",
+   "id": "raw.6914",
    "gloss": "Show a user's Chat events."
   },
   {
-   "id": "raw.6916",
+   "id": "raw.6918",
    "gloss": "List a user's Chat events."
   },
   {
-   "id": "raw.6924",
+   "id": "raw.6926",
    "gloss": "Create a user's custom Chat emoji."
   },
   {
-   "id": "raw.6927",
+   "id": "raw.6929",
    "gloss": "Delete a user's custom Chat emoji."
   },
   {
-   "id": "raw.6928",
+   "id": "raw.6930",
    "gloss": "Show details for a user's custom Chat emoji."
   },
   {
-   "id": "raw.6930",
+   "id": "raw.6932",
    "gloss": "Show a user's custom Chat emojis."
   },
   {
-   "id": "raw.6933",
+   "id": "raw.6935",
    "gloss": "List a user's custom Chat emojis."
   },
   {
-   "id": "raw.6955",
+   "id": "raw.6957",
    "gloss": "Show datastudioassets for a user."
   },
   {
-   "id": "raw.6963",
+   "id": "raw.6965",
    "gloss": "Add datastudiopermissions for a user."
   },
   {
-   "id": "raw.6970",
+   "id": "raw.6972",
    "gloss": "Delete datastudiopermissions for a user."
   },
   {
-   "id": "raw.6976",
+   "id": "raw.6978",
    "gloss": "Update datastudiopermissions for a user."
   },
   {
-   "id": "raw.6984",
+   "id": "raw.6986",
    "gloss": "List datastudiopermissions for a user."
   },
   {
-   "id": "raw.6991",
+   "id": "raw.6993",
    "gloss": "Show datastudiopermissions for a user."
   },
   {
-   "id": "raw.7086",
+   "id": "raw.7088",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.7107",
+   "id": "raw.7109",
    "gloss": "Update a user's Drive file."
   },
   {
-   "id": "raw.7132",
+   "id": "raw.7134",
    "gloss": "Copy a user's Drive file."
   },
   {
-   "id": "raw.7183",
+   "id": "raw.7185",
    "gloss": "Move a user's Drive file."
   },
   {
-   "id": "raw.7218",
+   "id": "raw.7220",
    "gloss": "Download a Google Docs document for a user."
   },
   {
-   "id": "raw.7224",
+   "id": "raw.7226",
    "gloss": "Update a Google Docs document for a user."
   },
   {
-   "id": "raw.7229",
+   "id": "raw.7231",
    "gloss": "Download a user's Drive file."
   },
   {
-   "id": "raw.7235",
+   "id": "raw.7237",
    "gloss": "Delete a user's Drive file."
   },
   {
-   "id": "raw.7236",
+   "id": "raw.7238",
    "gloss": "Purge a user's Drive file."
   },
   {
-   "id": "raw.7237",
+   "id": "raw.7239",
    "gloss": "Trash a user's Drive file."
   },
   {
-   "id": "raw.7238",
+   "id": "raw.7240",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.7240",
+   "id": "raw.7242",
    "gloss": "Show details for a user's Drive file."
   },
   {
-   "id": "raw.7252",
+   "id": "raw.7254",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.7260",
+   "id": "raw.7262",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.7264",
+   "id": "raw.7266",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.7316",
+   "id": "raw.7318",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.7324",
+   "id": "raw.7326",
    "gloss": "Update a Drive file's sharing permissions for a user."
   },
   {
-   "id": "raw.7329",
+   "id": "raw.7331",
    "gloss": "Delete a Drive file's sharing permissions for a user."
   },
   {
-   "id": "raw.7332",
+   "id": "raw.7334",
    "gloss": "Show details for a Drive file's sharing permissions for a user."
   },
   {
-   "id": "raw.7336",
+   "id": "raw.7338",
    "gloss": "Show a shared drive file's permissions for a user."
   },
   {
-   "id": "raw.7342",
+   "id": "raw.7344",
    "gloss": "List a shared drive file's permissions for a user."
   },
   {
-   "id": "raw.7349",
+   "id": "raw.7351",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.7353",
+   "id": "raw.7355",
    "gloss": "Delete shared drive file permissions for a user."
   },
   {
-   "id": "raw.7356",
+   "id": "raw.7358",
    "gloss": "<usertypeentity> for a user."
-  },
-  {
-   "id": "raw.7365",
-   "gloss": "Show a Drive file's ownership."
   },
   {
    "id": "raw.7367",
+   "gloss": "Show a Drive file's ownership."
+  },
+  {
+   "id": "raw.7369",
    "gloss": "List a Drive file's ownership."
   },
   {
-   "id": "raw.7405",
+   "id": "raw.7408",
    "gloss": "Show a Drive file's comments for a user."
   },
   {
-   "id": "raw.7410",
+   "id": "raw.7413",
    "gloss": "List a Drive file's comments for a user."
   },
   {
-   "id": "raw.7435",
+   "id": "raw.7438",
    "gloss": "Delete a Drive file's revisions for a user."
   },
   {
-   "id": "raw.7437",
+   "id": "raw.7440",
    "gloss": "Update a Drive file's revisions for a user."
   },
   {
-   "id": "raw.7441",
+   "id": "raw.7444",
    "gloss": "Show a Drive file's revisions for a user."
   },
   {
-   "id": "raw.7447",
+   "id": "raw.7450",
    "gloss": "List a Drive file's revisions for a user."
   },
   {
-   "id": "raw.7454",
+   "id": "raw.7457",
    "gloss": "Transfer a Drive file's ownership for a user."
   },
   {
-   "id": "raw.7459",
+   "id": "raw.7462",
    "gloss": "Claim a Drive file's ownership for a user."
   },
   {
-   "id": "raw.7468",
+   "id": "raw.7471",
    "gloss": "Transfer a user's Drive content ownership."
   },
   {
-   "id": "raw.7479",
+   "id": "raw.7482",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.7727",
+   "id": "raw.7730",
    "gloss": "Show a Drive file's metadata for a user."
   },
   {
-   "id": "raw.7739",
+   "id": "raw.7742",
    "gloss": "Show a Drive file's path for a user."
   },
   {
-   "id": "raw.7745",
+   "id": "raw.7748",
    "gloss": "List a Drive file's path for a user."
   },
   {
-   "id": "raw.7751",
+   "id": "raw.7754",
    "gloss": "List a user's Drive file counts."
   },
   {
-   "id": "raw.7767",
+   "id": "raw.7770",
    "gloss": "Show a user's Drive file counts."
   },
   {
-   "id": "raw.7783",
+   "id": "raw.7786",
    "gloss": "List a user's file share counts."
   },
   {
-   "id": "raw.7787",
+   "id": "raw.7790",
    "gloss": "Show a user's file share counts."
   },
   {
-   "id": "raw.7804",
+   "id": "raw.7807",
    "gloss": "List a user's Drive file tree."
   },
   {
-   "id": "raw.7816",
+   "id": "raw.7819",
    "gloss": "Show a user's Drive file tree."
   },
   {
-   "id": "raw.7829",
+   "id": "raw.7832",
    "gloss": "List a Drive file's parent folder tree for a user."
   },
   {
-   "id": "raw.7832",
+   "id": "raw.7835",
    "gloss": "List a user's Drive files."
   },
   {
-   "id": "raw.7861",
+   "id": "raw.7864",
    "gloss": "List a Drive folder's disk usage for a user."
   },
   {
-   "id": "raw.7884",
+   "id": "raw.7887",
    "gloss": "List Drive activity events for a user."
   },
   {
-   "id": "raw.7912",
+   "id": "raw.7915",
    "gloss": "List a user's last Drive modification."
   },
   {
-   "id": "raw.7916",
+   "id": "raw.7919",
    "gloss": "Show a user's last Drive modification."
   },
   {
-   "id": "raw.7920",
+   "id": "raw.7923",
    "gloss": "List a user's Drive settings."
   },
   {
-   "id": "raw.7923",
+   "id": "raw.7926",
    "gloss": "Show a user's Drive settings."
   },
   {
-   "id": "raw.7927",
+   "id": "raw.7930",
    "gloss": "List a user's empty Drive folders."
   },
   {
-   "id": "raw.7930",
+   "id": "raw.7933",
    "gloss": "Delete a user's empty Drive folders."
   },
   {
-   "id": "raw.7934",
+   "id": "raw.7937",
    "gloss": "Delete a user's empty Drive folders."
   },
   {
-   "id": "raw.7936",
+   "id": "raw.7939",
    "gloss": "Empty a user's Drive trash."
   },
   {
-   "id": "raw.7940",
+   "id": "raw.7943",
    "gloss": "Deprovision for a user."
   },
   {
-   "id": "raw.7944",
+   "id": "raw.7947",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.7951",
+   "id": "raw.7954",
    "gloss": "Create for a user."
-  },
-  {
-   "id": "raw.7958",
-   "gloss": "Delete a Gmail delegate for a user."
-  },
-  {
-   "id": "raw.7959",
-   "gloss": "Update a Gmail delegate for a user."
-  },
-  {
-   "id": "raw.7960",
-   "gloss": "Show a user's Gmail delegates."
   },
   {
    "id": "raw.7961",
+   "gloss": "Delete a Gmail delegate for a user."
+  },
+  {
+   "id": "raw.7962",
+   "gloss": "Update a Gmail delegate for a user."
+  },
+  {
+   "id": "raw.7963",
+   "gloss": "Show a user's Gmail delegates."
+  },
+  {
+   "id": "raw.7964",
    "gloss": "List a user's Gmail delegates."
   },
   {
-   "id": "raw.7993",
-   "gloss": "<usertypeentity> for a user."
-  },
-  {
    "id": "raw.7996",
-   "gloss": "Delete a user's Gmail filters."
-  },
-  {
-   "id": "raw.7998",
-   "gloss": "Show details for a user's Gmail filters."
+   "gloss": "<usertypeentity> for a user."
   },
   {
    "id": "raw.7999",
+   "gloss": "Delete a user's Gmail filters."
+  },
+  {
+   "id": "raw.8001",
+   "gloss": "Show details for a user's Gmail filters."
+  },
+  {
+   "id": "raw.8002",
    "gloss": "Show a user's Gmail filters."
   },
   {
-   "id": "raw.8000",
+   "id": "raw.8003",
    "gloss": "List a user's Gmail filters."
   },
   {
-   "id": "raw.8005",
+   "id": "raw.8008",
    "gloss": "Create a Google Form for a user."
   },
   {
-   "id": "raw.8010",
+   "id": "raw.8013",
    "gloss": "Update a Google Form for a user."
   },
   {
-   "id": "raw.8014",
+   "id": "raw.8017",
    "gloss": "List a user's Google Forms."
   },
   {
-   "id": "raw.8017",
+   "id": "raw.8020",
    "gloss": "Show a user's Google Forms."
   },
   {
-   "id": "raw.8020",
+   "id": "raw.8023",
    "gloss": "List a Form's responses for a user."
   },
   {
-   "id": "raw.8024",
+   "id": "raw.8027",
    "gloss": "Show a Form's responses for a user."
   },
   {
-   "id": "raw.8030",
-   "gloss": "Create for a user."
-  },
-  {
-   "id": "raw.8031",
-   "gloss": "Delete a Gmail forwarding address for a user."
-  },
-  {
    "id": "raw.8033",
-   "gloss": "Show details for a Gmail forwarding address for a user."
+   "gloss": "Create for a user."
   },
   {
    "id": "raw.8034",
-   "gloss": "Show a Gmail forwarding address for a user."
+   "gloss": "Delete a Gmail forwarding address for a user."
   },
   {
    "id": "raw.8036",
-   "gloss": "List a Gmail forwarding address for a user."
+   "gloss": "Show details for a Gmail forwarding address for a user."
+  },
+  {
+   "id": "raw.8037",
+   "gloss": "Show a Gmail forwarding address for a user."
   },
   {
    "id": "raw.8039",
-   "gloss": "<usertypeentity> for a user."
-  },
-  {
-   "id": "raw.8040",
-   "gloss": "Keep for a user."
-  },
-  {
-   "id": "raw.8041",
-   "gloss": "Show a user's Gmail forwarding."
+   "gloss": "List a Gmail forwarding address for a user."
   },
   {
    "id": "raw.8042",
+   "gloss": "<usertypeentity> for a user."
+  },
+  {
+   "id": "raw.8043",
+   "gloss": "Keep for a user."
+  },
+  {
+   "id": "raw.8044",
+   "gloss": "Show a user's Gmail forwarding."
+  },
+  {
+   "id": "raw.8045",
    "gloss": "List a user's Gmail forwarding."
   },
   {
-   "id": "raw.8046",
+   "id": "raw.8049",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8051",
+   "id": "raw.8054",
    "gloss": "Create a user's Gmail labels (in bulk)."
   },
   {
-   "id": "raw.8056",
+   "id": "raw.8059",
    "gloss": "Update a Gmail label by ID for a user."
   },
   {
-   "id": "raw.8060",
+   "id": "raw.8063",
    "gloss": "Update a Gmail label's settings for a user."
   },
   {
-   "id": "raw.8064",
+   "id": "raw.8067",
    "gloss": "Update a user's Gmail labels."
   },
   {
-   "id": "raw.8065",
+   "id": "raw.8068",
    "gloss": "Delete a user's Gmail labels."
   },
   {
-   "id": "raw.8066",
+   "id": "raw.8069",
    "gloss": "Delete a user's Gmail labels (in bulk)."
   },
   {
-   "id": "raw.8067",
+   "id": "raw.8070",
    "gloss": "Delete a Gmail label by ID for a user."
   },
   {
-   "id": "raw.8068",
+   "id": "raw.8071",
    "gloss": "Delete Gmail labels by ID for a user."
   },
   {
-   "id": "raw.8070",
+   "id": "raw.8073",
    "gloss": "Show a user's Gmail labels."
   },
   {
-   "id": "raw.8074",
+   "id": "raw.8077",
    "gloss": "List a user's Gmail labels."
   },
   {
-   "id": "raw.8178",
+   "id": "raw.8181",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8185",
+   "id": "raw.8188",
    "gloss": "Import a user's Gmail messages."
   },
   {
-   "id": "raw.8194",
+   "id": "raw.8197",
    "gloss": "Insert a user's Gmail messages."
   },
   {
-   "id": "raw.8204",
+   "id": "raw.8207",
    "gloss": "Archive a user's Gmail messages."
   },
   {
-   "id": "raw.8209",
+   "id": "raw.8212",
    "gloss": "Delete a user's Gmail messages."
   },
   {
-   "id": "raw.8214",
+   "id": "raw.8217",
    "gloss": "Modify a user's Gmail messages."
   },
   {
-   "id": "raw.8220",
+   "id": "raw.8223",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8225",
+   "id": "raw.8228",
    "gloss": "Trash a user's Gmail messages."
   },
   {
-   "id": "raw.8230",
+   "id": "raw.8233",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8236",
+   "id": "raw.8239",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8241",
+   "id": "raw.8244",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8247",
+   "id": "raw.8250",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8252",
+   "id": "raw.8255",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8258",
+   "id": "raw.8261",
    "gloss": "Show a user's Gmail messages."
   },
   {
-   "id": "raw.8271",
+   "id": "raw.8274",
    "gloss": "List a user's Gmail messages."
   },
   {
-   "id": "raw.8285",
+   "id": "raw.8288",
    "gloss": "List thread for a user."
   },
   {
-   "id": "raw.8299",
+   "id": "raw.8302",
    "gloss": "Show thread for a user."
   },
   {
-   "id": "raw.8316",
+   "id": "raw.8319",
    "gloss": "Show a user's Gmail profile."
   },
   {
-   "id": "raw.8317",
+   "id": "raw.8320",
    "gloss": "List a user's Gmail profile."
   },
   {
-   "id": "raw.8321",
+   "id": "raw.8324",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8329",
+   "id": "raw.8332",
    "gloss": "Update Gmail send-as addresses for a user."
   },
   {
-   "id": "raw.8334",
+   "id": "raw.8337",
    "gloss": "Delete Gmail send-as addresses for a user."
   },
   {
-   "id": "raw.8335",
+   "id": "raw.8338",
    "gloss": "Show details for Gmail send-as addresses for a user."
   },
   {
-   "id": "raw.8336",
+   "id": "raw.8339",
    "gloss": "Show Gmail send-as addresses for a user."
   },
   {
-   "id": "raw.8338",
+   "id": "raw.8341",
    "gloss": "List Gmail send-as addresses for a user."
   },
   {
-   "id": "raw.8341",
+   "id": "raw.8344",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8348",
+   "id": "raw.8351",
    "gloss": "Show a user's Gmail signature."
   },
   {
-   "id": "raw.8350",
+   "id": "raw.8353",
    "gloss": "List a user's Gmail signature."
   },
   {
-   "id": "raw.8353",
+   "id": "raw.8356",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8359",
+   "id": "raw.8362",
    "gloss": "Show a user's vacation auto-reply."
   },
   {
-   "id": "raw.8360",
+   "id": "raw.8363",
    "gloss": "List a user's vacation auto-reply."
   },
   {
-   "id": "raw.8364",
+   "id": "raw.8367",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.8366",
+   "id": "raw.8369",
    "gloss": "Update a user's S/MIME certificate."
   },
   {
-   "id": "raw.8368",
+   "id": "raw.8371",
    "gloss": "Delete a user's S/MIME certificate."
   },
   {
-   "id": "raw.8370",
+   "id": "raw.8373",
    "gloss": "Show a user's S/MIME certificates."
   },
   {
-   "id": "raw.8372",
+   "id": "raw.8375",
    "gloss": "List a user's S/MIME certificates."
   },
   {
-   "id": "raw.8377",
+   "id": "raw.8380",
    "gloss": "Create a user's CSE identity."
   },
   {
-   "id": "raw.8381",
+   "id": "raw.8384",
    "gloss": "Update a user's CSE identity."
   },
   {
-   "id": "raw.8385",
+   "id": "raw.8388",
    "gloss": "Delete a user's CSE identity."
   },
   {
-   "id": "raw.8387",
+   "id": "raw.8390",
    "gloss": "Show details for a user's CSE identity."
   },
   {
-   "id": "raw.8389",
+   "id": "raw.8392",
    "gloss": "Show client-side encryption identities for a user."
   },
   {
-   "id": "raw.8391",
+   "id": "raw.8394",
    "gloss": "List client-side encryption identities for a user."
   },
   {
-   "id": "raw.8394",
+   "id": "raw.8397",
    "gloss": "Create a user's CSE key pair."
   },
   {
-   "id": "raw.8398",
+   "id": "raw.8401",
    "gloss": "Disable a user's CSE key pair."
   },
   {
-   "id": "raw.8400",
+   "id": "raw.8403",
    "gloss": "Enable a user's CSE key pair."
   },
   {
-   "id": "raw.8402",
+   "id": "raw.8405",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8404",
+   "id": "raw.8407",
    "gloss": "Show details for a user's CSE key pair."
   },
   {
-   "id": "raw.8406",
+   "id": "raw.8409",
    "gloss": "Show client-side encryption key pairs for a user."
   },
   {
-   "id": "raw.8408",
+   "id": "raw.8411",
    "gloss": "List client-side encryption key pairs for a user."
   },
   {
-   "id": "raw.8413",
-   "gloss": "<usertypeentity> for a user."
-  },
-  {
    "id": "raw.8416",
-   "gloss": "Show a user's IMAP settings."
-  },
-  {
-   "id": "raw.8417",
-   "gloss": "List a user's IMAP settings."
+   "gloss": "<usertypeentity> for a user."
   },
   {
    "id": "raw.8419",
-   "gloss": "<usertypeentity> for a user."
+   "gloss": "Show a user's IMAP settings."
+  },
+  {
+   "id": "raw.8420",
+   "gloss": "List a user's IMAP settings."
   },
   {
    "id": "raw.8422",
-   "gloss": "Show a user's POP settings."
-  },
-  {
-   "id": "raw.8423",
-   "gloss": "List a user's POP settings."
+   "gloss": "<usertypeentity> for a user."
   },
   {
    "id": "raw.8425",
-   "gloss": "<usertypeentity> for a user."
+   "gloss": "Show a user's POP settings."
   },
   {
    "id": "raw.8426",
+   "gloss": "List a user's POP settings."
+  },
+  {
+   "id": "raw.8428",
+   "gloss": "<usertypeentity> for a user."
+  },
+  {
+   "id": "raw.8429",
    "gloss": "Show a user's display language."
   },
   {
-   "id": "raw.8427",
+   "id": "raw.8430",
    "gloss": "List a user's display language."
   },
   {
-   "id": "raw.8431",
+   "id": "raw.8434",
    "gloss": "Add a group for a user."
   },
   {
-   "id": "raw.8433",
+   "id": "raw.8436",
    "gloss": "Delete a group for a user."
   },
   {
-   "id": "raw.8436",
+   "id": "raw.8439",
    "gloss": "Update a group for a user."
   },
   {
-   "id": "raw.8439",
+   "id": "raw.8442",
    "gloss": "Sync a group for a user."
   },
   {
-   "id": "raw.8442",
+   "id": "raw.8445",
    "gloss": "<usertypeentity> for a user."
-  },
-  {
-   "id": "raw.8444",
-   "gloss": "List groups for a user."
   },
   {
    "id": "raw.8447",
-   "gloss": "Show groups for a user."
+   "gloss": "List groups for a user."
   },
   {
    "id": "raw.8450",
+   "gloss": "Show groups for a user."
+  },
+  {
+   "id": "raw.8453",
    "gloss": "List a group's membership tree for a user."
   },
   {
-   "id": "raw.8455",
+   "id": "raw.8458",
    "gloss": "Show a group's membership tree for a user."
   },
   {
-   "id": "raw.8459",
+   "id": "raw.8462",
    "gloss": "List a user's group memberships."
   },
   {
-   "id": "raw.8465",
+   "id": "raw.8468",
    "gloss": "Send a Cloud Identity user invitation."
   },
   {
-   "id": "raw.8466",
+   "id": "raw.8469",
    "gloss": "Cancel a Cloud Identity user invitation."
   },
   {
-   "id": "raw.8467",
+   "id": "raw.8470",
    "gloss": "Show details for a Cloud Identity user invitation."
   },
   {
-   "id": "raw.8468",
+   "id": "raw.8471",
    "gloss": "Show Cloud Identity user invitations."
   },
   {
-   "id": "raw.8472",
+   "id": "raw.8475",
    "gloss": "List Cloud Identity user invitations."
   },
   {
-   "id": "raw.8476",
+   "id": "raw.8479",
    "gloss": "Check user invitation eligibility."
   },
   {
-   "id": "raw.8477",
+   "id": "raw.8480",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8488",
+   "id": "raw.8491",
    "gloss": "Create a user's Keep note."
   },
   {
-   "id": "raw.8494",
+   "id": "raw.8497",
    "gloss": "Delete a user's Keep note."
   },
   {
-   "id": "raw.8508",
+   "id": "raw.8511",
    "gloss": "Show details for a user's Keep note."
   },
   {
-   "id": "raw.8512",
+   "id": "raw.8515",
    "gloss": "Show a user's Google Keep notes."
   },
   {
-   "id": "raw.8517",
+   "id": "raw.8520",
    "gloss": "List a user's Google Keep notes."
   },
   {
-   "id": "raw.8523",
+   "id": "raw.8526",
    "gloss": "Download a Keep note's attachments for a user."
   },
   {
-   "id": "raw.8527",
+   "id": "raw.8530",
    "gloss": "Create a Keep note's sharing permissions for a user."
   },
   {
-   "id": "raw.8531",
+   "id": "raw.8534",
    "gloss": "Delete a Keep note's sharing permissions for a user."
   },
   {
-   "id": "raw.8537",
-   "gloss": "Create for a user."
-  },
-  {
-   "id": "raw.8538",
-   "gloss": "Update a user's product license."
-  },
-  {
    "id": "raw.8540",
-   "gloss": "Delete a user's product license."
+   "gloss": "Create for a user."
   },
   {
    "id": "raw.8541",
+   "gloss": "Update a user's product license."
+  },
+  {
+   "id": "raw.8543",
+   "gloss": "Delete a user's product license."
+  },
+  {
+   "id": "raw.8544",
    "gloss": "Sync a user's product license."
   },
   {
-   "id": "raw.8559",
+   "id": "raw.8562",
    "gloss": "Create a user's Google Meet space."
   },
   {
-   "id": "raw.8563",
+   "id": "raw.8566",
    "gloss": "Update a user's Google Meet space."
   },
   {
-   "id": "raw.8567",
+   "id": "raw.8570",
    "gloss": "Show details for a user's Google Meet space."
   },
   {
-   "id": "raw.8570",
+   "id": "raw.8573",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8572",
+   "id": "raw.8575",
    "gloss": "Show a user's Google Meet conferences."
   },
   {
-   "id": "raw.8576",
+   "id": "raw.8579",
    "gloss": "List a user's Google Meet conferences."
   },
   {
-   "id": "raw.8580",
+   "id": "raw.8583",
    "gloss": "Show a Meet conference's participants for a user."
   },
   {
-   "id": "raw.8583",
+   "id": "raw.8586",
    "gloss": "List a Meet conference's participants for a user."
   },
   {
-   "id": "raw.8587",
+   "id": "raw.8590",
    "gloss": "Show a Meet conference's recordings for a user."
   },
   {
-   "id": "raw.8589",
+   "id": "raw.8592",
    "gloss": "List a Meet conference's recordings for a user."
   },
   {
-   "id": "raw.8592",
+   "id": "raw.8595",
    "gloss": "Show a Meet conference's transcripts for a user."
   },
   {
-   "id": "raw.8594",
+   "id": "raw.8597",
    "gloss": "List a Meet conference's transcripts for a user."
   },
   {
-   "id": "raw.8653",
+   "id": "raw.8656",
    "gloss": "Create a domain contact for a user."
   },
   {
-   "id": "raw.8657",
+   "id": "raw.8660",
    "gloss": "Update domain contacts for a user."
   },
   {
-   "id": "raw.8661",
+   "id": "raw.8664",
    "gloss": "Delete domain contacts for a user."
   },
   {
-   "id": "raw.8664",
+   "id": "raw.8667",
    "gloss": "Clear domain contacts for a user."
   },
   {
-   "id": "raw.8669",
+   "id": "raw.8672",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8673",
+   "id": "raw.8676",
    "gloss": "<usertypeentity> for a user."
-  },
-  {
-   "id": "raw.8677",
-   "gloss": "Update domain contact photos for a user."
   },
   {
    "id": "raw.8680",
-   "gloss": "Download domain contact photos for a user."
+   "gloss": "Update domain contact photos for a user."
   },
   {
    "id": "raw.8683",
-   "gloss": "Delete domain contact photos for a user."
+   "gloss": "Download domain contact photos for a user."
   },
   {
    "id": "raw.8686",
+   "gloss": "Delete domain contact photos for a user."
+  },
+  {
+   "id": "raw.8689",
    "gloss": "Show details for domain contacts for a user."
   },
   {
-   "id": "raw.8696",
+   "id": "raw.8699",
    "gloss": "Show domain contacts for a user."
   },
   {
-   "id": "raw.8701",
+   "id": "raw.8704",
    "gloss": "List domain contacts for a user."
   },
   {
-   "id": "raw.8719",
+   "id": "raw.8722",
    "gloss": "Copy a user's other contacts."
   },
   {
-   "id": "raw.8721",
+   "id": "raw.8724",
    "gloss": "Move a user's other contacts."
   },
   {
-   "id": "raw.8723",
+   "id": "raw.8726",
    "gloss": "Update a user's other contacts."
   },
   {
-   "id": "raw.8727",
+   "id": "raw.8730",
    "gloss": "Delete a user's other contacts."
   },
   {
-   "id": "raw.8730",
+   "id": "raw.8733",
    "gloss": "Show a user's other contacts."
   },
   {
-   "id": "raw.8734",
+   "id": "raw.8737",
    "gloss": "List a user's other contacts."
   },
   {
-   "id": "raw.8752",
+   "id": "raw.8755",
    "gloss": "Create a user's contact groups."
   },
   {
-   "id": "raw.8754",
+   "id": "raw.8757",
    "gloss": "Update a user's contact groups."
   },
   {
-   "id": "raw.8755",
+   "id": "raw.8758",
    "gloss": "Delete a user's contact groups."
   },
   {
-   "id": "raw.8757",
+   "id": "raw.8760",
    "gloss": "Show details for a user's contact groups."
   },
   {
-   "id": "raw.8760",
+   "id": "raw.8763",
    "gloss": "Show a user's contact groups."
   },
   {
-   "id": "raw.8763",
+   "id": "raw.8766",
    "gloss": "List a user's contact groups."
   },
   {
-   "id": "raw.8806",
+   "id": "raw.8809",
    "gloss": "Show a user's People profile."
   },
   {
-   "id": "raw.8810",
+   "id": "raw.8813",
    "gloss": "List a user's People profile."
   },
   {
-   "id": "raw.8817",
+   "id": "raw.8820",
    "gloss": "Update a user's profile photo."
   },
   {
-   "id": "raw.8821",
+   "id": "raw.8824",
    "gloss": "Delete a user's profile photo."
   },
   {
-   "id": "raw.8822",
+   "id": "raw.8825",
    "gloss": "Download a user's profile photo."
   },
   {
-   "id": "raw.8824",
+   "id": "raw.8827",
    "gloss": "Download a user's profile photo."
   },
   {
-   "id": "raw.8829",
+   "id": "raw.8832",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.8831",
+   "id": "raw.8834",
    "gloss": "Show a user's directory profile."
   },
   {
-   "id": "raw.8859",
+   "id": "raw.8862",
    "gloss": "Show Google Tag Manager accounts for a user."
   },
   {
-   "id": "raw.8862",
+   "id": "raw.8865",
    "gloss": "List Google Tag Manager accounts for a user."
   },
   {
-   "id": "raw.8866",
+   "id": "raw.8869",
    "gloss": "Show a user's Tag Manager containers."
   },
   {
-   "id": "raw.8868",
+   "id": "raw.8871",
    "gloss": "List a user's Tag Manager containers."
   },
   {
-   "id": "raw.8871",
+   "id": "raw.8874",
    "gloss": "Show a user's Tag Manager workspaces."
   },
   {
-   "id": "raw.8873",
+   "id": "raw.8876",
    "gloss": "List a user's Tag Manager workspaces."
   },
   {
-   "id": "raw.8876",
+   "id": "raw.8879",
    "gloss": "Show Tag Manager tags in a workspace for a user."
   },
   {
-   "id": "raw.8878",
+   "id": "raw.8881",
    "gloss": "List Tag Manager tags in a workspace for a user."
   },
   {
-   "id": "raw.8881",
+   "id": "raw.8884",
    "gloss": "Show Tag Manager account permissions for a user."
   },
   {
-   "id": "raw.8883",
+   "id": "raw.8886",
    "gloss": "List Tag Manager account permissions for a user."
   },
   {
-   "id": "raw.8894",
+   "id": "raw.8897",
    "gloss": "Create a user's task."
   },
   {
-   "id": "raw.8897",
+   "id": "raw.8900",
    "gloss": "Update a user's task."
   },
   {
-   "id": "raw.8900",
+   "id": "raw.8903",
    "gloss": "Delete a user's task."
   },
   {
-   "id": "raw.8901",
+   "id": "raw.8904",
    "gloss": "Move a user's task."
   },
   {
-   "id": "raw.8905",
+   "id": "raw.8908",
    "gloss": "Show details for a user's task."
   },
   {
-   "id": "raw.8907",
+   "id": "raw.8910",
    "gloss": "Show a user's Google Tasks."
   },
   {
-   "id": "raw.8914",
+   "id": "raw.8917",
    "gloss": "List a user's Google Tasks."
   },
   {
-   "id": "raw.8925",
+   "id": "raw.8928",
    "gloss": "Create a user's task list."
   },
   {
-   "id": "raw.8928",
+   "id": "raw.8931",
    "gloss": "Update a user's task list."
   },
   {
-   "id": "raw.8931",
+   "id": "raw.8934",
    "gloss": "Delete a user's task list."
   },
   {
-   "id": "raw.8932",
+   "id": "raw.8935",
    "gloss": "Clear a user's task list."
   },
   {
-   "id": "raw.8934",
+   "id": "raw.8937",
    "gloss": "Show details for a user's task list."
   },
   {
-   "id": "raw.8936",
+   "id": "raw.8939",
    "gloss": "Show a user's task lists."
   },
   {
-   "id": "raw.8938",
+   "id": "raw.8941",
    "gloss": "List a user's task lists."
   },
   {
-   "id": "raw.8961",
+   "id": "raw.8964",
    "gloss": "Show shared drive themes for a user."
   },
   {
-   "id": "raw.8962",
+   "id": "raw.8965",
    "gloss": "Create a shared drive for a user."
   },
   {
-   "id": "raw.8968",
+   "id": "raw.8971",
    "gloss": "Update a shared drive for a user."
   },
   {
-   "id": "raw.8972",
+   "id": "raw.8975",
    "gloss": "Delete a shared drive for a user."
   },
   {
-   "id": "raw.8974",
+   "id": "raw.8977",
    "gloss": "Hide a shared drive for a user."
   },
   {
-   "id": "raw.8975",
+   "id": "raw.8978",
    "gloss": "Unhide a shared drive for a user."
   },
   {
-   "id": "raw.8976",
+   "id": "raw.8979",
    "gloss": "Show details for a shared drive for a user."
   },
   {
-   "id": "raw.8978",
+   "id": "raw.8981",
    "gloss": "Show a shared drive's details for a user."
   },
   {
-   "id": "raw.8980",
+   "id": "raw.8983",
    "gloss": "List shared drives for a user."
   },
   {
-   "id": "raw.8986",
+   "id": "raw.8989",
    "gloss": "Show shared drives for a user."
   },
   {
-   "id": "raw.8993",
+   "id": "raw.8996",
    "gloss": "List Shared Drive organizers for a user."
   },
   {
-   "id": "raw.9008",
+   "id": "raw.9011",
    "gloss": "Signout for a user."
   },
   {
-   "id": "raw.9009",
+   "id": "raw.9012",
    "gloss": "<usertypeentity> for a user."
   },
   {
-   "id": "raw.9066",
+   "id": "raw.9069",
    "gloss": "Create for a user."
   },
   {
-   "id": "raw.9071",
+   "id": "raw.9074",
    "gloss": "Update a Google Sheets spreadsheet for a user."
   },
   {
-   "id": "raw.9075",
+   "id": "raw.9078",
    "gloss": "Show details for for a user."
   },
   {
-   "id": "raw.9083",
+   "id": "raw.9086",
    "gloss": "List a Google Sheets spreadsheet for a user."
   },
   {
-   "id": "raw.9096",
+   "id": "raw.9099",
    "gloss": "Append a Google Sheets cell range for a user."
   },
   {
-   "id": "raw.9103",
+   "id": "raw.9106",
    "gloss": "Update a Google Sheets cell range for a user."
   },
   {
-   "id": "raw.9110",
+   "id": "raw.9113",
    "gloss": "Clear a Google Sheets cell range for a user."
   },
   {
-   "id": "raw.9114",
+   "id": "raw.9117",
    "gloss": "List a Google Sheets cell range for a user."
   },
   {
-   "id": "raw.9118",
+   "id": "raw.9121",
    "gloss": "Show a Google Sheets cell range for a user."
   },
   {
-   "id": "raw.9125",
+   "id": "raw.9128",
    "gloss": "Delete a user's OAuth app tokens."
   },
   {
-   "id": "raw.9127",
+   "id": "raw.9130",
    "gloss": "Show details for the Google Cloud organization ID."
   },
   {
-   "id": "raw.9129",
-   "gloss": "List a user's OAuth app tokens."
-  },
-  {
    "id": "raw.9132",
-   "gloss": "Show a user's OAuth app tokens."
+   "gloss": "List a user's OAuth app tokens."
   },
   {
    "id": "raw.9135",
-   "gloss": "List a user's OAuth app tokens."
-  },
-  {
-   "id": "raw.9139",
    "gloss": "Show a user's OAuth app tokens."
   },
   {
-   "id": "raw.9161",
+   "id": "raw.9138",
+   "gloss": "List a user's OAuth app tokens."
+  },
+  {
+   "id": "raw.9142",
+   "gloss": "Show a user's OAuth app tokens."
+  },
+  {
+   "id": "raw.9164",
    "gloss": "Show a user's YouTube channels."
   },
   {
-   "id": "raw.9169",
+   "id": "raw.9172",
    "gloss": "List a user's YouTube channels."
   },
   {
-   "id": "raw.9180",
+   "id": "raw.9183",
    "gloss": "Create a Google Cloud project (for GAM)."
   },
   {
-   "id": "raw.9181",
+   "id": "raw.9184",
    "gloss": "Update domain verification records."
   },
   {
-   "id": "raw.9182",
+   "id": "raw.9185",
    "gloss": "Show details for domain verification records."
   },
   {
-   "id": "raw.9186",
+   "id": "raw.9189",
    "gloss": "Show Search Console web resources for a user."
   },
   {
-   "id": "raw.9187",
+   "id": "raw.9190",
    "gloss": "List Search Console web resources for a user."
   },
   {
-   "id": "raw.9188",
+   "id": "raw.9191",
    "gloss": "Show Search Console sites for a user."
   },
   {
-   "id": "raw.9189",
+   "id": "raw.9192",
    "gloss": "List Search Console sites for a user."
   }
  ]

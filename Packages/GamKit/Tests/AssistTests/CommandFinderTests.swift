@@ -67,7 +67,7 @@ struct CommandFinderTests {
         #expect(option.commands.count > 1)
         let everyone = try await CommandFinder.fill("list our users", option, directory: Self.directory,
                                                     using: Self.model("Users", "Users", "List users.", fields: #""user": """#))
-        #expect(everyone.command == "raw.6085" && everyone.values.isEmpty)
+        #expect(everyone.command == "raw.6087" && everyone.values.isEmpty)
         let one = try await CommandFinder.fill("list carol in users", option, directory: Self.directory,
                                                using: Self.model("Users", "Users", "List users.", fields: #""user": "carol""#))
         let command = try #require(option.commands.first { $0.id == one.command })
@@ -233,7 +233,7 @@ struct CommandFinderTests {
     @Test func aSplitNamesTheOtherCommand() async throws {
         let split = Self.model("Groups", nil, "Show details for a group.", fields: #""group": "sales""#, samples: [1: "List groups."])
         let asked = try await CommandFinder.find("show the sales group", in: Self.menu, directory: Self.directory, using: split)
-        #expect(asked.command == "raw.4056" && asked.alternative?.label == "List groups.")
+        #expect(asked.command == "raw.4057" && asked.alternative?.label == "List groups.")
         let agreed = Self.model("Groups", nil, "Show details for a group.", fields: #""group": "sales""#)
         #expect(try await CommandFinder.find("show the sales group", in: Self.menu, directory: Self.directory, using: agreed).alternative == nil)
     }

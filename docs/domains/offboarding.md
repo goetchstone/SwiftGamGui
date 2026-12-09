@@ -105,7 +105,7 @@ the transfer work (GamGUI `core/lifecycle.py:312-316`, `:253-258`).
   calendars** after the transfer, `calendars <ids> transfer ownership M` (`transferCalendarOwnership`, destructive),
   one command over the calendars the preview read: GAM hands over each in turn and a failure leaves the rest done;
   with none owned, or a failed read, it isn't planned and the warning stays; planned, it replaces the warning. The
-  grammar's line 1694 lacks `ownership`; GAM's source (and GamUpdate 7.46.04) requires it. GAM first gets each
+  grammar's line 1696 lacks `ownership`; GAM's source (and GamUpdate 7.46.04) requires it. GAM first gets each
   calendar with the admin's own access, so one the admin can't see fails "Not Found" before any transfer: that one
   is handed over in the Admin console; **Remove filters that forward** after forwarding off, `user L delete filters
   <ids>` (`deleteFilters`, destructive) over the filters `user L print filters labelidsonly formatjson` (7990) shows

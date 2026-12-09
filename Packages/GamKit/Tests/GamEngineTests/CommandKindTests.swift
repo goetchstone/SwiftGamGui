@@ -39,7 +39,10 @@ struct CommandKindTests {
         // 7.52.04: v7.52.03...v7.52.04 touches neither function (its last hunk is infoDriveFileACLs', ~6,100 lines before).
         // 7.52.05: v7.52.04...v7.52.05 touches neither function (its last hunk is _showAsset's, ~3,700 lines before).
         // 7.53.01: v7.52.05...v7.53.01 touches neither function (32 hunks, the last at line 13,719, ~62,000 lines before).
-        "find_message_copies": ("7.53.01","trash messages without doit: _processMessagesThreads lists and counts, then "
+        // 7.56.00: v7.53.01...v7.56.00 rebuilds the given label IDs per mailbox in _processMessagesThreads (modify/spam), and
+        // _getMessageSelectParameters takes labelmatchpattern/sendermatchpattern only for print/show; the listing, the
+        // maxtoprocess check and the doit check before any trash call are unchanged.
+        "find_message_copies": ("7.56.00","trash messages without doit: _processMessagesThreads lists and counts, then "
             + "continues past every user before a trash call"),
     ]
 

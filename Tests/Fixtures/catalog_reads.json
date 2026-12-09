@@ -1,7 +1,7 @@
 {
  "source": {
-  "gamgui_commit": "83e5533",
-  "gam_version": "7.53.01",
+  "gamgui_commit": "c4f4c3b",
+  "gam_version": "7.56.00",
   "generator": "scripts/gen_catalog_reads.py"
  },
  "reads": [
@@ -375,7 +375,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1607",
+   "id": "raw.1608",
    "slots": [],
    "argv": [
     "print",
@@ -384,19 +384,6 @@
    "argvRequired": [
     "print",
     "alerts"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.1611",
-   "slots": [],
-   "argv": [
-    "show",
-    "alertfeedback"
-   ],
-   "argvRequired": [
-    "show",
-    "alertfeedback"
    ],
    "sensitive": false
   },
@@ -404,6 +391,19 @@
    "id": "raw.1613",
    "slots": [],
    "argv": [
+    "show",
+    "alertfeedback"
+   ],
+   "argvRequired": [
+    "show",
+    "alertfeedback"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.1615",
+   "slots": [],
+   "argv": [
     "print",
     "alertfeedback"
    ],
@@ -414,7 +414,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1626",
+   "id": "raw.1628",
    "slots": [
     {
      "key": "a0",
@@ -437,7 +437,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1628",
+   "id": "raw.1630",
    "slots": [],
    "argv": [
     "print",
@@ -450,7 +450,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1640",
+   "id": "raw.1642",
    "slots": [
     {
      "key": "a0",
@@ -471,7 +471,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1644",
+   "id": "raw.1646",
    "slots": [
     {
      "key": "a0",
@@ -496,7 +496,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1647",
+   "id": "raw.1649",
    "slots": [
     {
      "key": "a0",
@@ -521,7 +521,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1651",
+   "id": "raw.1653",
    "slots": [
     {
      "key": "a0",
@@ -546,7 +546,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1654",
+   "id": "raw.1656",
    "slots": [
     {
      "key": "a0",
@@ -571,7 +571,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1658",
+   "id": "raw.1660",
    "slots": [
     {
      "key": "a0",
@@ -596,7 +596,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1662",
+   "id": "raw.1664",
    "slots": [
     {
      "key": "a0",
@@ -621,7 +621,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1667",
+   "id": "raw.1669",
    "slots": [
     {
      "key": "a0",
@@ -646,7 +646,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1671",
+   "id": "raw.1673",
    "slots": [
     {
      "key": "a0",
@@ -671,7 +671,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1698",
+   "id": "raw.1700",
    "slots": [
     {
      "key": "a0",
@@ -705,7 +705,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1701",
+   "id": "raw.1703",
    "slots": [
     {
      "key": "a0",
@@ -730,7 +730,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1704",
+   "id": "raw.1706",
    "slots": [
     {
      "key": "a0",
@@ -755,7 +755,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1983",
+   "id": "raw.1985",
    "slots": [
     {
      "key": "a0",
@@ -788,7 +788,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1986",
+   "id": "raw.1988",
    "slots": [
     {
      "key": "a0",
@@ -821,7 +821,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.1989",
+   "id": "raw.1991",
    "slots": [
     {
      "key": "a0",
@@ -854,7 +854,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2026",
+   "id": "raw.2028",
    "slots": [
     {
      "key": "a0",
@@ -879,7 +879,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2029",
+   "id": "raw.2031",
    "slots": [
     {
      "key": "a0",
@@ -904,7 +904,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2068",
+   "id": "raw.2070",
    "slots": [
     {
      "key": "a0",
@@ -927,7 +927,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2071",
+   "id": "raw.2073",
    "slots": [],
    "argv": [
     "show",
@@ -940,7 +940,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2074",
+   "id": "raw.2076",
    "slots": [],
    "argv": [
     "print",
@@ -953,7 +953,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2088",
+   "id": "raw.2090",
    "slots": [
     {
      "key": "a0",
@@ -978,7 +978,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2091",
+   "id": "raw.2093",
    "slots": [
     {
      "key": "a0",
@@ -1001,7 +1001,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2095",
+   "id": "raw.2097",
    "slots": [
     {
      "key": "a0",
@@ -1024,7 +1024,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2139",
+   "id": "raw.2141",
    "slots": [
     {
      "key": "a0",
@@ -1049,7 +1049,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2143",
+   "id": "raw.2145",
    "slots": [
     {
      "key": "a0",
@@ -1074,7 +1074,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2224",
+   "id": "raw.2226",
    "slots": [
     {
      "key": "a0",
@@ -1097,7 +1097,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2229",
+   "id": "raw.2231",
    "slots": [],
    "argv": [
     "show",
@@ -1110,7 +1110,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2237",
+   "id": "raw.2239",
    "slots": [],
    "argv": [
     "print",
@@ -1123,7 +1123,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2269",
+   "id": "raw.2270",
    "slots": [
     {
      "key": "a0",
@@ -1146,7 +1146,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2272",
+   "id": "raw.2273",
    "slots": [],
    "argv": [
     "show",
@@ -1159,7 +1159,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.2278",
+   "id": "raw.2279",
    "slots": [],
    "argv": [
     "print",
@@ -1172,7 +1172,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.2287",
+   "id": "raw.2288",
    "slots": [],
    "argv": [
     "print",
@@ -1185,7 +1185,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2292",
+   "id": "raw.2293",
    "slots": [],
    "argv": [
     "show",
@@ -1198,7 +1198,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2300",
+   "id": "raw.2301",
    "slots": [],
    "argv": [
     "print",
@@ -1211,7 +1211,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2304",
+   "id": "raw.2305",
    "slots": [],
    "argv": [
     "show",
@@ -1224,7 +1224,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2369",
+   "id": "raw.2370",
    "slots": [
     {
      "key": "a0",
@@ -1247,7 +1247,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2371",
+   "id": "raw.2372",
    "slots": [],
    "argv": [
     "show",
@@ -1260,7 +1260,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2376",
+   "id": "raw.2377",
    "slots": [],
    "argv": [
     "print",
@@ -1273,7 +1273,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2386",
+   "id": "raw.2387",
    "slots": [
     {
      "key": "a0",
@@ -1296,7 +1296,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2389",
+   "id": "raw.2390",
    "slots": [
     {
      "key": "a0",
@@ -1319,7 +1319,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2391",
+   "id": "raw.2392",
    "slots": [
     {
      "key": "a0",
@@ -1342,7 +1342,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2396",
+   "id": "raw.2397",
    "slots": [],
    "argv": [
     "show",
@@ -1355,7 +1355,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2399",
+   "id": "raw.2400",
    "slots": [],
    "argv": [
     "print",
@@ -1368,7 +1368,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2405",
+   "id": "raw.2406",
    "slots": [],
    "argv": [
     "show",
@@ -1381,7 +1381,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2410",
+   "id": "raw.2411",
    "slots": [],
    "argv": [
     "print",
@@ -1394,7 +1394,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2450",
+   "id": "raw.2451",
    "slots": [],
    "argv": [
     "show",
@@ -1409,7 +1409,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2452",
+   "id": "raw.2453",
    "slots": [],
    "argv": [
     "print",
@@ -1424,7 +1424,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2455",
+   "id": "raw.2456",
    "slots": [],
    "argv": [
     "show",
@@ -1439,7 +1439,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2458",
+   "id": "raw.2459",
    "slots": [],
    "argv": [
     "print",
@@ -1454,7 +1454,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2462",
+   "id": "raw.2463",
    "slots": [],
    "argv": [
     "show",
@@ -1469,7 +1469,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2467",
+   "id": "raw.2468",
    "slots": [],
    "argv": [
     "print",
@@ -1484,7 +1484,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2472",
+   "id": "raw.2473",
    "slots": [],
    "argv": [
     "show",
@@ -1499,7 +1499,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2477",
+   "id": "raw.2478",
    "slots": [],
    "argv": [
     "print",
@@ -1514,7 +1514,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2601",
+   "id": "raw.2602",
    "slots": [
     {
      "key": "a0",
@@ -1537,7 +1537,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2610",
+   "id": "raw.2611",
    "slots": [
     {
      "key": "a0",
@@ -1560,7 +1560,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2625",
+   "id": "raw.2626",
    "slots": [],
    "argv": [
     "print",
@@ -1573,7 +1573,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2642",
+   "id": "raw.2643",
    "slots": [
     {
      "key": "a0",
@@ -1600,7 +1600,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2654",
+   "id": "raw.2655",
    "slots": [
     {
      "key": "a0",
@@ -1621,29 +1621,6 @@
     "<a0>",
     "print",
     "cros"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.2680",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "Device",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<CrOSDeviceID>"
-    }
-   ],
-   "argv": [
-    "cros",
-    "<a0>",
-    "print"
-   ],
-   "argvRequired": [
-    "cros",
-    "<a0>",
-    "print"
    ],
    "sensitive": false
   },
@@ -1661,6 +1638,29 @@
    "argv": [
     "cros",
     "<a0>",
+    "print"
+   ],
+   "argvRequired": [
+    "cros",
+    "<a0>",
+    "print"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.2682",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "Device",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<CrOSDeviceID>"
+    }
+   ],
+   "argv": [
+    "cros",
+    "<a0>",
     "print",
     "cros"
    ],
@@ -1673,7 +1673,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2685",
+   "id": "raw.2686",
    "slots": [
     {
      "key": "a0",
@@ -1698,7 +1698,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2693",
+   "id": "raw.2694",
    "slots": [],
    "argv": [
     "print",
@@ -1711,7 +1711,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2712",
+   "id": "raw.2713",
    "slots": [
     {
      "key": "a0",
@@ -1738,7 +1738,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2721",
+   "id": "raw.2722",
    "slots": [
     {
      "key": "a0",
@@ -1763,7 +1763,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2750",
+   "id": "raw.2751",
    "slots": [
     {
      "key": "a0",
@@ -1786,7 +1786,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.2751",
+   "id": "raw.2752",
    "slots": [
     {
      "key": "a0",
@@ -1811,7 +1811,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.2805",
+   "id": "raw.2806",
    "slots": [
     {
      "key": "a0",
@@ -1834,7 +1834,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2810",
+   "id": "raw.2811",
    "slots": [],
    "argv": [
     "show",
@@ -1847,7 +1847,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2816",
+   "id": "raw.2817",
    "slots": [],
    "argv": [
     "print",
@@ -1860,7 +1860,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2842",
+   "id": "raw.2843",
    "slots": [],
    "argv": [
     "show",
@@ -1873,7 +1873,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2848",
+   "id": "raw.2849",
    "slots": [],
    "argv": [
     "print",
@@ -1886,7 +1886,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2870",
+   "id": "raw.2871",
    "slots": [
     {
      "key": "a0",
@@ -1909,7 +1909,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2873",
+   "id": "raw.2874",
    "slots": [],
    "argv": [
     "show",
@@ -1922,7 +1922,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2877",
+   "id": "raw.2878",
    "slots": [],
    "argv": [
     "print",
@@ -1931,36 +1931,36 @@
    "argvRequired": [
     "print",
     "chromschemas"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.2882",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "Schema Name",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<SchemaName>"
-    }
-   ],
-   "argv": [
-    "info",
-    "chromeschema",
-    "std",
-    "<a0>"
-   ],
-   "argvRequired": [
-    "info",
-    "chromeschema",
-    "std",
-    "<a0>"
    ],
    "sensitive": false
   },
   {
    "id": "raw.2883",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "Schema Name",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<SchemaName>"
+    }
+   ],
+   "argv": [
+    "info",
+    "chromeschema",
+    "std",
+    "<a0>"
+   ],
+   "argvRequired": [
+    "info",
+    "chromeschema",
+    "std",
+    "<a0>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.2884",
    "slots": [],
    "argv": [
     "show",
@@ -1975,7 +1975,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2893",
+   "id": "raw.2894",
    "slots": [
     {
      "key": "a0",
@@ -2000,7 +2000,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2896",
+   "id": "raw.2897",
    "slots": [],
    "argv": [
     "show",
@@ -2013,7 +2013,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2902",
+   "id": "raw.2903",
    "slots": [],
    "argv": [
     "print",
@@ -2026,7 +2026,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2909",
+   "id": "raw.2910",
    "slots": [],
    "argv": [
     "show",
@@ -2039,7 +2039,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2916",
+   "id": "raw.2917",
    "slots": [],
    "argv": [
     "print",
@@ -2052,7 +2052,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2924",
+   "id": "raw.2925",
    "slots": [],
    "argv": [
     "show",
@@ -2065,7 +2065,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2929",
+   "id": "raw.2930",
    "slots": [],
    "argv": [
     "print",
@@ -2078,7 +2078,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2935",
+   "id": "raw.2936",
    "slots": [],
    "argv": [
     "print",
@@ -2091,7 +2091,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2941",
+   "id": "raw.2942",
    "slots": [
     {
      "key": "a0",
@@ -2123,7 +2123,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2944",
+   "id": "raw.2945",
    "slots": [
     {
      "key": "a0",
@@ -2146,7 +2146,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2948",
+   "id": "raw.2949",
    "slots": [
     {
      "key": "a0",
@@ -2169,39 +2169,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.2963",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": false,
-     "placeholder": "user@domain"
-    },
-    {
-     "key": "a1",
-     "label": "Classification Label Name",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<ClassificationLabelNameEntity>"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "classificationlabelpermissions",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "print",
-    "classificationlabelpermissions",
-    "<a1>"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.2965",
+   "id": "raw.2964",
    "slots": [
     {
      "key": "a0",
@@ -2221,208 +2189,215 @@
    "argv": [
     "user",
     "<a0>",
-    "show",
+    "print",
     "classificationlabelpermissions",
     "<a1>"
    ],
    "argvRequired": [
-    "show",
+    "print",
     "classificationlabelpermissions",
     "<a1>"
    ],
    "sensitive": false
   },
   {
-   "id": "raw.3037",
-   "slots": [],
-   "argv": [
-    "info",
-    "gcporgid"
-   ],
-   "argvRequired": [
-    "info",
-    "gcporgid"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3042",
-   "slots": [],
-   "argv": [
-    "show",
-    "caalevels"
-   ],
-   "argvRequired": [
-    "show",
-    "caalevels"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3044",
-   "slots": [],
-   "argv": [
-    "print",
-    "caalevels"
-   ],
-   "argvRequired": [
-    "print",
-    "caalevels"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3064",
-   "slots": [],
-   "argv": [
-    "print",
-    "channelcustomers"
-   ],
-   "argvRequired": [
-    "print",
-    "channelcustomers"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3069",
-   "slots": [],
-   "argv": [
-    "show",
-    "channelcustomers"
-   ],
-   "argvRequired": [
-    "show",
-    "channelcustomers"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3090",
-   "slots": [],
-   "argv": [
-    "print",
-    "channelcustomercentitlements"
-   ],
-   "argvRequired": [
-    "print",
-    "channelcustomercentitlements"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3096",
-   "slots": [],
-   "argv": [
-    "show",
-    "channelcustomerentitlements"
-   ],
-   "argvRequired": [
-    "show",
-    "channelcustomerentitlements"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3115",
-   "slots": [],
-   "argv": [
-    "print",
-    "channeloffers"
-   ],
-   "argvRequired": [
-    "print",
-    "channeloffers"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3120",
-   "slots": [],
-   "argv": [
-    "show",
-    "channeloffers"
-   ],
-   "argvRequired": [
-    "show",
-    "channeloffers"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3131",
-   "slots": [],
-   "argv": [
-    "print",
-    "channelproducts"
-   ],
-   "argvRequired": [
-    "print",
-    "channelproducts"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3136",
-   "slots": [],
-   "argv": [
-    "show",
-    "channelproducts"
-   ],
-   "argvRequired": [
-    "show",
-    "channelproducts"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3148",
-   "slots": [],
-   "argv": [
-    "print",
-    "channelskus"
-   ],
-   "argvRequired": [
-    "print",
-    "channelskus"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3153",
-   "slots": [],
-   "argv": [
-    "show",
-    "channelskus"
-   ],
-   "argvRequired": [
-    "show",
-    "channelskus"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3163",
+   "id": "raw.2966",
    "slots": [
     {
      "key": "a0",
      "label": "User",
      "kind": "target_user",
-     "required": true,
+     "required": false,
      "placeholder": "user@domain"
+    },
+    {
+     "key": "a1",
+     "label": "Classification Label Name",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<ClassificationLabelNameEntity>"
     }
    ],
    "argv": [
     "user",
     "<a0>",
-    "print",
-    "contactdelegates"
+    "show",
+    "classificationlabelpermissions",
+    "<a1>"
    ],
    "argvRequired": [
-    "user",
-    "<a0>",
+    "show",
+    "classificationlabelpermissions",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3038",
+   "slots": [],
+   "argv": [
+    "info",
+    "gcporgid"
+   ],
+   "argvRequired": [
+    "info",
+    "gcporgid"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3043",
+   "slots": [],
+   "argv": [
+    "show",
+    "caalevels"
+   ],
+   "argvRequired": [
+    "show",
+    "caalevels"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3045",
+   "slots": [],
+   "argv": [
     "print",
-    "contactdelegates"
+    "caalevels"
+   ],
+   "argvRequired": [
+    "print",
+    "caalevels"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3065",
+   "slots": [],
+   "argv": [
+    "print",
+    "channelcustomers"
+   ],
+   "argvRequired": [
+    "print",
+    "channelcustomers"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3070",
+   "slots": [],
+   "argv": [
+    "show",
+    "channelcustomers"
+   ],
+   "argvRequired": [
+    "show",
+    "channelcustomers"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3091",
+   "slots": [],
+   "argv": [
+    "print",
+    "channelcustomercentitlements"
+   ],
+   "argvRequired": [
+    "print",
+    "channelcustomercentitlements"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3097",
+   "slots": [],
+   "argv": [
+    "show",
+    "channelcustomerentitlements"
+   ],
+   "argvRequired": [
+    "show",
+    "channelcustomerentitlements"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3116",
+   "slots": [],
+   "argv": [
+    "print",
+    "channeloffers"
+   ],
+   "argvRequired": [
+    "print",
+    "channeloffers"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3121",
+   "slots": [],
+   "argv": [
+    "show",
+    "channeloffers"
+   ],
+   "argvRequired": [
+    "show",
+    "channeloffers"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3132",
+   "slots": [],
+   "argv": [
+    "print",
+    "channelproducts"
+   ],
+   "argvRequired": [
+    "print",
+    "channelproducts"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3137",
+   "slots": [],
+   "argv": [
+    "show",
+    "channelproducts"
+   ],
+   "argvRequired": [
+    "show",
+    "channelproducts"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3149",
+   "slots": [],
+   "argv": [
+    "print",
+    "channelskus"
+   ],
+   "argvRequired": [
+    "print",
+    "channelskus"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3154",
+   "slots": [],
+   "argv": [
+    "show",
+    "channelskus"
+   ],
+   "argvRequired": [
+    "show",
+    "channelskus"
    ],
    "sensitive": false
   },
@@ -2440,6 +2415,31 @@
    "argv": [
     "user",
     "<a0>",
+    "print",
+    "contactdelegates"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "contactdelegates"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3165",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "show",
     "contactdelegates"
    ],
@@ -2452,7 +2452,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3323",
+   "id": "raw.3324",
    "slots": [
     {
      "key": "a0",
@@ -2475,7 +2475,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3327",
+   "id": "raw.3328",
    "slots": [
     {
      "key": "a0",
@@ -2498,7 +2498,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3331",
+   "id": "raw.3332",
    "slots": [],
    "argv": [
     "print",
@@ -2511,7 +2511,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3342",
+   "id": "raw.3343",
    "slots": [],
    "argv": [
     "print",
@@ -2524,7 +2524,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3348",
+   "id": "raw.3349",
    "slots": [],
    "argv": [
     "print",
@@ -2539,7 +2539,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3443",
+   "id": "raw.3444",
    "slots": [],
    "argv": [
     "print",
@@ -2552,7 +2552,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3451",
+   "id": "raw.3452",
    "slots": [],
    "argv": [
     "print",
@@ -2565,7 +2565,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3460",
+   "id": "raw.3461",
    "slots": [],
    "argv": [
     "print",
@@ -2578,7 +2578,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3468",
+   "id": "raw.3469",
    "slots": [],
    "argv": [
     "print",
@@ -2591,7 +2591,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3473",
+   "id": "raw.3474",
    "slots": [],
    "argv": [
     "print",
@@ -2604,7 +2604,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3494",
+   "id": "raw.3495",
    "slots": [],
    "argv": [
     "print",
@@ -2617,7 +2617,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3502",
+   "id": "raw.3503",
    "slots": [],
    "argv": [
     "print",
@@ -2630,7 +2630,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3513",
+   "id": "raw.3514",
    "slots": [
     {
      "key": "a0",
@@ -2655,7 +2655,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3515",
+   "id": "raw.3516",
    "slots": [
     {
      "key": "a0",
@@ -2680,7 +2680,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3519",
+   "id": "raw.3520",
    "slots": [],
    "argv": [
     "show",
@@ -2693,7 +2693,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3522",
+   "id": "raw.3523",
    "slots": [],
    "argv": [
     "print",
@@ -2706,7 +2706,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3540",
+   "id": "raw.3541",
    "slots": [
     {
      "key": "a0",
@@ -2731,7 +2731,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3543",
+   "id": "raw.3544",
    "slots": [
     {
      "key": "a0",
@@ -2756,7 +2756,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3552",
+   "id": "raw.3553",
    "slots": [],
    "argv": [
     "show",
@@ -2769,7 +2769,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3556",
+   "id": "raw.3557",
    "slots": [],
    "argv": [
     "print",
@@ -2782,7 +2782,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3562",
+   "id": "raw.3563",
    "slots": [],
    "argv": [
     "print",
@@ -2791,31 +2791,6 @@
    "argvRequired": [
     "print",
     "guardian"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.3568",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "classroomprofile"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "classroomprofile"
    ],
    "sensitive": false
   },
@@ -2833,6 +2808,31 @@
    "argv": [
     "user",
     "<a0>",
+    "print",
+    "classroomprofile"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "classroomprofile"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.3570",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "show",
     "classroomprofile"
    ],
@@ -2845,7 +2845,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3590",
+   "id": "raw.3591",
    "slots": [],
    "argv": [
     "info",
@@ -2858,7 +2858,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3592",
+   "id": "raw.3593",
    "slots": [],
    "argv": [
     "info",
@@ -2871,7 +2871,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3594",
+   "id": "raw.3595",
    "slots": [],
    "argv": [
     "info",
@@ -2884,7 +2884,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3596",
+   "id": "raw.3597",
    "slots": [],
    "argv": [
     "info",
@@ -2897,7 +2897,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3600",
+   "id": "raw.3601",
    "slots": [],
    "argv": [
     "print",
@@ -2910,7 +2910,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3615",
+   "id": "raw.3616",
    "slots": [
     {
      "key": "a0",
@@ -2933,7 +2933,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3616",
+   "id": "raw.3617",
    "slots": [],
    "argv": [
     "print",
@@ -2946,7 +2946,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3620",
+   "id": "raw.3621",
    "slots": [],
    "argv": [
     "show",
@@ -2959,7 +2959,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3632",
+   "id": "raw.3633",
    "slots": [
     {
      "key": "a0",
@@ -2981,7 +2981,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3634",
+   "id": "raw.3635",
    "slots": [],
    "argv": [
     "print",
@@ -2994,7 +2994,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3637",
+   "id": "raw.3638",
    "slots": [],
    "argv": [
     "show",
@@ -3007,7 +3007,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3644",
+   "id": "raw.3645",
    "slots": [
     {
      "key": "a0",
@@ -3030,7 +3030,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3646",
+   "id": "raw.3647",
    "slots": [],
    "argv": [
     "print",
@@ -3043,7 +3043,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3649",
+   "id": "raw.3650",
    "slots": [],
    "argv": [
     "show",
@@ -3056,7 +3056,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3716",
+   "id": "raw.3717",
    "slots": [
     {
      "key": "a0",
@@ -3079,7 +3079,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.3762",
+   "id": "raw.3763",
    "slots": [
     {
      "key": "a0",
@@ -3102,7 +3102,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3766",
+   "id": "raw.3767",
    "slots": [],
    "argv": [
     "show",
@@ -3115,7 +3115,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3770",
+   "id": "raw.3771",
    "slots": [],
    "argv": [
     "print",
@@ -3128,7 +3128,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3817",
+   "id": "raw.3818",
    "slots": [
     {
      "key": "a0",
@@ -3151,7 +3151,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3820",
+   "id": "raw.3821",
    "slots": [],
    "argv": [
     "print",
@@ -3164,7 +3164,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3826",
+   "id": "raw.3827",
    "slots": [],
    "argv": [
     "show",
@@ -3177,7 +3177,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3833",
+   "id": "raw.3834",
    "slots": [
     {
      "key": "a0",
@@ -3200,7 +3200,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3836",
+   "id": "raw.3837",
    "slots": [],
    "argv": [
     "print",
@@ -3213,7 +3213,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3841",
+   "id": "raw.3842",
    "slots": [],
    "argv": [
     "show",
@@ -3226,7 +3226,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.3852",
+   "id": "raw.3853",
    "slots": [
     {
      "key": "a0",
@@ -3251,7 +3251,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4056",
+   "id": "raw.4057",
    "slots": [
     {
      "key": "a0",
@@ -3274,7 +3274,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4066",
+   "id": "raw.4067",
    "slots": [],
    "argv": [
     "print",
@@ -3287,7 +3287,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4089",
+   "id": "raw.4090",
    "slots": [
     {
      "key": "a0",
@@ -3310,7 +3310,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4092",
+   "id": "raw.4093",
    "slots": [
     {
      "key": "a0",
@@ -3329,40 +3329,6 @@
     "show",
     "grouptree",
     "<a0>"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.4106",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    },
-    {
-     "key": "a1",
-     "label": "Group",
-     "kind": "group",
-     "required": true,
-     "placeholder": "<GroupEntity>"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "info",
-    "member",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "info",
-    "member",
-    "<a1>"
    ],
    "sensitive": false
   },
@@ -3385,85 +3351,23 @@
     }
    ],
    "argv": [
-    "info",
-    "member",
     "user",
     "<a0>",
+    "info",
+    "member",
     "<a1>"
    ],
    "argvRequired": [
-    "info",
-    "member",
     "user",
     "<a0>",
+    "info",
+    "member",
     "<a1>"
    ],
    "sensitive": false
   },
   {
    "id": "raw.4108",
-   "slots": [],
-   "argv": [
-    "print",
-    "group-members"
-   ],
-   "argvRequired": [
-    "print",
-    "group-members"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.4130",
-   "slots": [],
-   "argv": [
-    "show",
-    "group-members"
-   ],
-   "argvRequired": [
-    "show",
-    "group-members"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.4204",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "Group",
-     "kind": "group",
-     "required": true,
-     "placeholder": "<GroupEntity>"
-    }
-   ],
-   "argv": [
-    "info",
-    "cigroups",
-    "<a0>"
-   ],
-   "argvRequired": [
-    "info",
-    "cigroups",
-    "<a0>"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.4213",
-   "slots": [],
-   "argv": [
-    "print",
-    "cigroups"
-   ],
-   "argvRequired": [
-    "print",
-    "cigroups"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.4241",
    "slots": [
     {
      "key": "a0",
@@ -3481,18 +3385,80 @@
     }
    ],
    "argv": [
+    "info",
+    "member",
     "user",
     "<a0>",
-    "info",
-    "cimember",
     "<a1>"
    ],
    "argvRequired": [
+    "info",
+    "member",
     "user",
     "<a0>",
-    "info",
-    "cimember",
     "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.4109",
+   "slots": [],
+   "argv": [
+    "print",
+    "group-members"
+   ],
+   "argvRequired": [
+    "print",
+    "group-members"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.4131",
+   "slots": [],
+   "argv": [
+    "show",
+    "group-members"
+   ],
+   "argvRequired": [
+    "show",
+    "group-members"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.4205",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "Group",
+     "kind": "group",
+     "required": true,
+     "placeholder": "<GroupEntity>"
+    }
+   ],
+   "argv": [
+    "info",
+    "cigroups",
+    "<a0>"
+   ],
+   "argvRequired": [
+    "info",
+    "cigroups",
+    "<a0>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.4214",
+   "slots": [],
+   "argv": [
+    "print",
+    "cigroups"
+   ],
+   "argvRequired": [
+    "print",
+    "cigroups"
    ],
    "sensitive": false
   },
@@ -3515,23 +3481,57 @@
     }
    ],
    "argv": [
-    "info",
-    "cimember",
     "user",
     "<a0>",
+    "info",
+    "cimember",
     "<a1>"
    ],
    "argvRequired": [
-    "info",
-    "cimember",
     "user",
     "<a0>",
+    "info",
+    "cimember",
     "<a1>"
    ],
    "sensitive": false
   },
   {
    "id": "raw.4243",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    },
+    {
+     "key": "a1",
+     "label": "Group",
+     "kind": "group",
+     "required": true,
+     "placeholder": "<GroupEntity>"
+    }
+   ],
+   "argv": [
+    "info",
+    "cimember",
+    "user",
+    "<a0>",
+    "<a1>"
+   ],
+   "argvRequired": [
+    "info",
+    "cimember",
+    "user",
+    "<a0>",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.4244",
    "slots": [],
    "argv": [
     "print",
@@ -3544,7 +3544,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4258",
+   "id": "raw.4259",
    "slots": [],
    "argv": [
     "show",
@@ -3557,7 +3557,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4279",
+   "id": "raw.4280",
    "slots": [
     {
      "key": "a0",
@@ -3580,7 +3580,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4281",
+   "id": "raw.4282",
    "slots": [],
    "argv": [
     "print",
@@ -3593,7 +3593,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4284",
+   "id": "raw.4285",
    "slots": [],
    "argv": [
     "show",
@@ -3606,7 +3606,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4368",
+   "id": "raw.4369",
    "slots": [
     {
      "key": "a0",
@@ -3629,7 +3629,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4372",
+   "id": "raw.4373",
    "slots": [],
    "argv": [
     "print",
@@ -3642,7 +3642,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4395",
+   "id": "raw.4396",
    "slots": [
     {
      "key": "a0",
@@ -3665,7 +3665,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4398",
+   "id": "raw.4399",
    "slots": [],
    "argv": [
     "print",
@@ -3678,7 +3678,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4406",
+   "id": "raw.4407",
    "slots": [
     {
      "key": "a0",
@@ -3701,7 +3701,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4415",
+   "id": "raw.4416",
    "slots": [
     {
      "key": "a0",
@@ -3724,7 +3724,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4418",
+   "id": "raw.4419",
    "slots": [],
    "argv": [
     "print",
@@ -3737,7 +3737,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4422",
+   "id": "raw.4423",
    "slots": [],
    "argv": [
     "show",
@@ -3750,7 +3750,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4450",
+   "id": "raw.4451",
    "slots": [
     {
      "key": "a0",
@@ -3773,7 +3773,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4452",
+   "id": "raw.4453",
    "slots": [],
    "argv": [
     "show",
@@ -3786,7 +3786,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4454",
+   "id": "raw.4455",
    "slots": [],
    "argv": [
     "print",
@@ -3799,7 +3799,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4463",
+   "id": "raw.4464",
    "slots": [
     {
      "key": "a0",
@@ -3822,7 +3822,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4465",
+   "id": "raw.4466",
    "slots": [],
    "argv": [
     "show",
@@ -3835,7 +3835,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4467",
+   "id": "raw.4468",
    "slots": [],
    "argv": [
     "print",
@@ -3848,7 +3848,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4488",
+   "id": "raw.4489",
    "slots": [
     {
      "key": "a0",
@@ -3871,7 +3871,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4490",
+   "id": "raw.4491",
    "slots": [],
    "argv": [
     "show",
@@ -3884,7 +3884,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4492",
+   "id": "raw.4493",
    "slots": [],
    "argv": [
     "print",
@@ -3897,7 +3897,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4497",
+   "id": "raw.4498",
    "slots": [],
    "argv": [
     "print",
@@ -3910,7 +3910,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4500",
+   "id": "raw.4501",
    "slots": [],
    "argv": [
     "show",
@@ -3923,7 +3923,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4503",
+   "id": "raw.4504",
    "slots": [],
    "argv": [
     "show",
@@ -3936,7 +3936,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4565",
+   "id": "raw.4566",
    "slots": [
     {
      "key": "a0",
@@ -3959,7 +3959,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4568",
+   "id": "raw.4569",
    "slots": [],
    "argv": [
     "print",
@@ -3972,7 +3972,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4602",
+   "id": "raw.4603",
    "slots": [
     {
      "key": "a0",
@@ -3995,7 +3995,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4604",
+   "id": "raw.4605",
    "slots": [
     {
      "key": "a0",
@@ -4018,7 +4018,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4612",
+   "id": "raw.4613",
    "slots": [],
    "argv": [
     "print",
@@ -4031,7 +4031,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4619",
+   "id": "raw.4620",
    "slots": [],
    "argv": [
     "show",
@@ -4044,7 +4044,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4664",
+   "id": "raw.4665",
    "slots": [
     {
      "key": "a0",
@@ -4067,7 +4067,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4667",
+   "id": "raw.4668",
    "slots": [],
    "argv": [
     "show",
@@ -4080,7 +4080,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4673",
+   "id": "raw.4674",
    "slots": [],
    "argv": [
     "print",
@@ -4093,7 +4093,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4679",
+   "id": "raw.4680",
    "slots": [],
    "argv": [
     "show",
@@ -4106,7 +4106,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4682",
+   "id": "raw.4683",
    "slots": [],
    "argv": [
     "print",
@@ -4115,21 +4115,6 @@
    "argvRequired": [
     "print",
     "printermodels"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.4688",
-   "slots": [],
-   "argv": [
-    "report",
-    "usageparameters",
-    "customer"
-   ],
-   "argvRequired": [
-    "report",
-    "usageparameters",
-    "customer"
    ],
    "sensitive": false
   },
@@ -4138,6 +4123,21 @@
    "slots": [],
    "argv": [
     "report",
+    "usageparameters",
+    "customer"
+   ],
+   "argvRequired": [
+    "report",
+    "usageparameters",
+    "customer"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.4690",
+   "slots": [],
+   "argv": [
+    "report",
     "usage",
     "user"
    ],
@@ -4149,7 +4149,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4696",
+   "id": "raw.4697",
    "slots": [],
    "argv": [
     "report",
@@ -4164,7 +4164,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4743",
+   "id": "raw.4744",
    "slots": [
     {
      "key": "a0",
@@ -4185,7 +4185,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4776",
+   "id": "raw.4778",
    "slots": [],
    "argv": [
     "report",
@@ -4198,7 +4198,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4794",
+   "id": "raw.4796",
    "slots": [],
    "argv": [
     "report",
@@ -4211,7 +4211,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4824",
+   "id": "raw.4826",
    "slots": [
     {
      "key": "a0",
@@ -4234,7 +4234,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4835",
+   "id": "raw.4837",
    "slots": [
     {
      "key": "a0",
@@ -4266,7 +4266,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4837",
+   "id": "raw.4839",
    "slots": [],
    "argv": [
     "show",
@@ -4279,7 +4279,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4841",
+   "id": "raw.4843",
    "slots": [],
    "argv": [
     "print",
@@ -4292,7 +4292,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4919",
+   "id": "raw.4921",
    "slots": [
     {
      "key": "a0",
@@ -4315,7 +4315,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4921",
+   "id": "raw.4923",
    "slots": [],
    "argv": [
     "show",
@@ -4328,7 +4328,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4924",
+   "id": "raw.4926",
    "slots": [],
    "argv": [
     "print",
@@ -4341,7 +4341,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4931",
+   "id": "raw.4933",
    "slots": [],
    "argv": [
     "show",
@@ -4354,7 +4354,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4932",
+   "id": "raw.4934",
    "slots": [],
    "argv": [
     "print",
@@ -4367,7 +4367,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4937",
+   "id": "raw.4939",
    "slots": [
     {
      "key": "a0",
@@ -4390,7 +4390,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4943",
+   "id": "raw.4945",
    "slots": [
     {
      "key": "a0",
@@ -4413,7 +4413,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4947",
+   "id": "raw.4949",
    "slots": [],
    "argv": [
     "show",
@@ -4426,7 +4426,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4951",
+   "id": "raw.4953",
    "slots": [],
    "argv": [
     "print",
@@ -4435,40 +4435,6 @@
    "argvRequired": [
     "print",
     "resources"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.4970",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "Resource ID",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<ResourceID>"
-    },
-    {
-     "key": "a1",
-     "label": "Calendar ACLScope",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<CalendarACLScopeEntity>"
-    }
-   ],
-   "argv": [
-    "resource",
-    "<a0>",
-    "info",
-    "acls",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "resource",
-    "<a0>",
-    "info",
-    "acls",
-    "<a1>"
    ],
    "sensitive": false
   },
@@ -4481,6 +4447,40 @@
      "kind": "text",
      "required": true,
      "placeholder": "<ResourceID>"
+    },
+    {
+     "key": "a1",
+     "label": "Calendar ACLScope",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<CalendarACLScopeEntity>"
+    }
+   ],
+   "argv": [
+    "resource",
+    "<a0>",
+    "info",
+    "acls",
+    "<a1>"
+   ],
+   "argvRequired": [
+    "resource",
+    "<a0>",
+    "info",
+    "acls",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.4974",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "Resource ID",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<ResourceID>"
     }
    ],
    "argv": [
@@ -4498,7 +4498,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4975",
+   "id": "raw.4977",
    "slots": [
     {
      "key": "a0",
@@ -4523,7 +4523,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4982",
+   "id": "raw.4984",
    "slots": [
     {
      "key": "a0",
@@ -4557,7 +4557,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4984",
+   "id": "raw.4986",
    "slots": [
     {
      "key": "a0",
@@ -4582,7 +4582,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.4987",
+   "id": "raw.4989",
    "slots": [
     {
      "key": "a0",
@@ -4607,7 +4607,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5003",
+   "id": "raw.5005",
    "slots": [
     {
      "key": "a0",
@@ -4630,7 +4630,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5008",
+   "id": "raw.5010",
    "slots": [
     {
      "key": "a0",
@@ -4653,7 +4653,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5009",
+   "id": "raw.5011",
    "slots": [],
    "argv": [
     "show",
@@ -4666,7 +4666,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5010",
+   "id": "raw.5012",
    "slots": [],
    "argv": [
     "print",
@@ -4679,7 +4679,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5095",
+   "id": "raw.5097",
    "slots": [],
    "argv": [
     "show",
@@ -4692,7 +4692,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5111",
+   "id": "raw.5113",
    "slots": [
     {
      "key": "a0",
@@ -4715,7 +4715,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5114",
+   "id": "raw.5116",
    "slots": [
     {
      "key": "a0",
@@ -4738,7 +4738,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5117",
+   "id": "raw.5119",
    "slots": [],
    "argv": [
     "print",
@@ -4751,7 +4751,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5123",
+   "id": "raw.5125",
    "slots": [],
    "argv": [
     "show",
@@ -4764,7 +4764,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5130",
+   "id": "raw.5132",
    "slots": [],
    "argv": [
     "print",
@@ -4777,7 +4777,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5142",
+   "id": "raw.5144",
    "slots": [],
    "argv": [
     "print",
@@ -4790,7 +4790,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5145",
+   "id": "raw.5147",
    "slots": [],
    "argv": [
     "show",
@@ -4803,7 +4803,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5164",
+   "id": "raw.5166",
    "slots": [
     {
      "key": "a0",
@@ -4837,7 +4837,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5167",
+   "id": "raw.5169",
    "slots": [
     {
      "key": "a0",
@@ -4871,7 +4871,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5170",
+   "id": "raw.5172",
    "slots": [
     {
      "key": "a0",
@@ -4896,7 +4896,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5176",
+   "id": "raw.5178",
    "slots": [
     {
      "key": "a0",
@@ -4921,7 +4921,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5198",
+   "id": "raw.5200",
    "slots": [
     {
      "key": "a0",
@@ -4955,7 +4955,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5201",
+   "id": "raw.5203",
    "slots": [
     {
      "key": "a0",
@@ -4989,7 +4989,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5204",
+   "id": "raw.5206",
    "slots": [
     {
      "key": "a0",
@@ -5014,7 +5014,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5211",
+   "id": "raw.5213",
    "slots": [
     {
      "key": "a0",
@@ -5039,7 +5039,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5275",
+   "id": "raw.5277",
    "slots": [
     {
      "key": "a0",
@@ -5071,7 +5071,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5279",
+   "id": "raw.5281",
    "slots": [
     {
      "key": "a0",
@@ -5094,7 +5094,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5287",
+   "id": "raw.5289",
    "slots": [
     {
      "key": "a0",
@@ -5117,7 +5117,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5320",
+   "id": "raw.5322",
    "slots": [
     {
      "key": "a0",
@@ -5162,7 +5162,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5324",
+   "id": "raw.5326",
    "slots": [
     {
      "key": "a0",
@@ -5198,7 +5198,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5332",
+   "id": "raw.5334",
    "slots": [
     {
      "key": "a0",
@@ -5234,7 +5234,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5362",
+   "id": "raw.5364",
    "slots": [],
    "argv": [
     "print",
@@ -5247,7 +5247,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5370",
+   "id": "raw.5372",
    "slots": [],
    "argv": [
     "show",
@@ -5260,7 +5260,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5393",
+   "id": "raw.5395",
    "slots": [
     {
      "key": "a0",
@@ -5285,7 +5285,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5402",
+   "id": "raw.5404",
    "slots": [
     {
      "key": "a0",
@@ -5310,7 +5310,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5565",
+   "id": "raw.5567",
    "slots": [
     {
      "key": "a0",
@@ -5333,7 +5333,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5568",
+   "id": "raw.5570",
    "slots": [],
    "argv": [
     "print",
@@ -5346,7 +5346,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5571",
+   "id": "raw.5573",
    "slots": [],
    "argv": [
     "show",
@@ -5359,7 +5359,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5575",
+   "id": "raw.5577",
    "slots": [],
    "argv": [
     "print",
@@ -5372,7 +5372,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5578",
+   "id": "raw.5580",
    "slots": [],
    "argv": [
     "print",
@@ -5385,7 +5385,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5588",
+   "id": "raw.5590",
    "slots": [],
    "argv": [
     "print",
@@ -5398,7 +5398,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5658",
+   "id": "raw.5660",
    "slots": [
     {
      "key": "a0",
@@ -5432,7 +5432,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5661",
+   "id": "raw.5663",
    "slots": [
     {
      "key": "a0",
@@ -5464,7 +5464,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5664",
+   "id": "raw.5666",
    "slots": [],
    "argv": [
     "print",
@@ -5477,7 +5477,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5669",
+   "id": "raw.5671",
    "slots": [],
    "argv": [
     "show",
@@ -5490,7 +5490,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5712",
+   "id": "raw.5714",
    "slots": [
     {
      "key": "a0",
@@ -5524,7 +5524,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5715",
+   "id": "raw.5717",
    "slots": [
     {
      "key": "a0",
@@ -5556,7 +5556,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5718",
+   "id": "raw.5720",
    "slots": [],
    "argv": [
     "print",
@@ -5569,7 +5569,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5722",
+   "id": "raw.5724",
    "slots": [],
    "argv": [
     "show",
@@ -5582,7 +5582,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5726",
+   "id": "raw.5728",
    "slots": [
     {
      "key": "a0",
@@ -5607,7 +5607,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5727",
+   "id": "raw.5729",
    "slots": [
     {
      "key": "a0",
@@ -5632,7 +5632,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5765",
+   "id": "raw.5767",
    "slots": [
     {
      "key": "a0",
@@ -5666,7 +5666,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5768",
+   "id": "raw.5770",
    "slots": [
     {
      "key": "a0",
@@ -5698,7 +5698,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5771",
+   "id": "raw.5773",
    "slots": [],
    "argv": [
     "print",
@@ -5711,7 +5711,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5774",
+   "id": "raw.5776",
    "slots": [],
    "argv": [
     "show",
@@ -5724,7 +5724,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.5991",
+   "id": "raw.5993",
    "slots": [
     {
      "key": "a0",
@@ -5746,7 +5746,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6029",
+   "id": "raw.6031",
    "slots": [
     {
      "key": "a0",
@@ -5771,7 +5771,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6067",
+   "id": "raw.6069",
    "slots": [
     {
      "key": "a0",
@@ -5796,7 +5796,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6085",
+   "id": "raw.6087",
    "slots": [],
    "argv": [
     "print",
@@ -5809,7 +5809,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6108",
+   "id": "raw.6110",
    "slots": [
     {
      "key": "a0",
@@ -5836,7 +5836,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6127",
+   "id": "raw.6129",
    "slots": [
     {
      "key": "a0",
@@ -5861,7 +5861,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6151",
+   "id": "raw.6153",
    "slots": [
     {
      "key": "a0",
@@ -5884,7 +5884,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6152",
+   "id": "raw.6154",
    "slots": [
     {
      "key": "a0",
@@ -5909,7 +5909,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6159",
+   "id": "raw.6161",
    "slots": [],
    "argv": [
     "print",
@@ -5922,7 +5922,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6167",
+   "id": "raw.6169",
    "slots": [
     {
      "key": "a0",
@@ -5949,7 +5949,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6170",
+   "id": "raw.6172",
    "slots": [
     {
      "key": "a0",
@@ -5974,7 +5974,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6176",
+   "id": "raw.6178",
    "slots": [],
    "argv": [
     "print",
@@ -5987,7 +5987,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6181",
+   "id": "raw.6183",
    "slots": [
     {
      "key": "a0",
@@ -6012,7 +6012,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6187",
+   "id": "raw.6189",
    "slots": [
     {
      "key": "a0",
@@ -6037,7 +6037,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6192",
+   "id": "raw.6194",
    "slots": [
     {
      "key": "a0",
@@ -6062,7 +6062,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6193",
+   "id": "raw.6195",
    "slots": [
     {
      "key": "a0",
@@ -6087,7 +6087,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6198",
+   "id": "raw.6200",
    "slots": [
     {
      "key": "a0",
@@ -6112,7 +6112,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.6199",
+   "id": "raw.6201",
    "slots": [
     {
      "key": "a0",
@@ -6135,31 +6135,6 @@
     "backupcodes"
    ],
    "sensitive": true
-  },
-  {
-   "id": "raw.6204",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "businessprofileaccounts"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "businessprofileaccounts"
-   ],
-   "sensitive": false
   },
   {
    "id": "raw.6206",
@@ -6175,6 +6150,31 @@
    "argv": [
     "user",
     "<a0>",
+    "show",
+    "businessprofileaccounts"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "businessprofileaccounts"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.6208",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "print",
     "businessprofileaccounts"
    ],
@@ -6187,7 +6187,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6302",
+   "id": "raw.6304",
    "slots": [
     {
      "key": "a0",
@@ -6221,7 +6221,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6305",
+   "id": "raw.6307",
    "slots": [
     {
      "key": "a0",
@@ -6246,7 +6246,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6309",
+   "id": "raw.6311",
    "slots": [
     {
      "key": "a0",
@@ -6271,7 +6271,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6333",
+   "id": "raw.6335",
    "slots": [
     {
      "key": "a0",
@@ -6296,7 +6296,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6336",
+   "id": "raw.6338",
    "slots": [
     {
      "key": "a0",
@@ -6321,7 +6321,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6352",
+   "id": "raw.6354",
    "slots": [
     {
      "key": "a0",
@@ -6364,7 +6364,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6354",
+   "id": "raw.6356",
    "slots": [
     {
      "key": "a0",
@@ -6398,7 +6398,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6357",
+   "id": "raw.6359",
    "slots": [
     {
      "key": "a0",
@@ -6432,7 +6432,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6517",
+   "id": "raw.6519",
    "slots": [
     {
      "key": "a0",
@@ -6474,7 +6474,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6520",
+   "id": "raw.6522",
    "slots": [
     {
      "key": "a0",
@@ -6516,7 +6516,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6523",
+   "id": "raw.6525",
    "slots": [
     {
      "key": "a0",
@@ -6558,7 +6558,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6589",
+   "id": "raw.6591",
    "slots": [
     {
      "key": "a0",
@@ -6583,7 +6583,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6597",
+   "id": "raw.6599",
    "slots": [
     {
      "key": "a0",
@@ -6608,7 +6608,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6635",
+   "id": "raw.6637",
    "slots": [
     {
      "key": "a0",
@@ -6633,7 +6633,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6638",
+   "id": "raw.6640",
    "slots": [
     {
      "key": "a0",
@@ -6658,7 +6658,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6695",
+   "id": "raw.6697",
    "slots": [
     {
      "key": "a0",
@@ -6692,7 +6692,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6698",
+   "id": "raw.6700",
    "slots": [
     {
      "key": "a0",
@@ -6726,7 +6726,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6701",
+   "id": "raw.6703",
    "slots": [
     {
      "key": "a0",
@@ -6751,7 +6751,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6705",
+   "id": "raw.6707",
    "slots": [
     {
      "key": "a0",
@@ -6776,7 +6776,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6710",
+   "id": "raw.6712",
    "slots": [
     {
      "key": "a0",
@@ -6812,7 +6812,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6713",
+   "id": "raw.6715",
    "slots": [
     {
      "key": "a0",
@@ -6839,7 +6839,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6718",
+   "id": "raw.6720",
    "slots": [
     {
      "key": "a0",
@@ -6862,31 +6862,6 @@
     "print",
     "chatspaces",
     "asadmin"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.6732",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "chatsections"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "chatsections"
    ],
    "sensitive": false
   },
@@ -6904,6 +6879,31 @@
    "argv": [
     "user",
     "<a0>",
+    "show",
+    "chatsections"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "chatsections"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.6736",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "print",
     "chatsections"
    ],
@@ -6916,7 +6916,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6737",
+   "id": "raw.6739",
    "slots": [
     {
      "key": "a0",
@@ -6950,7 +6950,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6740",
+   "id": "raw.6742",
    "slots": [
     {
      "key": "a0",
@@ -6984,7 +6984,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6796",
+   "id": "raw.6798",
    "slots": [
     {
      "key": "a0",
@@ -7009,7 +7009,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6800",
+   "id": "raw.6802",
    "slots": [
     {
      "key": "a0",
@@ -7034,7 +7034,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6805",
+   "id": "raw.6807",
    "slots": [
     {
      "key": "a0",
@@ -7059,7 +7059,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6812",
+   "id": "raw.6814",
    "slots": [
     {
      "key": "a0",
@@ -7086,7 +7086,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6816",
+   "id": "raw.6818",
    "slots": [
     {
      "key": "a0",
@@ -7113,7 +7113,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6822",
+   "id": "raw.6824",
    "slots": [
     {
      "key": "a0",
@@ -7140,7 +7140,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6868",
+   "id": "raw.6870",
    "slots": [
     {
      "key": "a0",
@@ -7176,7 +7176,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6871",
+   "id": "raw.6873",
    "slots": [
     {
      "key": "a0",
@@ -7201,7 +7201,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6878",
+   "id": "raw.6880",
    "slots": [
     {
      "key": "a0",
@@ -7226,7 +7226,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6887",
+   "id": "raw.6889",
    "slots": [
     {
      "key": "a0",
@@ -7251,7 +7251,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6898",
+   "id": "raw.6900",
    "slots": [
     {
      "key": "a0",
@@ -7276,7 +7276,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6910",
+   "id": "raw.6912",
    "slots": [
     {
      "key": "a0",
@@ -7312,7 +7312,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6912",
+   "id": "raw.6914",
    "slots": [
     {
      "key": "a0",
@@ -7337,7 +7337,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6916",
+   "id": "raw.6918",
    "slots": [
     {
      "key": "a0",
@@ -7362,7 +7362,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6928",
+   "id": "raw.6930",
    "slots": [
     {
      "key": "a0",
@@ -7396,7 +7396,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6930",
+   "id": "raw.6932",
    "slots": [
     {
      "key": "a0",
@@ -7421,7 +7421,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6933",
+   "id": "raw.6935",
    "slots": [
     {
      "key": "a0",
@@ -7446,7 +7446,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6955",
+   "id": "raw.6957",
    "slots": [
     {
      "key": "a0",
@@ -7471,7 +7471,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6984",
+   "id": "raw.6986",
    "slots": [
     {
      "key": "a0",
@@ -7496,7 +7496,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.6991",
+   "id": "raw.6993",
    "slots": [
     {
      "key": "a0",
@@ -7521,7 +7521,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7218",
+   "id": "raw.7220",
    "slots": [
     {
      "key": "a0",
@@ -7555,7 +7555,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.7229",
+   "id": "raw.7231",
    "slots": [
     {
      "key": "a0",
@@ -7589,7 +7589,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.7240",
+   "id": "raw.7242",
    "slots": [
     {
      "key": "a0",
@@ -7623,7 +7623,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7332",
+   "id": "raw.7334",
    "slots": [
     {
      "key": "a0",
@@ -7666,7 +7666,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7336",
+   "id": "raw.7338",
    "slots": [
     {
      "key": "a0",
@@ -7700,7 +7700,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7342",
+   "id": "raw.7344",
    "slots": [
     {
      "key": "a0",
@@ -7730,29 +7730,6 @@
     "print",
     "drivefileacls",
     "<a1>"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.7365",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "Drive File ID",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<DriveFileID>"
-    }
-   ],
-   "argv": [
-    "show",
-    "ownership",
-    "<a0>"
-   ],
-   "argvRequired": [
-    "show",
-    "ownership",
-    "<a0>"
    ],
    "sensitive": false
   },
@@ -7768,6 +7745,29 @@
     }
    ],
    "argv": [
+    "show",
+    "ownership",
+    "<a0>"
+   ],
+   "argvRequired": [
+    "show",
+    "ownership",
+    "<a0>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.7369",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "Drive File ID",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<DriveFileID>"
+    }
+   ],
+   "argv": [
     "print",
     "ownership",
     "<a0>"
@@ -7780,7 +7780,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7405",
+   "id": "raw.7408",
    "slots": [
     {
      "key": "a0",
@@ -7814,7 +7814,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7410",
+   "id": "raw.7413",
    "slots": [
     {
      "key": "a0",
@@ -7848,7 +7848,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7441",
+   "id": "raw.7444",
    "slots": [
     {
      "key": "a0",
@@ -7882,7 +7882,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7447",
+   "id": "raw.7450",
    "slots": [
     {
      "key": "a0",
@@ -7916,7 +7916,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7727",
+   "id": "raw.7730",
    "slots": [
     {
      "key": "a0",
@@ -7950,7 +7950,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7739",
+   "id": "raw.7742",
    "slots": [
     {
      "key": "a0",
@@ -7984,7 +7984,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7745",
+   "id": "raw.7748",
    "slots": [
     {
      "key": "a0",
@@ -8018,7 +8018,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7751",
+   "id": "raw.7754",
    "slots": [
     {
      "key": "a0",
@@ -8043,7 +8043,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7767",
+   "id": "raw.7770",
    "slots": [
     {
      "key": "a0",
@@ -8068,7 +8068,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7783",
+   "id": "raw.7786",
    "slots": [
     {
      "key": "a0",
@@ -8093,7 +8093,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7787",
+   "id": "raw.7790",
    "slots": [
     {
      "key": "a0",
@@ -8118,7 +8118,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7804",
+   "id": "raw.7807",
    "slots": [
     {
      "key": "a0",
@@ -8143,7 +8143,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7816",
+   "id": "raw.7819",
    "slots": [
     {
      "key": "a0",
@@ -8164,40 +8164,6 @@
     "<a0>",
     "show",
     "filetree"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.7829",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    },
-    {
-     "key": "a1",
-     "label": "Drive File",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<DriveFileEntity>"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "fileparenttree",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "fileparenttree",
-    "<a1>"
    ],
    "sensitive": false
   },
@@ -8210,6 +8176,40 @@
      "kind": "target_user",
      "required": true,
      "placeholder": "user@domain"
+    },
+    {
+     "key": "a1",
+     "label": "Drive File",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<DriveFileEntity>"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "fileparenttree",
+    "<a1>"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "fileparenttree",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.7835",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
     }
    ],
    "argv": [
@@ -8227,7 +8227,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7861",
+   "id": "raw.7864",
    "slots": [
     {
      "key": "a0",
@@ -8261,7 +8261,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7884",
+   "id": "raw.7887",
    "slots": [
     {
      "key": "a0",
@@ -8286,7 +8286,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7912",
+   "id": "raw.7915",
    "slots": [
     {
      "key": "a0",
@@ -8311,7 +8311,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7916",
+   "id": "raw.7919",
    "slots": [
     {
      "key": "a0",
@@ -8332,31 +8332,6 @@
     "<a0>",
     "show",
     "drivelastmodification"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.7920",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "drivesettings"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "drivesettings"
    ],
    "sensitive": false
   },
@@ -8374,6 +8349,31 @@
    "argv": [
     "user",
     "<a0>",
+    "print",
+    "drivesettings"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "drivesettings"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.7926",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "show",
     "drivesettings"
    ],
@@ -8386,7 +8386,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7927",
+   "id": "raw.7930",
    "slots": [
     {
      "key": "a0",
@@ -8411,7 +8411,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7960",
+   "id": "raw.7963",
    "slots": [
     {
      "key": "a0",
@@ -8436,7 +8436,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7961",
+   "id": "raw.7964",
    "slots": [
     {
      "key": "a0",
@@ -8461,7 +8461,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7998",
+   "id": "raw.8001",
    "slots": [
     {
      "key": "a0",
@@ -8495,7 +8495,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.7999",
+   "id": "raw.8002",
    "slots": [
     {
      "key": "a0",
@@ -8520,7 +8520,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8000",
+   "id": "raw.8003",
    "slots": [
     {
      "key": "a0",
@@ -8541,40 +8541,6 @@
     "<a0>",
     "print",
     "filters"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8014",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    },
-    {
-     "key": "a1",
-     "label": "Drive File",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<DriveFileEntity>"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "forms",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "forms",
-    "<a1>"
    ],
    "sensitive": false
   },
@@ -8599,14 +8565,14 @@
    "argv": [
     "user",
     "<a0>",
-    "show",
+    "print",
     "forms",
     "<a1>"
    ],
    "argvRequired": [
     "user",
     "<a0>",
-    "show",
+    "print",
     "forms",
     "<a1>"
    ],
@@ -8633,6 +8599,40 @@
    "argv": [
     "user",
     "<a0>",
+    "show",
+    "forms",
+    "<a1>"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "forms",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8023",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    },
+    {
+     "key": "a1",
+     "label": "Drive File",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<DriveFileEntity>"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "print",
     "formresponses",
     "<a1>"
@@ -8647,7 +8647,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8024",
+   "id": "raw.8027",
    "slots": [
     {
      "key": "a0",
@@ -8681,65 +8681,6 @@
    "sensitive": false
   },
   {
-   "id": "raw.8033",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    },
-    {
-     "key": "a1",
-     "label": "Email Address",
-     "kind": "email",
-     "required": true,
-     "placeholder": "<EmailAddressEntity>"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "info",
-    "forwardingaddress",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "info",
-    "forwardingaddress",
-    "<a1>"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8034",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "forwardingaddress"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "forwardingaddress"
-   ],
-   "sensitive": false
-  },
-  {
    "id": "raw.8036",
    "slots": [
     {
@@ -8748,281 +8689,6 @@
      "kind": "target_user",
      "required": true,
      "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "forwardingaddress"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "forwardingaddress"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8041",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "forward"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "forward"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8042",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "forward"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "forward"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8070",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "labels"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "labels"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8074",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "labels"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "labels"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8258",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "messages"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "messages"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8271",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "messages"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "messages"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8285",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "thread"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "thread"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8299",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "thread"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "thread"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8316",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "gmailprofile"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "gmailprofile"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8317",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "gmailprofile"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "gmailprofile"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8335",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
     },
     {
      "key": "a1",
@@ -9036,20 +8702,20 @@
     "user",
     "<a0>",
     "info",
-    "sendas",
+    "forwardingaddress",
     "<a1>"
    ],
    "argvRequired": [
     "user",
     "<a0>",
     "info",
-    "sendas",
+    "forwardingaddress",
     "<a1>"
    ],
    "sensitive": false
   },
   {
-   "id": "raw.8336",
+   "id": "raw.8037",
    "slots": [
     {
      "key": "a0",
@@ -9063,13 +8729,288 @@
     "user",
     "<a0>",
     "show",
-    "sendas"
+    "forwardingaddress"
    ],
    "argvRequired": [
     "user",
     "<a0>",
     "show",
-    "sendas"
+    "forwardingaddress"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8039",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "forwardingaddress"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "forwardingaddress"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8044",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "forward"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "forward"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8045",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "forward"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "forward"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8073",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "labels"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "labels"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8077",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "labels"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "labels"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8261",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "messages"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "messages"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8274",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "messages"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "messages"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8288",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "thread"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "thread"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8302",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "thread"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "thread"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8319",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "gmailprofile"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "gmailprofile"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8320",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "gmailprofile"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "gmailprofile"
    ],
    "sensitive": false
   },
@@ -9082,6 +9023,65 @@
      "kind": "target_user",
      "required": true,
      "placeholder": "user@domain"
+    },
+    {
+     "key": "a1",
+     "label": "Email Address",
+     "kind": "email",
+     "required": true,
+     "placeholder": "<EmailAddressEntity>"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "info",
+    "sendas",
+    "<a1>"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "info",
+    "sendas",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8339",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "sendas"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "sendas"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8341",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
     }
    ],
    "argv": [
@@ -9099,7 +9099,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8348",
+   "id": "raw.8351",
    "slots": [
     {
      "key": "a0",
@@ -9124,7 +9124,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8350",
+   "id": "raw.8353",
    "slots": [
     {
      "key": "a0",
@@ -9149,7 +9149,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8359",
+   "id": "raw.8362",
    "slots": [
     {
      "key": "a0",
@@ -9174,7 +9174,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8360",
+   "id": "raw.8363",
    "slots": [
     {
      "key": "a0",
@@ -9199,7 +9199,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8370",
+   "id": "raw.8373",
    "slots": [
     {
      "key": "a0",
@@ -9224,7 +9224,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8372",
+   "id": "raw.8375",
    "slots": [
     {
      "key": "a0",
@@ -9249,7 +9249,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8387",
+   "id": "raw.8390",
    "slots": [
     {
      "key": "a0",
@@ -9274,7 +9274,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8389",
+   "id": "raw.8392",
    "slots": [
     {
      "key": "a0",
@@ -9299,7 +9299,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8391",
+   "id": "raw.8394",
    "slots": [
     {
      "key": "a0",
@@ -9324,7 +9324,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8404",
+   "id": "raw.8407",
    "slots": [
     {
      "key": "a0",
@@ -9358,7 +9358,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8406",
+   "id": "raw.8409",
    "slots": [
     {
      "key": "a0",
@@ -9383,7 +9383,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8408",
+   "id": "raw.8411",
    "slots": [
     {
      "key": "a0",
@@ -9408,7 +9408,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8416",
+   "id": "raw.8419",
    "slots": [
     {
      "key": "a0",
@@ -9433,7 +9433,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8417",
+   "id": "raw.8420",
    "slots": [
     {
      "key": "a0",
@@ -9458,7 +9458,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8422",
+   "id": "raw.8425",
    "slots": [
     {
      "key": "a0",
@@ -9478,31 +9478,6 @@
     "user",
     "<a0>",
     "show",
-    "pop"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8423",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "pop"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
     "pop"
    ],
    "sensitive": false
@@ -9521,6 +9496,31 @@
    "argv": [
     "user",
     "<a0>",
+    "print",
+    "pop"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "pop"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8429",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "show",
     "language"
    ],
@@ -9533,7 +9533,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8427",
+   "id": "raw.8430",
    "slots": [
     {
      "key": "a0",
@@ -9554,31 +9554,6 @@
     "<a0>",
     "print",
     "language"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8444",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "groups"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "groups"
    ],
    "sensitive": false
   },
@@ -9596,13 +9571,13 @@
    "argv": [
     "user",
     "<a0>",
-    "show",
+    "print",
     "groups"
    ],
    "argvRequired": [
     "user",
     "<a0>",
-    "show",
+    "print",
     "groups"
    ],
    "sensitive": false
@@ -9621,6 +9596,31 @@
    "argv": [
     "user",
     "<a0>",
+    "show",
+    "groups"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "groups"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8453",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "print",
     "grouptree"
    ],
@@ -9633,7 +9633,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8455",
+   "id": "raw.8458",
    "slots": [
     {
      "key": "a0",
@@ -9658,7 +9658,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8459",
+   "id": "raw.8462",
    "slots": [
     {
      "key": "a0",
@@ -9683,7 +9683,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8467",
+   "id": "raw.8470",
    "slots": [
     {
      "key": "a0",
@@ -9706,7 +9706,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8468",
+   "id": "raw.8471",
    "slots": [],
    "argv": [
     "show",
@@ -9719,7 +9719,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8472",
+   "id": "raw.8475",
    "slots": [],
    "argv": [
     "print",
@@ -9732,7 +9732,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8508",
+   "id": "raw.8511",
    "slots": [
     {
      "key": "a0",
@@ -9766,7 +9766,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8512",
+   "id": "raw.8515",
    "slots": [
     {
      "key": "a0",
@@ -9791,7 +9791,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8517",
+   "id": "raw.8520",
    "slots": [
     {
      "key": "a0",
@@ -9816,7 +9816,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8523",
+   "id": "raw.8526",
    "slots": [
     {
      "key": "a0",
@@ -9850,7 +9850,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.8567",
+   "id": "raw.8570",
    "slots": [
     {
      "key": "a0",
@@ -9884,7 +9884,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8572",
+   "id": "raw.8575",
    "slots": [
     {
      "key": "a0",
@@ -9909,7 +9909,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8576",
+   "id": "raw.8579",
    "slots": [
     {
      "key": "a0",
@@ -9930,40 +9930,6 @@
     "<a0>",
     "print",
     "meetconferences"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8580",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    },
-    {
-     "key": "a1",
-     "label": "Meet Conference Name",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<MeetConferenceName>"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "meetparticipants",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "meetparticipants",
-    "<a1>"
    ],
    "sensitive": false
   },
@@ -9988,6 +9954,40 @@
    "argv": [
     "user",
     "<a0>",
+    "show",
+    "meetparticipants",
+    "<a1>"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "meetparticipants",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8586",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    },
+    {
+     "key": "a1",
+     "label": "Meet Conference Name",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<MeetConferenceName>"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "print",
     "meetparticipants",
     "<a1>"
@@ -10002,7 +10002,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8587",
+   "id": "raw.8590",
    "slots": [
     {
      "key": "a0",
@@ -10030,40 +10030,6 @@
     "user",
     "<a0>",
     "show",
-    "meetrecordings",
-    "<a1>"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8589",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    },
-    {
-     "key": "a1",
-     "label": "Meet Conference Name",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<MeetConferenceName>"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "meetrecordings",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
     "meetrecordings",
     "<a1>"
    ],
@@ -10090,6 +10056,40 @@
    "argv": [
     "user",
     "<a0>",
+    "print",
+    "meetrecordings",
+    "<a1>"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "meetrecordings",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8595",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    },
+    {
+     "key": "a1",
+     "label": "Meet Conference Name",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<MeetConferenceName>"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "show",
     "meettranscripts",
     "<a1>"
@@ -10104,7 +10104,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8594",
+   "id": "raw.8597",
    "slots": [
     {
      "key": "a0",
@@ -10138,7 +10138,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8680",
+   "id": "raw.8683",
    "slots": [
     {
      "key": "a0",
@@ -10163,7 +10163,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.8686",
+   "id": "raw.8689",
    "slots": [
     {
      "key": "a0",
@@ -10188,7 +10188,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8696",
+   "id": "raw.8699",
    "slots": [
     {
      "key": "a0",
@@ -10213,7 +10213,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8701",
+   "id": "raw.8704",
    "slots": [
     {
      "key": "a0",
@@ -10238,7 +10238,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8730",
+   "id": "raw.8733",
    "slots": [
     {
      "key": "a0",
@@ -10263,7 +10263,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8734",
+   "id": "raw.8737",
    "slots": [
     {
      "key": "a0",
@@ -10288,7 +10288,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8757",
+   "id": "raw.8760",
    "slots": [
     {
      "key": "a0",
@@ -10322,31 +10322,6 @@
    "sensitive": false
   },
   {
-   "id": "raw.8760",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "contactgroups"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "contactgroups"
-   ],
-   "sensitive": false
-  },
-  {
    "id": "raw.8763",
    "slots": [
     {
@@ -10360,6 +10335,31 @@
    "argv": [
     "user",
     "<a0>",
+    "show",
+    "contactgroups"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "contactgroups"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8766",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "print",
     "contactgroups"
    ],
@@ -10372,7 +10372,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8806",
+   "id": "raw.8809",
    "slots": [
     {
      "key": "a0",
@@ -10397,7 +10397,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8810",
+   "id": "raw.8813",
    "slots": [
     {
      "key": "a0",
@@ -10422,7 +10422,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8822",
+   "id": "raw.8825",
    "slots": [
     {
      "key": "a0",
@@ -10447,7 +10447,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.8824",
+   "id": "raw.8827",
    "slots": [
     {
      "key": "a0",
@@ -10472,7 +10472,7 @@
    "sensitive": true
   },
   {
-   "id": "raw.8831",
+   "id": "raw.8834",
    "slots": [
     {
      "key": "a0",
@@ -10493,31 +10493,6 @@
     "<a0>",
     "show",
     "profile"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8859",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "tagmanageraccounts"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "tagmanageraccounts"
    ],
    "sensitive": false
   },
@@ -10535,19 +10510,44 @@
    "argv": [
     "user",
     "<a0>",
+    "show",
+    "tagmanageraccounts"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "tagmanageraccounts"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8865",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
     "print",
-    "tagmanagerccounts"
+    "tagmanageraccounts"
    ],
    "argvRequired": [
     "user",
     "<a0>",
     "print",
-    "tagmanagerccounts"
+    "tagmanageraccounts"
    ],
    "sensitive": false
   },
   {
-   "id": "raw.8866",
+   "id": "raw.8869",
    "slots": [
     {
      "key": "a0",
@@ -10575,40 +10575,6 @@
     "user",
     "<a0>",
     "show",
-    "tagmanagercontainers",
-    "<a1>"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.8868",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    },
-    {
-     "key": "a1",
-     "label": "Tag Manager Account Path",
-     "kind": "text",
-     "required": true,
-     "placeholder": "<TagManagerAccountPathEntity>"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "tagmanagercontainers",
-    "<a1>"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
     "tagmanagercontainers",
     "<a1>"
    ],
@@ -10626,30 +10592,30 @@
     },
     {
      "key": "a1",
-     "label": "Tag Manager Container Path",
+     "label": "Tag Manager Account Path",
      "kind": "text",
      "required": true,
-     "placeholder": "<TagManagerContainerPathEntity>"
+     "placeholder": "<TagManagerAccountPathEntity>"
     }
    ],
    "argv": [
     "user",
     "<a0>",
-    "show",
-    "tagmanagerworkspaces",
+    "print",
+    "tagmanagercontainers",
     "<a1>"
    ],
    "argvRequired": [
     "user",
     "<a0>",
-    "show",
-    "tagmanagerworkspaces",
+    "print",
+    "tagmanagercontainers",
     "<a1>"
    ],
    "sensitive": false
   },
   {
-   "id": "raw.8873",
+   "id": "raw.8874",
    "slots": [
     {
      "key": "a0",
@@ -10669,14 +10635,14 @@
    "argv": [
     "user",
     "<a0>",
-    "print",
+    "show",
     "tagmanagerworkspaces",
     "<a1>"
    ],
    "argvRequired": [
     "user",
     "<a0>",
-    "print",
+    "show",
     "tagmanagerworkspaces",
     "<a1>"
    ],
@@ -10694,30 +10660,30 @@
     },
     {
      "key": "a1",
-     "label": "Tag Manager Workspace Path",
+     "label": "Tag Manager Container Path",
      "kind": "text",
      "required": true,
-     "placeholder": "<TagManagerWorkspacePathEntity>"
+     "placeholder": "<TagManagerContainerPathEntity>"
     }
    ],
    "argv": [
     "user",
     "<a0>",
-    "show",
-    "tagmanagertags",
+    "print",
+    "tagmanagerworkspaces",
     "<a1>"
    ],
    "argvRequired": [
     "user",
     "<a0>",
-    "show",
-    "tagmanagertags",
+    "print",
+    "tagmanagerworkspaces",
     "<a1>"
    ],
    "sensitive": false
   },
   {
-   "id": "raw.8878",
+   "id": "raw.8879",
    "slots": [
     {
      "key": "a0",
@@ -10737,14 +10703,14 @@
    "argv": [
     "user",
     "<a0>",
-    "print",
+    "show",
     "tagmanagertags",
     "<a1>"
    ],
    "argvRequired": [
     "user",
     "<a0>",
-    "print",
+    "show",
     "tagmanagertags",
     "<a1>"
    ],
@@ -10762,6 +10728,40 @@
     },
     {
      "key": "a1",
+     "label": "Tag Manager Workspace Path",
+     "kind": "text",
+     "required": true,
+     "placeholder": "<TagManagerWorkspacePathEntity>"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "tagmanagertags",
+    "<a1>"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "tagmanagertags",
+    "<a1>"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.8884",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    },
+    {
+     "key": "a1",
      "label": "Tag Manager Account Path",
      "kind": "text",
      "required": true,
@@ -10785,7 +10785,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8883",
+   "id": "raw.8886",
    "slots": [
     {
      "key": "a0",
@@ -10819,7 +10819,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8905",
+   "id": "raw.8908",
    "slots": [
     {
      "key": "a0",
@@ -10853,7 +10853,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8907",
+   "id": "raw.8910",
    "slots": [
     {
      "key": "a0",
@@ -10878,7 +10878,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8914",
+   "id": "raw.8917",
    "slots": [
     {
      "key": "a0",
@@ -10903,7 +10903,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8934",
+   "id": "raw.8937",
    "slots": [
     {
      "key": "a0",
@@ -10937,7 +10937,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8936",
+   "id": "raw.8939",
    "slots": [
     {
      "key": "a0",
@@ -10962,7 +10962,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8938",
+   "id": "raw.8941",
    "slots": [
     {
      "key": "a0",
@@ -10987,7 +10987,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8961",
+   "id": "raw.8964",
    "slots": [
     {
      "key": "a0",
@@ -11012,7 +11012,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8976",
+   "id": "raw.8979",
    "slots": [
     {
      "key": "a0",
@@ -11046,7 +11046,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8978",
+   "id": "raw.8981",
    "slots": [
     {
      "key": "a0",
@@ -11080,7 +11080,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8980",
+   "id": "raw.8983",
    "slots": [
     {
      "key": "a0",
@@ -11105,7 +11105,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8986",
+   "id": "raw.8989",
    "slots": [
     {
      "key": "a0",
@@ -11130,7 +11130,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.8993",
+   "id": "raw.8996",
    "slots": [
     {
      "key": "a0",
@@ -11155,7 +11155,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9075",
+   "id": "raw.9078",
    "slots": [
     {
      "key": "a0",
@@ -11189,7 +11189,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9083",
+   "id": "raw.9086",
    "slots": [
     {
      "key": "a0",
@@ -11223,7 +11223,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9114",
+   "id": "raw.9117",
    "slots": [
     {
      "key": "a0",
@@ -11257,7 +11257,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9118",
+   "id": "raw.9121",
    "slots": [
     {
      "key": "a0",
@@ -11291,7 +11291,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9127",
+   "id": "raw.9130",
    "slots": [],
    "argv": [
     "info",
@@ -11300,31 +11300,6 @@
    "argvRequired": [
     "info",
     "gcporgid"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.9129",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "tokens"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "tokens"
    ],
    "sensitive": false
   },
@@ -11342,19 +11317,44 @@
    "argv": [
     "user",
     "<a0>",
-    "show",
+    "print",
     "tokens"
    ],
    "argvRequired": [
     "user",
     "<a0>",
-    "show",
+    "print",
     "tokens"
    ],
    "sensitive": false
   },
   {
    "id": "raw.9135",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "tokens"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "tokens"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.9138",
    "slots": [],
    "argv": [
     "print",
@@ -11367,7 +11367,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9139",
+   "id": "raw.9142",
    "slots": [],
    "argv": [
     "show",
@@ -11380,7 +11380,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9161",
+   "id": "raw.9164",
    "slots": [
     {
      "key": "a0",
@@ -11405,7 +11405,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9169",
+   "id": "raw.9172",
    "slots": [
     {
      "key": "a0",
@@ -11430,7 +11430,7 @@
    "sensitive": false
   },
   {
-   "id": "raw.9182",
+   "id": "raw.9185",
    "slots": [],
    "argv": [
     "info",
@@ -11439,86 +11439,86 @@
    "argvRequired": [
     "info",
     "verify"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.9186",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "webresources"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "webresources"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.9187",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "print",
-    "webresources"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "print",
-    "webresources"
-   ],
-   "sensitive": false
-  },
-  {
-   "id": "raw.9188",
-   "slots": [
-    {
-     "key": "a0",
-     "label": "User",
-     "kind": "target_user",
-     "required": true,
-     "placeholder": "user@domain"
-    }
-   ],
-   "argv": [
-    "user",
-    "<a0>",
-    "show",
-    "webmastersites"
-   ],
-   "argvRequired": [
-    "user",
-    "<a0>",
-    "show",
-    "webmastersites"
    ],
    "sensitive": false
   },
   {
    "id": "raw.9189",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "webresources"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "webresources"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.9190",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "print",
+    "webresources"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "print",
+    "webresources"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.9191",
+   "slots": [
+    {
+     "key": "a0",
+     "label": "User",
+     "kind": "target_user",
+     "required": true,
+     "placeholder": "user@domain"
+    }
+   ],
+   "argv": [
+    "user",
+    "<a0>",
+    "show",
+    "webmastersites"
+   ],
+   "argvRequired": [
+    "user",
+    "<a0>",
+    "show",
+    "webmastersites"
+   ],
+   "sensitive": false
+  },
+  {
+   "id": "raw.9192",
    "slots": [
     {
      "key": "a0",

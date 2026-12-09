@@ -42,6 +42,19 @@ fi
 
 ARGS="$*"
 
+# GAM 7.56.00's main() refuses an argument wrapped in curly (smart) quotes, or opening one it never closes, before it reads
+# gam.cfg or does anything (findCurlyQuotedArgument; “ and ‘ close with ” and ’, which also close themselves). A value that
+# only contains a quotation passes. USAGE_ERROR_RC, nothing on stdout.
+for a in "$@"; do
+  case "$a" in “*) c='”' ;; ”*) c='”' ;; ‘*) c='’' ;; ’*) c='’' ;; *) continue ;; esac
+  case "$a" in “*) rest="${a#“}" ;; ”*) rest="${a#”}" ;; ‘*) rest="${a#‘}" ;; ’*) rest="${a#’}" ;; esac
+  case "$a" in *”|*’) bad=1 ;; *) case "$rest" in *"$c"*) bad=0 ;; *) bad=1 ;; esac ;; esac
+  if [ "$bad" = 1 ]; then
+    printf 'ERROR: The argument >>>%s<<< is quoted with curly (smart) quotes, which are not recognized as quotes; retype them as straight quotes " or '"'"'\n' "$a" 1>&2
+    exit 2
+  fi
+done
+
 usage_error() {  # GAM's usage error (usageErrorExit, 7.51.00): the command line, the reason, where help is; USAGE_ERROR_RC
   printf 'Command: gam %s\n\nERROR: %s\n' "$ARGS" "$1" 1>&2
   printf 'Help: Syntax in file %s/GamCommands.txt\nHelp: Documentation is at https://github.com/GAM-team/GAM/wiki\n' \
@@ -312,7 +325,7 @@ acl_notify_tail() {
 
 case "${1:-}" in
   version)
-    echo "GAM 7.53.01 - mock"
+    echo "GAM 7.56.00 - mock"
     # As the real build does in a fresh config directory: its config line, then the cache it created.
     if [ -n "${GAMCFGDIR:-}" ]; then
       printf 'Config File: %s/gam.cfg, Section: DEFAULT\nCreated: %s/gamcache\n' "$GAMCFGDIR" "$GAMCFGDIR"
@@ -2479,17 +2492,18 @@ fi
 # `gam print alerts` (doPrintShowAlerts at the 7.52.04 tag; a named report run on Reports, plan F7a, GamGUI #178): the Alert
 # Center through the service account as the admin. Titles alertId,createTime always, then (sort titles) startTime,endTime,
 # customerId,type,source,deleted and the flattened rest; none the two titles alone, exit 0 (60 never set).
-# GAM_MOCK_STATE/denied/alerts is the service refused: userServiceNotEnabledWarning "User: <admin>, Alerts Service/App not
-# enabled", exit 73, and no CSV (the function returns before writing it). GAM_MOCK_STATE/alerts_token_silent is a token Google
-# refuses with one of REFRESH_PERM_ERRORS: handleOAuthTokenError returns None without a word, so nothing at all is written,
-# exit 0. flattenJSON(alert, timeObjects=ALERT_TIME_OBJECTS) also writes updateTime and metadata.* raw (not time objects; etag
+# GAM_MOCK_STATE/denied/alerts is the service refused: 7.56.00 throws only badRequest/invalidArgument, so a 403 reaches
+# callGAPI's systemErrorExit, "ERROR: 403: permissionDenied - <message>", HTTP_ERROR_RC 9, and no CSV (7.53.01 caught it as
+# "Alerts Service/App not enabled", 73). GAM_MOCK_STATE/alerts_token_silent is a token Google refuses with one of
+# REFRESH_PERM_ERRORS: handleOAuthTokenError returns None without a word and buildGAPIAlertCenterServiceObject exits with the
+# unset rc, so nothing at all is written, exit 0. flattenJSON(alert, timeObjects=ALERT_TIME_OBJECTS) also writes updateTime and metadata.* raw (not time objects; etag
 # is dropped at every level), and they move with any edit to an alert: GAM_MOCK_STATE/alerts_edited moves both times alone;
 # GAM_MOCK_STATE/alerts_closed is the first alert closed (its status changed, and both times with it).
 if [ "${1:-}" = "print" ] && [ "${2:-}" = "alerts" ]; then
   [ $# -eq 2 ] || not_modelled "print alerts with options"
   if [ -n "${GAM_MOCK_STATE:-}" ] && [ -e "$GAM_MOCK_STATE/alerts_token_silent" ]; then exit 0; fi
   if [ -n "${GAM_MOCK_STATE:-}" ] && [ -e "$GAM_MOCK_STATE/denied/alerts" ]; then
-    printf 'User: admin@example.com, Alerts Service/App not enabled\n' 1>&2; exit 73
+    printf '\nERROR: 403: permissionDenied - The caller does not have permission\n' 1>&2; exit 9
   fi
   if [ -n "${GAM_MOCK_STATE:-}" ] && [ -e "$GAM_MOCK_STATE/no_alerts" ]; then echo "alertId,createTime"; exit 0; fi
   upd1="2026-11-18T07:12:05.120Z"; upd2="2026-11-20T15:40:03.004Z"; st1="NOT_STARTED"
