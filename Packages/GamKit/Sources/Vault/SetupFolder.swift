@@ -39,6 +39,7 @@ public struct SetupFolder: Sendable, Equatable {
     public static func prepare(_ url: URL = defaultURL) throws -> SetupFolder {
         try FileManager.default.createDirectory(at: url, withIntermediateDirectories: true,
                                                 attributes: [.posixPermissions: 0o700])
+        guard holderIsAFolder(url) else { throw Failure.unsafe(url.path) }
         let dir = open(url.path, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC)
         guard dir >= 0 else { throw Failure.unsafe(url.path) }
         defer { close(dir) }
@@ -56,12 +57,21 @@ public struct SetupFolder: Sendable, Equatable {
         let picked = open(folder.path, O_RDONLY | O_DIRECTORY | O_CLOEXEC)
         guard picked >= 0 else { return false }
         defer { close(picked) }
+        guard holderIsAFolder(url) else { return false }
         let ours = open(url.path, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC)
         guard ours >= 0 else { return false }
         defer { close(ours) }
         var a = stat(), b = stat()
         return fstat(picked, &a) == 0 && fstat(ours, &b) == 0
             && CredentialFolder.FileIdentity(a) == CredentialFolder.FileIdentity(b)
+    }
+
+    /// Whether the folder holding `url` (the app's own Application Support folder) is a real folder, not a link:
+    /// `O_NOFOLLOW` checks only the last name, so a linked holder made a `setup` folder wherever it pointed ours,
+    /// and an import from there wiped the operator's own files (GamGUI's review, failure-log 2026-12-12).
+    static func holderIsAFolder(_ url: URL) -> Bool {
+        var info = stat()
+        return lstat(url.deletingLastPathComponent().path, &info) == 0 && (info.st_mode & S_IFMT) == S_IFDIR
     }
 
     /// The credentials GAM wrote here, read by descriptor (invariant 5) from the folder `prepare` made.
