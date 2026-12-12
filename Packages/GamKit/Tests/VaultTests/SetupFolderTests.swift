@@ -43,6 +43,20 @@ final class SetupFolderTests {
         #expect(throws: SetupFolder.Failure.unsafe(url.path)) { try SetupFolder.prepare(url) }
     }
 
+    /// One level up (GamGUI's review, failure-log 2026-12-12): the folder holding it linked elsewhere made a
+    /// `setup` folder there ours, so a Choose Folder… import of the operator's own credentials in it would wipe them.
+    @Test func aLinkedHolderIsRefusedAndNothingInItIsOurs() throws {
+        let base = FileManager.default.temporaryDirectory.appending(path: "swiftgamgui-holder-\(UUID().uuidString)")
+        defer { try? FileManager.default.removeItem(at: base) }
+        let elsewhere = base.appending(path: "work")
+        try FileManager.default.createDirectory(at: elsewhere.appending(path: "setup"), withIntermediateDirectories: true)
+        let holder = base.appending(path: "SwiftGamGui")
+        try FileManager.default.createSymbolicLink(at: holder, withDestinationURL: elsewhere)
+        let linked = holder.appending(path: "setup")
+        #expect(throws: SetupFolder.Failure.unsafe(linked.path)) { try SetupFolder.prepare(linked) }
+        #expect(!SetupFolder.isSetupFolder(elsewhere.appending(path: "setup"), at: linked))
+    }
+
     @Test func theWipeRemovesExactlyWhatWasReadAndLeavesTheRest() throws {
         let folder = try SetupFolder.prepare(url)
         for name in ["oauth2service.json", "oauth2.txt", "client_secrets.json", "gam.cfg"] { try put(name, in: url) }
