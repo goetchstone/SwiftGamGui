@@ -265,7 +265,7 @@ public final class OnboardChanges {
         // The tenant the screen's reads (the directory's warnings) belong to, before any await.
         let tenant = setup.active.map { (domain: $0, generation: setup.generation) }
         problem = nil
-        if let refusal = Self.refusal(hire: hire, role: role) {
+        if let refusal = Self.refusal(hire: hire, role: role, welcome: welcome?.email) {
             discardPending()
             problem = refusal
             return
@@ -291,8 +291,10 @@ public final class OnboardChanges {
     }
 
     /// GamGUI's checks, in its words (`routes/onboarding.py:267-330`), all before the preview is held; and
-    /// GAM's 60-character name limit, which GAM would refuse as a usage error.
-    public nonisolated static func refusal(hire: Hire, role: RoleTemplate) -> String? {
+    /// GAM's 60-character name limit, which GAM would refuse as a usage error. With the role's `welcome`, a welcome
+    /// email whose subject comes out blank for this hire: GAM's `sendemail` refuses an empty subject (exit 2), so the
+    /// run would end on a step that can't succeed. A departure: GamGUI held it (failure log 2026-12-17).
+    public nonisolated static func refusal(hire: Hire, role: RoleTemplate, welcome: WelcomeEmail? = nil) -> String? {
         let email = PythonText.strip(hire.email)
         if !email.isEmpty, !Address.looksLikeEmail(email) {
             return "That does not look like a valid email address for the new hire."
@@ -311,6 +313,15 @@ public final class OnboardChanges {
         let assignee = PythonText.strip(hire.assignee).isEmpty ? email : PythonText.strip(hire.assignee)
         if assignee.isEmpty { return "Enter the assignee (who does the setup) or the new hire's email." }
         if !Address.looksLikeEmail(assignee) { return "The assignee does not look like a valid email address." }
+        // As `plan` renders it: the same context, so a subject that is only an empty placeholder is caught too.
+        if hire.sendWelcome, !email.isEmpty, let welcome {
+            let context = Onboarding.welcomeContext(name: PythonText.strip(hire.name), email: email, role: role.name,
+                                                    manager: hire.manager)
+            if PythonText.strip(Onboarding.render(welcome.subject, context)).isEmpty {
+                return "The welcome email \u{201C}\(role.welcomeName)\u{201D} has no subject, and GAM won\u{2019}t send an email "
+                    + "without one. Give it a subject in Edit Roles\u{2026}, or don\u{2019}t send the welcome email."
+            }
+        }
         return nil
     }
 

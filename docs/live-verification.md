@@ -58,6 +58,8 @@ Dates are 2026, and the last time the command ran from any screen.
 - **Ran:** one hire, end to end (11-13): create the account, its signature, two groups, the task checklist, the welcome
   email, and the wait for a new account. Google refused the signature at first (exit 73, Gmail not ready); the wait's
   first round, 20 s later, set it. The welcome email's line breaks haven't been looked at in the received mail yet.
+  Again on 12-17, the same steps, the wait included; the welcome email failed: its welcome email had no subject, which
+  GAM refuses (failure log 2026-12-17). Onboard now refuses that at preview.
 - **Not run:** subscribe to a calendar (GamGUI has run its command).
 - **Not run:** hires from a CSV (new 2026-11-27, roadmap 2.3), including a create with `notify` (GAM emails the sign-in).
   Each row is the one-hire plan above; GamGUI's bulk page hasn't run live either.

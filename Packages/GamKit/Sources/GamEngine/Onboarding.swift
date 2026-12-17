@@ -271,6 +271,9 @@ extension Onboarding {
         /// Native: past `roleListLimit`.
         case tooMany(list: String)
         case welcomeNameRequired
+        /// Native: GAM's `sendemail` refuses an empty subject (`getString`, minLen 1: a usage error, exit 2), so a welcome
+        /// email saved without one could only fail at the end of an onboarding (failure log 2026-12-17).
+        case welcomeSubjectRequired
         case defaultWelcomeStays
         /// GamGUI's: a welcome email a role still picks, with those roles.
         case welcomeInUse(String, roles: [String])
@@ -284,6 +287,7 @@ extension Onboarding {
                 "\u{201C}\(entry)\u{201D} isn't one address: each of a role's \(list) is a single address, like sales@example.com."
             case .tooMany(let list): "A role holds at most \(Onboarding.roleListLimit) \(list)."
             case .welcomeNameRequired: "A welcome email needs a name."
+            case .welcomeSubjectRequired: "A welcome email needs a subject: GAM won\u{2019}t send an email without one."
             case .defaultWelcomeStays: "The Default welcome email can be edited but not deleted."
             case .welcomeInUse(let name, let roles):
                 "\u{201C}\(name)\u{201D} is the welcome email of \(roles.joined(separator: ", ")): pick another for "

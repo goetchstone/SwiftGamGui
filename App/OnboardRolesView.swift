@@ -139,7 +139,8 @@ struct OnboardRolesSheet: View {
                     ForEach(roles.welcomeNames, id: \.self) { name in
                         VStack(alignment: .leading, spacing: 2) {
                             Text(name)
-                            Text(roles.welcome(named: name)?.subject ?? "")
+                            let subject = roles.welcome(named: name)?.subject ?? ""
+                            Text(subject.isEmpty ? "No subject: it won\u{2019}t send" : subject)
                                 .font(.caption).foregroundStyle(.secondary).lineLimit(1)
                         }
                         .tag(Selection.welcome(name))
@@ -238,7 +239,8 @@ struct OnboardRolesSheet: View {
                 Text(selection == .newWelcome ? "New welcome email" : "Welcome email").accessibilityAddTraits(.isHeader)
             }
             Section {
-                TextField("Subject", text: $letter.subject, prompt: Text(verbatim: "Welcome to the team, {name}!"))
+                TextField("Subject", text: $letter.subject, prompt: Text("Required"))
+                    .accessibilityHint("Required: GAM won\u{2019}t send an email without a subject")
                 SignatureEditor(text: $letter.body, label: "Body")
                     .frame(minHeight: 160)
             } header: {

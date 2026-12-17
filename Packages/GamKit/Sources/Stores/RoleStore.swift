@@ -118,7 +118,7 @@ public struct RoleStore: Sendable {
     }
 
     /// GamGUI's `set_welcome`: saved under `Onboarding.welcomeName` (a name differing only by case is the existing
-    /// one), the subject stripped, the body as typed. Returns the name it was saved under. Saving over another welcome
+    /// one), the subject stripped and required (GamGUI's wasn't), the body as typed. Returns the name it was saved under. Saving over another welcome
     /// email throws `.welcomeExists` unless `replacing` (GamGUI replaced without asking). `renaming`, its name before
     /// an edit, moves it: the roles that send it send it under its new name, in the same write. Default isn't renamed:
     /// it's what a role without a choice sends.
@@ -127,6 +127,8 @@ public struct RoleStore: Sendable {
                                      renaming previous: String? = nil) throws(Problem) -> String {
         let saved: String
         do { saved = try Onboarding.welcomeName(name, existing: welcomes.map(\.name)) } catch { throw .rule(error) }
+        // A departure from GamGUI's `set_welcome`, which saved a blank subject that GAM then refused (failure log 2026-12-17).
+        guard !PythonText.strip(email.subject).isEmpty else { throw .rule(.welcomeSubjectRequired) }
         let renamed = previous.map { !$0.utf8.elementsEqual(saved.utf8) } ?? false
         if let previous, renamed, previous.utf8.elementsEqual(Onboarding.defaultWelcome.utf8) { throw .rule(.defaultWelcomeStays) }
         guard replacing || (previous != nil && !renamed) || welcome(saved) == nil else { throw .welcomeExists(saved) }

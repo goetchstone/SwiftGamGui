@@ -5061,7 +5061,9 @@ if [ "${1:-}" = "sendemail" ]; then
   to="$1"; shift
   while [ $# -gt 0 ]; do
     case "$1" in
-      from|mailbox|replyto|cc|bcc|subject|message|textmessage|htmlmessage) need_value $# "String"; shift 2 ;;
+      # GAM's subject is getString (minLen 1): an empty one is a usage error before anything is sent.
+      subject) need_value $# "String"; [ -n "$2" ] || empty_arg "String"; shift 2 ;;
+      from|mailbox|replyto|cc|bcc|message|textmessage|htmlmessage) need_value $# "String"; shift 2 ;;
       html) shift; if is_bool "${1:-}"; then shift; fi ;;
       singlemessage) shift ;;
       *) invalid_arg "$1" ;;

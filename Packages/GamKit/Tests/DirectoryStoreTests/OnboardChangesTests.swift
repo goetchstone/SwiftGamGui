@@ -217,6 +217,35 @@ final class OnboardChangesTests {
         #expect(changes.pending != nil)
     }
 
+    /// GAM's `sendemail` refuses an empty subject (`getString`, minLen 1; exit 2), so a welcome email whose subject comes
+    /// out blank for this hire refuses the send before anything is held, and says how to fix it; the hire without the
+    /// email previews. A departure from GamGUI, which held it, and the run ended on that failure (failure log 2026-12-17).
+    @Test func aWelcomeWithoutASubjectRefusesTheSendNotTheHire() async throws {
+        try await connect()
+        let changes = model()
+        let role = RoleTemplate(name: "Sales", steps: ["A"], welcome: "Family")
+        let refused = "The welcome email \u{201C}Family\u{201D} has no subject, and GAM won\u{2019}t send an email without one. "
+            + "Give it a subject in Edit Roles\u{2026}, or don\u{2019}t send the welcome email."
+        let hire = Hire(name: "Carol Clark", email: "carol@example.com", sendWelcome: true)
+        // The last renders blank: this hire has no manager.
+        for subject in ["", " \t ", "{manager}"] {
+            let welcome = (name: "Family", email: WelcomeEmail(subject: subject, body: "Welcome to the family {name}!"))
+            await changes.preview(hire: hire, role: role, signatureTemplate: nil, welcome: welcome)
+            #expect(changes.problem == refused, "\(subject.debugDescription)")
+            #expect(changes.pending == nil)
+            #expect(OnboardChanges.refusal(hire: hire, role: role, welcome: welcome.email) == refused, "the screen's own check says it too")
+        }
+        let managed = Hire(name: "Carol Clark", email: "carol@example.com", manager: "alice@example.com", sendWelcome: true)
+        #expect(OnboardChanges.refusal(hire: managed, role: role, welcome: WelcomeEmail(subject: "{manager}", body: "")) == nil,
+                "a placeholder that fills in is a subject")
+        #expect(OnboardChanges.refusal(hire: Hire(name: "Carol Clark", assignee: "alice@example.com", sendWelcome: true), role: role,
+                                       welcome: WelcomeEmail(subject: "", body: "")) == nil,
+                "no address, no email: nothing to refuse (the plan says it isn't sent)")
+        await changes.preview(hire: Hire(name: "Carol Clark", email: "carol@example.com"), role: role, signatureTemplate: nil,
+                              welcome: (name: "Family", email: WelcomeEmail(subject: "", body: "")))
+        #expect(changes.pending != nil, "without the email, the hire previews")
+    }
+
     /// GamGUI's provision with the welcome, end to end against the mock: sent last, its line in the run's tallies, and
     /// a failed send (`*SENDFAIL*`) said, with the rest done.
     @Test func theWelcomeIsSentLastAndItsResultSaid() async throws {
