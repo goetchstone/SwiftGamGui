@@ -68,6 +68,10 @@ including `thePlanIsGamGUIsOrderAndGates` against `provision_hire`'s own calls);
 - **The send** ("Also send the welcome email" on Onboard): rendered at preview and held; the last step,
   requiring the create; only with an address (without one the preview says it isn't sent); a role whose email
   vanished refuses the send in GamGUI's words. Held to `provision_hire`'s calls (`welcome_provision`).
+- **A subject is required** (native, failure log 2026-12-17): GAM's `sendemail` refuses an empty one (F9). A welcome
+  email isn't saved without one (`welcomeSubjectRequired`), and `OnboardChanges.refusal` refuses one whose subject
+  renders blank for the hire, on Onboard, its Preview button and each CSV row, before anything is held. GamGUI saved and
+  sent it; the builder still matches GamGUI's argv, so parity holds and these are the departures.
 - **One deliberate difference** (F5): the body goes as `HTMLText.autoreplyHTML` of the text, escaped with each
   line kept, where GamGUI sent the text as HTML and its lines ran together. The preview shows the text as the
   hire reads it.
@@ -194,8 +198,12 @@ CSV…** (`App/HiresFromCSVView.swift`, model `Directory/HiresFromCSV.swift`, re
   selector word reads a file.
 - **F8** the calendar refusal exits 73; a missing calendar `Add Failed`, exit 50.
 - GAM refuses a first or last name over 60 characters while parsing, echoing the command line.
+- **F9** `sendemail`'s `subject` is `getString` (minLen 1): an empty one is `ERROR: Empty argument: Expected
+  <Non-empty String>`, exit 2, before anything is sent; `message` may be empty (`getStringOrFile`, minLen 0). Read at
+  the 7.56.00 tag; seen live 2026-12-17.
 
 ## Gotchas and mock-lies traps
+- **The mock sent an empty subject** (failure log 2026-12-17) where GAM refuses it (F9); it refuses it now.
 - **The mock lied about the duplicate** (failure-log 2026-10-12): a 409 GAM never prints. Fixed with
   M1, M2, M4–M7 (`MockOnboardingTests`), each read from GAM's source. Still **assumed, not captured**:
   Google's own "Not Found" texts for a missing list and calendar, and the task list's "not ready" wording.

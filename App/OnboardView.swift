@@ -171,7 +171,7 @@ struct OnboardView: View {
         if !hasGam { return "This build has no GAM. Build the app again after running scripts/fetch_gam.sh." }
         guard let role else { return roles.roles.isEmpty ? "Add a role first: Edit Roles\u{2026}" : "Choose a role." }
         if changes.isBusy { return "Onboarding is running\u{2026}" }
-        return OnboardChanges.refusal(hire: hire, role: role)
+        return OnboardChanges.refusal(hire: hire, role: role, welcome: roles.welcome(named: role.welcome))
     }
 
     // MARK: words for VoiceOver

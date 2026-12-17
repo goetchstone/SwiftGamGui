@@ -119,6 +119,28 @@ final class HiresFromCSVTests {
         #expect(writes().isEmpty, "a preview writes nothing")
     }
 
+    /// A row that sends a welcome email without a subject is refused in its own words (GAM's `sendemail` refuses an empty
+    /// subject: failure log 2026-12-17); the others still preview.
+    @Test func aWelcomeWithoutASubjectRefusesItsRow() async throws {
+        try await connect()
+        let model = model()
+        let withWelcome = HiresFromCSV.Roles(
+            role: { $0 == "Sales" ? RoleTemplate(name: "Sales", steps: ["Set up POS"], welcome: "Family") : nil },
+            signature: { _ in nil },
+            welcome: { $0 == "Family" ? WelcomeEmail(subject: "", body: "Welcome to the family {name}!") : nil })
+        await model.preview(Array("""
+            role,name,email,send_welcome
+            Sales,Ada Byte,ada@example.com,yes
+            Sales,Ben Cole,ben@example.com,
+
+            """.utf8), roles: withWelcome)
+        let pending = try pending(model)
+        #expect(pending.hires.map(\.plan.email) == ["ben@example.com"])
+        #expect(pending.errors == ["Row 2: The welcome email \u{201C}Family\u{201D} has no subject, and GAM won\u{2019}t send an "
+            + "email without one. Give it a subject in Edit Roles\u{2026}, or don\u{2019}t send the welcome email."])
+        #expect(writes().isEmpty, "a preview writes nothing")
+    }
+
     /// Each hire's steps follow the last's: a task names its own hire's list step, and its argv's placeholder moves with it.
     @Test func eachHiresStepsAreShiftedIntoOnePreview() async throws {
         try await connect()

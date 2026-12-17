@@ -206,7 +206,7 @@ public final class HiresFromCSV {
                 errors.append("\(who): role '\(row.role)' sends the welcome email '\(role.welcomeName)', which no longer exists.")
                 continue
             }
-            if let refusal = OnboardChanges.refusal(hire: row.hire, role: role) {
+            if let refusal = OnboardChanges.refusal(hire: row.hire, role: role, welcome: welcome) {
                 errors.append("Row \(row.line): \(refusal)")
                 continue
             }

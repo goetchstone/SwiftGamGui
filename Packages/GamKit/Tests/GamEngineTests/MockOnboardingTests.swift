@@ -132,6 +132,18 @@ struct MockOnboardingTests {
         #expect(GamError(exitCode: result.exitCode, stderr: result.stderr).kind == .notFound)
     }
 
+    /// GAM's `sendemail` reads `subject` with `getString` (minLen 1) and `message` with `getStringOrFile` (minLen 0): an
+    /// empty subject is a usage error (exit 2) before anything is sent, an empty message isn't (doSendEmail at the 7.56.00
+    /// tag). Live 2026-12-17: "ERROR: Empty argument: Expected <Non-empty String>", from a welcome email saved without a
+    /// subject; this mock sent it (failure log 2026-12-17).
+    @Test func anEmptySubjectIsRefusedAsGamDoes() async throws {
+        let refused = try await run(GamCommands.sendEmail(to: "alice@example.com", subject: "", body: "Welcome"))
+        #expect(refused.exitCode == 2)
+        #expect(refused.stderr.contains("\nERROR: Empty argument: Expected <Non-empty String>\n"), "\(refused.stderr)")
+        #expect(try await run(GamCommands.sendEmail(to: "alice@example.com", subject: " ", body: "")).exitCode == 0,
+                "GAM checks the length only, and an empty message is allowed")
+    }
+
     /// M4: Google's lag is per account, so each per-user call on a new account (signature, calendar, task
     /// list, task) meets it in turn; a group add and the welcome email never do (live 2026-09-30).
     @Test func aNewAccountLagsEachPerUserCall() async throws {

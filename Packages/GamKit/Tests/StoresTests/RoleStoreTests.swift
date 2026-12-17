@@ -163,6 +163,22 @@ struct RoleStoreTests {
         #expect(store.roles(usingSignature: "Classic") == ["A", "B"])
     }
 
+    /// A welcome email needs a subject: GAM's `sendemail` refuses an empty one (`getString`, minLen 1; exit 2), so one saved
+    /// blank could only fail at the end of an onboarding. A departure from GamGUI's `set_welcome`, which saved it (failure
+    /// log 2026-12-17). Nothing is written, and the name is checked first, as before.
+    @Test func aWelcomeEmailNeedsASubject() throws {
+        var store = try RoleStore(root: root)
+        for subject in ["", " \n\t "] {
+            #expect(throws: RoleStore.Problem.rule(.welcomeSubjectRequired), "\(subject.debugDescription)") {
+                try store.saveWelcome(WelcomeEmail(subject: subject, body: "Welcome to the family {name}!"), as: "Family")
+            }
+        }
+        #expect(throws: RoleStore.Problem.rule(.welcomeNameRequired)) { try store.saveWelcome(WelcomeEmail(subject: "", body: ""), as: " ") }
+        #expect(store.welcome("Family") == nil && !FileManager.default.fileExists(atPath: root.path), "nothing is written")
+        #expect(Onboarding.RoleProblem.welcomeSubjectRequired.message == "A welcome email needs a subject: GAM won\u{2019}t send an email without one.")
+        #expect(try store.saveWelcome(WelcomeEmail(subject: "{name}, welcome", body: ""), as: "Family") == "Family")
+    }
+
     /// Saving over another welcome email is asked; a rename moves it and the roles that send it, in one write;
     /// Default is edited, never renamed.
     @Test func aWelcomeRenameTakesItsRolesAlong() throws {
